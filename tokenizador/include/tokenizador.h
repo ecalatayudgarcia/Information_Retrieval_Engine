@@ -102,6 +102,7 @@ class Tokenizador {
         // Si true pasara el token a minusculas y quitara acentos, antes de realizar la tokenizacion
         bool heuristicaDecimales;
         bool heuristicaEmail;
+        bool heuristicaAcronimos;
 
         void convertirMinuscAcentos(string&) const;
         

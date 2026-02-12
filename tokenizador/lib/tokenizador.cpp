@@ -114,7 +114,9 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                 token_guardado = true;
             
                 //NUMEROS DECIMALES
-            }else if(heuristicaDecimales && (empiezaPorComa || isdigit(str[i])) ){ 
+            } 
+            
+            if(!token_guardado && heuristicaDecimales && (empiezaPorComa || isdigit(str[i])) ){ 
                 //EL NUMERO TERMINA SI hay ' ', cualquier separador, ./, seguido de ' ',  %$ seguido de ' '
                 bool valido = true;
                 bool existePuntoComa = false;
@@ -167,9 +169,10 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                     }
                 }
 
-            }else if(heuristicaEmail){
+            } 
+            
+            if(!token_guardado && heuristicaEmail){
                 //buscar un @ y descartar dos
-     
                 size_t k = fin; // iterador
                 bool existeArroba = false;
                 bool valido = false;
@@ -211,9 +214,35 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                     token_guardado = true;
                 }
             }
+            //ACRONIMOS
+  
+            if(!token_guardado && heuristicaAcronimos){
+                bool existePunto = false;
+                size_t k = fin;
+                //cout << "comprobando acrnomicos" << endl;
+                while(k < len){
+                    if(str[k] == '.'){
+                        if(k +1 < len && !delim[(unsigned char) str[k+1]]){ //el . DEBE ir seguido de un caracter no delimitador
+                            existePunto = true;
+                            k++;
+                        }else{//si el . va seguido de un delimitador, termina ahi si hay otro punto y si no, simplemento no es un acronimo
+                            break;
+                        }
+                    }else if(delim[(unsigned char) str[k]]){
+                        break;
+                    }else{
+                        k++;
+                    }
+                }
+                if(existePunto){
+                    fin = k;
+                    tokens.push_back(str.substr(inicio, fin - inicio));
+                    i = fin;
+                    token_guardado = true;
+                }
+            }
 
         }
-        
         if (!token_guardado) { //tokenizado normal, hasta que encuentre cualquier delimitador
             while (fin < len && !delim[(unsigned char)str[fin]]) {
                 
@@ -336,6 +365,7 @@ void Tokenizador::DelimitadoresPalabra(const string& nuevoDelimiters){
     if(casosEspeciales){
         if(delim['.'] && delim[',']) this->heuristicaDecimales = true;
         if(delim['@']) this->heuristicaEmail = true;
+        if(delim['.']) this->heuristicaAcronimos = true;
     }
 
     this->delimiters = resultado;

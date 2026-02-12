@@ -45,7 +45,6 @@ int main() {
         }
         {
                 Tokenizador a("@.&", true, false); 
-                list<string> tokens; 
 
                 a.Tokenizar("catedraTelefonicaUA@iuii.ua.es p1 p2", lt1);
                 imprimirListaSTL(lt1);
@@ -58,6 +57,18 @@ int main() {
 
                 a.Tokenizar("cat@iuii.ua.es@cd", lt1);
 	        imprimirListaSTL(lt1);
+        }
+        {
+                Tokenizador a("@.&", true, false); 
+
+                a.Tokenizar("U.S.A p1 e.g. p2. La", lt1);
+                imprimirListaSTL(lt1);
+
+                a.Tokenizar("U..S.A p1 e..g. p2. La", lt1);
+                imprimirListaSTL(lt1);
+                // La lista de tokens a devolver debería contener: "0.34 0,56"
+                a.Tokenizar("U.S....A.BC.D ", lt1);
+                imprimirListaSTL(lt1);
         }
 
 
