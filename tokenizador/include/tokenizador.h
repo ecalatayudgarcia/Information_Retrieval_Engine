@@ -26,7 +26,7 @@ class Tokenizador {
 
         Tokenizador& operator= (const Tokenizador&);
 
-        void Tokenizar (const string& str, list<string>& tokens) const;
+        void Tokenizar (const string& cadenaEntrada, list<string>& tokens) const;
         // Tokeniza str devolviendo el resultado en tokens. La lista tokens se vaciara antes de 
         //almacenar el resultado de la tokenizacion. 
 
@@ -37,7 +37,7 @@ class Tokenizador {
 
         bool Tokenizar (const string & i) const;
         // Tokeniza el fichero i guardando la salida en un fichero de nombre i 
-        //añadiendole extension .tk (sin eliminar previamente la extension de i por ejemplo, 
+        //a?adiendole extension .tk (sin eliminar previamente la extension de i por ejemplo, 
         //del archivo pp.txt se generara el resultado en pp.txt.tk), y que contendra una 
         //palabra en cada linea del fichero. Devolvera true si se realiza la tokenizacion de 
         //forma correcta; false en caso contrario enviando a cerr el mensaje correspondiente 
@@ -45,7 +45,7 @@ class Tokenizador {
 
         bool TokenizarListaFicheros (const string& i) const; 
         //Tokeniza el fichero i que contiene un nombre de fichero por linea guardando la salida en 
-        //ficheros (uno por cada linea de i) cuyo nombre sera el leido en i añadiendole extension .tk, 
+        //ficheros (uno por cada linea de i) cuyo nombre sera el leido en i a?adiendole extension .tk, 
         //y que contendra una palabra en cada linea del fichero leido en i. 
         //Devolvera true si se realiza la tokenizacion de forma correcta de todos los archivos que contiene i; 
         //devolvera false en caso contrario enviando a cerr el mensaje 
@@ -56,7 +56,7 @@ class Tokenizador {
         bool TokenizarDirectorio (const string& i) const; 
         // Tokeniza todos los archivos que contenga el directorio i, incluyendo los de los subdirectorios, 
         //guardando la salida en ficheros cuyo nombre sera el de entrada 
-        //añadiendole extension .tk, y que contendra una palabra en cada linea del fichero. 
+        //a?adiendole extension .tk, y que contendra una palabra en cada linea del fichero. 
         //Devolvera true si se realiza la tokenizacion de forma correcta de todos los archivos; 
         //devolvera false en caso contrario enviando a cerr el mensaje correspondiente 
         //(p.ej. que no exista el directorio i, o los ficheros que no se hayan podido tokenizar)
@@ -66,7 +66,7 @@ class Tokenizador {
         //repetidos (de izquierda a derecha, en cuyo caso se eliminarian los que hayan sido repetidos por la derecha)
 
         void AnyadirDelimitadoresPalabra(const string& nuevoDelimiters); // 
-        // Añade al final de "delimiters" los nuevos delimitadores que aparezcan en "nuevoDelimiters" 
+        // A?ade al final de "delimiters" los nuevos delimitadores que aparezcan en "nuevoDelimiters" 
         //(no se almacenaran caracteres repetidos)
 
         string DelimitadoresPalabra() const; 
@@ -92,6 +92,7 @@ class Tokenizador {
         // Delimitadores de terminos. Aunque se modifique la forma de almacenamiento 
         //interna para mejorar la eficiencia, este campo debe permanecer para indicar el 
         //orden en que se introdujeron los delimitadores
+        bool delim[256] = {false};
 
         bool casosEspeciales;
         // Si true detectara palabras compuestas y casos especiales. Sino, trabajara al igual que el 
@@ -99,7 +100,9 @@ class Tokenizador {
 
         bool pasarAminuscSinAcentos;
         // Si true pasara el token a minusculas y quitara acentos, antes de realizar la tokenizacion
+        bool heuristicaDecimales;
+        bool heuristicaEmail;
 
-        void convertirMinuscAcentos();
-        void detectarCasosEspeciales();
+        void convertirMinuscAcentos(string&) const;
+        
 };

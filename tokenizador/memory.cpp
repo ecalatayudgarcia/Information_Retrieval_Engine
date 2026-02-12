@@ -1,13 +1,13 @@
 ///////////////////////////////////////////////////////
 //                    memory.cpp                     //
-// Por GinÃ©s G.M., basado en el cÃ³digo de la funciÃ³n //
+// Por Ginés G.M., basado en el código de la función //
 // SafeExec, por Jose Paulo Leal.        25/1/2008   //
 //---------------------------------------------------//
-// Este programa hace una estimaciÃ³n (aproximada) de //
-// la mÃ¡xima cantidad de memoria usada por otro pro- //
+// Este programa hace una estimación (aproximada) de //
+// la máxima cantidad de memoria usada por otro pro- //
 // grama cualquiera. Esto se consigue haciendo un    //
 // muestreo del uso de memoria unas 16 veces por se- //
-// gundo, quedÃ¡ndose con el mÃ¡ximo.                  //
+// gundo, quedándose con el máximo.                  //
 // Compilar con: g++ memory.cpp -o memory            //
 ///////////////////////////////////////////////////////
 
@@ -25,7 +25,7 @@
 #include <fcntl.h>
 
 
-#define SIZE          8192  /* tamaÃ±o de buffer para leer /proc/<pid>/status */
+#define SIZE          8192  /* tamaño de buffer para leer /proc/<pid>/status */
 #define INTERVAL        61  /* muestrear unas 16 veces por segundo */
 
 
