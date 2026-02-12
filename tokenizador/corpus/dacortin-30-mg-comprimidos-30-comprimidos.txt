@@ -1,436 +1,436 @@
-DACORTÍN 30 mg comprimidos , 30 comprimidos
-	Información Basica del medicamento Toda la información del medicamento 
-1.     DENOMINACIÓN DEL MEDICAMENTO
-	DACORTÍN 30 mg comprimidos
+DACORTN 30 mg comprimidos , 30 comprimidos
+	Informacin Basica del medicamento Toda la informacin del medicamento 
+1.     DENOMINACIN DEL MEDICAMENTO
+	DACORTN 30 mg comprimidos
  
-2.     COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
+2.     COMPOSICIN CUALITATIVA Y CUANTITATIVA
 	
-3.     FORMA FARMACÉUTICA
+3.     FORMA FARMACUTICA
 	
 
 
-4.     DATOS CLÍNICOS
-	4.1.   INDICACIONES TERAPÉUTICAS
-Patologías que requieran tratamiento sistémico con glucorticoides. Éstas incluyen,
+4.     DATOS CLNICOS
+	4.1.   INDICACIONES TERAPUTICAS
+Patologas que requieran tratamiento sistmico con glucorticoides. stas incluyen,
 dependiendo del tipo y severidad:
         Terapia sustitutiva:
 -    Enfermedad de Addison.
--    Síndrome adrenogenital (después del período de crecimiento).
-        Enfermedades reumáticas:
-Procesos reumáticos articulares y musculares agudos y crónicos, tales como:
--     Polimialgia reumática con o sin arteritis temporal detectable.
+-    Sndrome adrenogenital (despus del perodo de crecimiento).
+        Enfermedades reumticas:
+Procesos reumticos articulares y musculares agudos y crnicos, tales como:
+-     Polimialgia reumtica con o sin arteritis temporal detectable.
 -     Arteritis temporal.
--     Fases activas de colagenosis: lupus eritematoso sistémico, granulomatosis de
+-     Fases activas de colagenosis: lupus eritematoso sistmico, granulomatosis de
 Wegener, periarteritis nodosa y otras formas de vasculitis, polimiositis,
-dermatomiositis, excepto las directamente inducidas por patógenos, formas viscerales
-de esclerosis sistémica progresiva, policondritis recidivante.
--     Poliartritis crónica: fases inflamatorias altamente activas y formas especiales, ej.
-formas que toman un curso rápidamente destructivo y/o presentan manifestaciones
+dermatomiositis, excepto las directamente inducidas por patgenos, formas viscerales
+de esclerosis sistmica progresiva, policondritis recidivante.
+-     Poliartritis crnica: fases inflamatorias altamente activas y formas especiales, ej.
+formas que toman un curso rpidamente destructivo y/o presentan manifestaciones
 viscerales.
--     Fiebre reumática cuando sea necesario según el curso de la enfermedad.
--     Púrpura reumática.
+-     Fiebre reumtica cuando sea necesario segn el curso de la enfermedad.
+-     Prpura reumtica.
         Enfermedades bronquiales y pulmonares:
--    Asma bronquial. Se recomienda la administración concomitante                           de
+-    Asma bronquial. Se recomienda la administracin concomitante                           de
 broncodilatadores.
 -    Enfermedades intersticiales pulmonares como la fibrosis pulmonar.
--    Status asmático.
-        Enfermedades dermatológicas:
- Enfermedades dermatológicas en las que debido a su severidad o a la intervención de zonas
-profundas de la piel, no se pueden tratar adecuadamente con corticoides de aplicación
+-    Status asmtico.
+        Enfermedades dermatolgicas:
+ Enfermedades dermatolgicas en las que debido a su severidad o a la intervencin de zonas
+profundas de la piel, no se pueden tratar adecuadamente con corticoides de aplicacin
 externa como en:
--     Dermatosis alérgica con paso sistémico si está afectado más de 20% de la superficie
-corporal (urticaria aguda severa, edema de Quincke, síndrome de Lyell, exantema
-severo inducido por fármacos) .
--     Dermatosis inflamatoria: severa, dermatitis de áreas extensas, liquen rojo
-exantemático, eritrodermia, síndrome de Sweet, enfermedades granulomatosas de la
+-     Dermatosis alrgica con paso sistmico si est afectado ms de 20% de la superficie
+corporal (urticaria aguda severa, edema de Quincke, sndrome de Lyell, exantema
+severo inducido por frmacos) .
+-     Dermatosis inflamatoria: severa, dermatitis de reas extensas, liquen rojo
+exantemtico, eritrodermia, sndrome de Sweet, enfermedades granulomatosas de la
 piel.
--     Otras enfermedades dermatológicas: neuralgia postzostérica, reacción de Jarisch-
-Herxheimer en el tratamiento de la sífilis con penicilina, hemangioma cavernoso,
-enfermedad de Behçet, pioderma gangrenoso.
--     Pénfigos, penfigoide bulloso.
-       Enfermedades hematológicas/ Terapia tumoral:
--    Anemia hemolítica autoinmune.
--    Púrpura trombocitopénica.
+-     Otras enfermedades dermatolgicas: neuralgia postzostrica, reaccin de Jarisch-
+Herxheimer en el tratamiento de la sfilis con penicilina, hemangioma cavernoso,
+enfermedad de Behet, pioderma gangrenoso.
+-     Pnfigos, penfigoide bulloso.
+       Enfermedades hematolgicas/ Terapia tumoral:
+-    Anemia hemoltica autoinmune.
+-    Prpura trombocitopnica.
 -    Trombocitopenia.
--    Leucemia linfoblástica aguda, enfermedad de Hodgkin, linfomas no Hodgkin,
-leucemia linfática crónica, enfermedad de Waldenström, mieloma múltiple (uso
+-    Leucemia linfoblstica aguda, enfermedad de Hodgkin, linfomas no Hodgkin,
+leucemia linftica crnica, enfermedad de Waldenstrm, mieloma mltiple (uso
 dentro del marco de la poliquimioterapia).
 -    Tratamiento paliativo de enfermedades malignas. (La prednisona puede ser
-administrada para el alivio de síntomas como inapetencia, anorexia y debilidad
+administrada para el alivio de sntomas como inapetencia, anorexia y debilidad
 general en enfermedades malignas avanzadas tras el agotamiento de otras
-posibilidades terapéuticas específicas. Se pueden encontrar detalles en la literatura
-específica del tema).
+posibilidades teraputicas especficas. Se pueden encontrar detalles en la literatura
+especfica del tema).
 -    Agranulocitosis.
--    Periodos pre y post- transplante de órganos.
-       Enfermedades del tracto gastrointestinal y del hígado:
+-    Periodos pre y post- transplante de rganos.
+       Enfermedades del tracto gastrointestinal y del hgado:
 -    Colitis ulcerosa.
 -    Hepatitis
--    Hepatitis crónica autoinmune agresiva
-       Enfermedades de los riñones y tracto urinario eferente:
--    Glomerulonefritis con cambios mínimos.
--    Glomerulonefritis membranosa, si se requiere en combinación con fármacos
-citostáticos.
--    Glomerulonefritis proliferativa extracapilar (glomerulonefritis rápidamente
-progresiva). Tratamiento masivo con altas dosis, generalmente en combinación con
-fármacos citostáticos; en el síndrome de Goodpasture reducción y cese del
+-    Hepatitis crnica autoinmune agresiva
+       Enfermedades de los riones y tracto urinario eferente:
+-    Glomerulonefritis con cambios mnimos.
+-    Glomerulonefritis membranosa, si se requiere en combinacin con frmacos
+citostticos.
+-    Glomerulonefritis proliferativa extracapilar (glomerulonefritis rpidamente
+progresiva). Tratamiento masivo con altas dosis, generalmente en combinacin con
+frmacos citostticos; en el sndrome de Goodpasture reduccin y cese del
 tratamiento, en todas las otras formas tratamiento a largo plazo.
--    Fibrosis retroperitoneal idiopática.
--    Síndrome nefrótico.
-       Enfermedades oftalmológicas:
--    Conjuntivitis alérgica.
+-    Fibrosis retroperitoneal idioptica.
+-    Sndrome nefrtico.
+       Enfermedades oftalmolgicas:
+-    Conjuntivitis alrgica.
 -    Queratitis, iritis, iridociclitis, coriorretinitis
- 4.2   POSOLOGÍA Y FORMA DE ADMINISTRACIÓN
+ 4.2   POSOLOGA Y FORMA DE ADMINISTRACIN
  La dosis depende del tipo y severidad de la enfermedad y de la respuesta individual del
-paciente. A modo de ejemplo se pueden considerar apropiadas las siguientes guías de
-dosificación:
- Enfermedades reumáticas:
-Poliartritis crónica: de 1 a 3 comprimidos (30 mg- 90 mg) al día.
-Lupus eritematoso: de 1 a 3 comprimidos (30 mg- 90 mg) al día.
+paciente. A modo de ejemplo se pueden considerar apropiadas las siguientes guas de
+dosificacin:
+ Enfermedades reumticas:
+Poliartritis crnica: de 1 a 3 comprimidos (30 mg- 90 mg) al da.
+Lupus eritematoso: de 1 a 3 comprimidos (30 mg- 90 mg) al da.
  Enfermedades bronquiales y pulmonares:
-Asma bronquial: de 1/2 a 2 comprimidos (15 mg - 60 mg) al día.
-Status asmatico: 2 comprimidos (60 mg) al día.
-Fibrosis pulmonar: 2 comprimidos (60 mg) al día.
- Enfermedades hematológicas/Terapia tumoral:
-Anemia hemolítica: de 1 a 3 comprimidos (30 mg - 90 mg) al día.
-Agranulocitosis: de 1 a 3 comprimidos (30 mg - 90 mg) al día.
-Procesos proliferativos de la médula ósea: hasta 4-5 comprimidos (120- 150 mg) al día.
-Enfermedad de Hodgkin: 40 mg por m2 y día en terapia combinada con citostáticos.
-Trasplantes de órganos:
--     de riñón: de 3 a 10 comprimidos (90 mg - 300 mg) al día.
--     de córnea: de 1 a 2 comprimidos (30 mg - 60 mg) al día.
- Enfermedades del tracto gastrointestinal y del hígado:
-Hepatitis crónica autoinmune agresiva: 2 comprimidos (60 mg) al día, reduciéndose
-progresivamente hasta ½ comprimido (15 mg) al día (en terapia combinada con
+Asma bronquial: de 1/2 a 2 comprimidos (15 mg - 60 mg) al da.
+Status asmatico: 2 comprimidos (60 mg) al da.
+Fibrosis pulmonar: 2 comprimidos (60 mg) al da.
+ Enfermedades hematolgicas/Terapia tumoral:
+Anemia hemoltica: de 1 a 3 comprimidos (30 mg - 90 mg) al da.
+Agranulocitosis: de 1 a 3 comprimidos (30 mg - 90 mg) al da.
+Procesos proliferativos de la mdula sea: hasta 4-5 comprimidos (120- 150 mg) al da.
+Enfermedad de Hodgkin: 40 mg por m2 y da en terapia combinada con citostticos.
+Trasplantes de rganos:
+-     de rin: de 3 a 10 comprimidos (90 mg - 300 mg) al da.
+-     de crnea: de 1 a 2 comprimidos (30 mg - 60 mg) al da.
+ Enfermedades del tracto gastrointestinal y del hgado:
+Hepatitis crnica autoinmune agresiva: 2 comprimidos (60 mg) al da, reducindose
+progresivamente hasta  comprimido (15 mg) al da (en terapia combinada con
 azatioprina).
-Colitis ulcerosa: de 1 a 2 comprimidos (30-60 mg) al día, reduciéndose posteriormente a ½
-comprimido al día.
- Enfermedades de los riñones y tracto urinario eferente:
-Síndrome nefrótico: de 2 a 3 comprimidos (60-90 mg) al día.
-Glomerulonefritis rápidamente progresiva: 3 comprimidos (90 mg) al día durante una
-semana, 2 comprimidos (60 mg) durante las dos siguientes y después disminución de la
+Colitis ulcerosa: de 1 a 2 comprimidos (30-60 mg) al da, reducindose posteriormente a 
+comprimido al da.
+ Enfermedades de los riones y tracto urinario eferente:
+Sndrome nefrtico: de 2 a 3 comprimidos (60-90 mg) al da.
+Glomerulonefritis rpidamente progresiva: 3 comprimidos (90 mg) al da durante una
+semana, 2 comprimidos (60 mg) durante las dos siguientes y despus disminucin de la
 dosis progresivamente.
- Terapia farmacológica:
-Dosificación en niños (dosis diarias):
+ Terapia farmacolgica:
+Dosificacin en nios (dosis diarias):
 Tratamiento con dosis altas: 2-3 mg prednisona/Kg peso corporal.
 Tratamiento con dosis intermedias: 1 mg prednisona/Kg peso corporal
 Dosis de mantenimiento: 0,25 mg prednisona/Kg peso corporal
-En niños (período de crecimiento) el tratamiento debería ser generalmente alternante o
+En nios (perodo de crecimiento) el tratamiento debera ser generalmente alternante o
 intermitente.
- Reducción de la dosis:
-En tratamientos prolongados, la dosis de mantenimiento debería ser lo más baja posible. Se
-pueden utilizar los siguientes esquemas a modo de orientación para la reducción de la dosis
-junto con la monitorización de la actividad de la enfermedad :
- Superior a 30 mg       reducción de           10 mg           cada 2 ­5 días
-Entre 30 y 15 mg       reducción de           5 mg            cada semana
-Entre 15 y 10 mg       reducción de           2,5 mg          cada 1 ­ 2 semanas
-Entre 10 y 6 mg        reducción de           1 mg            cada 2 ­ 4 semanas
-Menor a 6 mg           reducción de           0,5 mg            cada 4 ­ 8 semanas
-        En situaciones de extraordinario estrés físico, por ejemplo en enfermedades febriles,
-accidentes o intervenciones quirúrgicas puede ser preciso durante el tratamiento aumentar
+ Reduccin de la dosis:
+En tratamientos prolongados, la dosis de mantenimiento debera ser lo ms baja posible. Se
+pueden utilizar los siguientes esquemas a modo de orientacin para la reduccin de la dosis
+junto con la monitorizacin de la actividad de la enfermedad :
+ Superior a 30 mg       reduccin de           10 mg           cada 2 5 das
+Entre 30 y 15 mg       reduccin de           5 mg            cada semana
+Entre 15 y 10 mg       reduccin de           2,5 mg          cada 1  2 semanas
+Entre 10 y 6 mg        reduccin de           1 mg            cada 2  4 semanas
+Menor a 6 mg           reduccin de           0,5 mg            cada 4  8 semanas
+        En situaciones de extraordinario estrs fsico, por ejemplo en enfermedades febriles,
+accidentes o intervenciones quirrgicas puede ser preciso durante el tratamiento aumentar
 temporalmente la dosis diaria de corticoides.
-        En ancianos la relación riesgo/beneficio debe ser cuidadosamente ponderada y reacciones
-adversas como la osteoporosis deben ser tenidas en cuenta. En los niños, en la fase de
+        En ancianos la relacin riesgo/beneficio debe ser cuidadosamente ponderada y reacciones
+adversas como la osteoporosis deben ser tenidas en cuenta. En los nios, en la fase de
 crecimiento, el tratamiento, si es posible, debe ser intermitente o alternante.
-        Modo y duración de la administración:
-Como norma general, la dosis diaria debe repartirse en 3 o 4 tomas con preferencia después
+        Modo y duracin de la administracin:
+Como norma general, la dosis diaria debe repartirse en 3 o 4 tomas con preferencia despus
 de las comidas y al acostarse. En determinados casos puede ser administrada en forma de
-dosis única por la mañana. Dependiendo del cuadro clínico y de la reacción individual del
+dosis nica por la maana. Dependiendo del cuadro clnico y de la reaccin individual del
 paciente tratado, la posibilidad de iniciar un tratamiento alternante debe ser evaluada.
-        Los comprimidos se toman enteros con suficiente líquido.
-        Tan pronto se consigue un resultado terapéutico satisfactorio, la dosis debe reducirse hasta
+        Los comprimidos se toman enteros con suficiente lquido.
+        Tan pronto se consigue un resultado teraputico satisfactorio, la dosis debe reducirse hasta
 llegar a la dosis de mantenimiento necesaria o hasta finalizar el tratamiento. Si es preciso,
-con la monitorización del mecanismo de retroalimentación adrenal.
+con la monitorizacin del mecanismo de retroalimentacin adrenal.
         Los comprimidos de 30 mg presentan una ranura en una cara y dos ranuras en la otra para
-poder fraccionar el comprimido en varias fracciones según corresponda.
-        Para evitar la presentación de efectos de carencia, Dacortín 30 mg no debe suprimirse
-rápidamente, sino que la dosificación se irá reduciendo progresivamente.
+poder fraccionar el comprimido en varias fracciones segn corresponda.
+        Para evitar la presentacin de efectos de carencia, Dacortn 30 mg no debe suprimirse
+rpidamente, sino que la dosificacin se ir reduciendo progresivamente.
  4.3.   CONTRAINDICACIONES
 Hipersensibilidad a la prednisona o a uno de sus excipientes.
-        No hay otras contraindicaciones para el tratamiento de corta duración en indicaciones
+        No hay otras contraindicaciones para el tratamiento de corta duracin en indicaciones
 vitales.
-        En el tratamiento de larga duración existe alguna contraindicación absoluta:
--      Infecciones víricas agudas (ej. herpes simple, herpes zoster, varicela).
--      Período aproximado de entre 8 semanas antes a 2 semanas después de una vacuna
-profiláctica.
+        En el tratamiento de larga duracin existe alguna contraindicacin absoluta:
+-      Infecciones vricas agudas (ej. herpes simple, herpes zoster, varicela).
+-      Perodo aproximado de entre 8 semanas antes a 2 semanas despus de una vacuna
+profilctica.
         Se consideran contraindicaciones relativas si junto con el tratamiento esteroideo existe otra
 enfermedad que puede ser activada o empeorada debido a este tratamiento. Estas
 contraindicaciones no se consideran si la segunda enfermedad puede ser compensada
-mediante un tratamiento apropiado en el sentido de que la relación beneficio/riesgo sea
+mediante un tratamiento apropiado en el sentido de que la relacin beneficio/riesgo sea
 favorable:
-        -     Úlcera péptica: tratamiento concomitante con agentes antiulcerosos.
--     Infecciones bacterianas agudas y crónicas: tratamiento antibiótico específico; en
-presencia de historial de tuberculosis (reactivación cavernosa) usar sólo bajo la
-protección de fármacos antituberculosos.
--     Micosis sistémicas: tratamiento concomitante antimicótico.
--     Hipertensión de difícil control: combinación de tratamiento antihipertensivo y
+        -     lcera pptica: tratamiento concomitante con agentes antiulcerosos.
+-     Infecciones bacterianas agudas y crnicas: tratamiento antibitico especfico; en
+presencia de historial de tuberculosis (reactivacin cavernosa) usar slo bajo la
+proteccin de frmacos antituberculosos.
+-     Micosis sistmicas: tratamiento concomitante antimictico.
+-     Hipertensin de difcil control: combinacin de tratamiento antihipertensivo y
 controles regulares.
--     Diabetes mellitus: monitorización clínica y adaptación del tratamiento antidiabético.
--     Osteoporosis: administración concomitante de calcio y, cuando se requiera, vitamina
-D. En la osteoporosis severa sólo se ha de administrar en indicaciones vitales o
-durante un corto período.
--     Historial psiquiátrico: monitorización neurológica.
+-     Diabetes mellitus: monitorizacin clnica y adaptacin del tratamiento antidiabtico.
+-     Osteoporosis: administracin concomitante de calcio y, cuando se requiera, vitamina
+D. En la osteoporosis severa slo se ha de administrar en indicaciones vitales o
+durante un corto perodo.
+-     Historial psiquitrico: monitorizacin neurolgica.
 -     Osteomalacia
--     Glaucoma de ángulo estrecho y ancho: monitorización oftalmológica y terapia.
+-     Glaucoma de ngulo estrecho y ancho: monitorizacin oftalmolgica y terapia.
  4.4   ADVERTENCIAS Y PRECAUCIONES ESPECIALES DE EMPLEO
-Dependiendo de la dosis y de la duración del tratamiento tiene lugar un intercambio
+Dependiendo de la dosis y de la duracin del tratamiento tiene lugar un intercambio
 negativo de iones de calcio en el organismo, por lo que se recomienda un tratamiento de
 profilaxis de la osteoporosis.
        Esto se debe tener en cuenta especialmente, si el paciente presenta los siguientes factores de
-riesgo: predisposición familiar, edad avanzada, post-menopausia, aporte insuficiente de
-albúmina y calcio en la dieta diaria, fumadores importantes, así como ausencia de actividad
-física.
+riesgo: predisposicin familiar, edad avanzada, post-menopausia, aporte insuficiente de
+albmina y calcio en la dieta diaria, fumadores importantes, as como ausencia de actividad
+fsica.
        Las medidas preventivas consisten en ingerir suficiente calcio y vitamina D (leche, huevos,
-pescado) y realizar una actividad física. Si fuera conveniente, se podría administrar una
-profilaxis medicamentosa (calcio, vitamina D y para las mujeres, la sustitución hormonal
-con estrógenos). Como medida suplementaria, se puede administrar un tratamiento
-farmacológico a pacientes con factores de riesgo asociados a osteoporosis.
-       En tratamientos prolongados están indicados controles médicos regulares (incluyendo
-controles oftalmológicos a intervalos de 3 meses); se deben asegurar con dosis
+pescado) y realizar una actividad fsica. Si fuera conveniente, se podra administrar una
+profilaxis medicamentosa (calcio, vitamina D y para las mujeres, la sustitucin hormonal
+con estrgenos). Como medida suplementaria, se puede administrar un tratamiento
+farmacolgico a pacientes con factores de riesgo asociados a osteoporosis.
+       En tratamientos prolongados estn indicados controles mdicos regulares (incluyendo
+controles oftalmolgicos a intervalos de 3 meses); se deben asegurar con dosis
 comparativamente elevadas, suplementos adecuados de potasio y restricciones de sodio; los
-niveles séricos de potasio deben ser monitorizados. En pacientes con insuficiencia cardíaca
-severa está indicada una cuidadosa monitorización.
-       En el hipotiroidismo o en la cirrosis hepática, dosis comparativamente bajas pueden ser
-suficientes o puede ser necesaria una reducción de la dosis.
-       Debe tenerse en cuenta que la utilización continuada de prednisona en la población
-pediátrica puede producir pancreatitis aguda grave. También se han observado casos de
-incrementos de la presión intracraneal que puede dar síntomas de tipo cefalea, pérdida de
-visión, parálisis oculomotora y papiledema.
-       Se deberían considerar los siguientes factores de riesgo en el momento de la finalización o
-discontinuación del tratamiento prolongado: exacerbación o recaida de una enfermedad
-subyacente, insuficiencia adrenocortical aguda (particularmente en situaciones de estrés, ej.
-durante infecciones, tras accidentes, aumento de actividad física), síndrome de retirada de
+niveles sricos de potasio deben ser monitorizados. En pacientes con insuficiencia cardaca
+severa est indicada una cuidadosa monitorizacin.
+       En el hipotiroidismo o en la cirrosis heptica, dosis comparativamente bajas pueden ser
+suficientes o puede ser necesaria una reduccin de la dosis.
+       Debe tenerse en cuenta que la utilizacin continuada de prednisona en la poblacin
+peditrica puede producir pancreatitis aguda grave. Tambin se han observado casos de
+incrementos de la presin intracraneal que puede dar sntomas de tipo cefalea, prdida de
+visin, parlisis oculomotora y papiledema.
+       Se deberan considerar los siguientes factores de riesgo en el momento de la finalizacin o
+discontinuacin del tratamiento prolongado: exacerbacin o recaida de una enfermedad
+subyacente, insuficiencia adrenocortical aguda (particularmente en situaciones de estrs, ej.
+durante infecciones, tras accidentes, aumento de actividad fsica), sndrome de retirada de
 cortisona.
-       Enfermedades víricas especiales (varicela y sarampión) pueden tomar un curso
-particularmente severo en pacientes tratados con glucocorticoides. Los niños
-inmunodeprimidos y las personas que todavía no han padecido sarampión o varicela tienen
+       Enfermedades vricas especiales (varicela y sarampin) pueden tomar un curso
+particularmente severo en pacientes tratados con glucocorticoides. Los nios
+inmunodeprimidos y las personas que todava no han padecido sarampin o varicela tienen
 un particular riesgo. En el caso de que estos pacientes tengan contacto durante el
-tratamiento con personas que sufren de sarampión o varicela, deberá iniciarse un
+tratamiento con personas que sufren de sarampin o varicela, deber iniciarse un
 tratamiento preventivo cuando se requiera.
-Influencia en los métodos exploratorios: algunas reacciones cutáneas pueden quedar
+Influencia en los mtodos exploratorios: algunas reacciones cutneas pueden quedar
 inhibidas en los tests de alergia.
        Se informa a los deportistas de que el medicamento contiene un componente que puede
-establecer un resultado analítico de control de dopaje como positivo.
- 4.5   INTERACCIÓN CON con otros medicamentos Y OTRAS FORMAS DE
-INTERACCIÓN
-La acción de prednisona puede verse afectada por la administración de los siguientes
-fármacos:
--     Inductores enzimáticos: El efecto de los corticosteroides puede reducirse si se
-administran simultáneamente carbamazepina, rifampicina, fenitoína o barbitúricos.
--     Inhibidores enzimáticos: El efecto de los corticosteroides puede verse aumentado con
-la administración de inhibidores enzimáticos como eritromicina o ketoconazol.
--     Estrógenos: El empleo concomitante de estrógenos puede alterar el metabolismo de
-los corticosteroides, incluída la metilprednisolona. Las necesidades de
-corticosteroides pueden reducirse en pacientes que toman estrógenos (por ejemplo,
+establecer un resultado analtico de control de dopaje como positivo.
+ 4.5   INTERACCIN CON con otros medicamentos Y OTRAS FORMAS DE
+INTERACCIN
+La accin de prednisona puede verse afectada por la administracin de los siguientes
+frmacos:
+-     Inductores enzimticos: El efecto de los corticosteroides puede reducirse si se
+administran simultneamente carbamazepina, rifampicina, fenitona o barbitricos.
+-     Inhibidores enzimticos: El efecto de los corticosteroides puede verse aumentado con
+la administracin de inhibidores enzimticos como eritromicina o ketoconazol.
+-     Estrgenos: El empleo concomitante de estrgenos puede alterar el metabolismo de
+los corticosteroides, includa la metilprednisolona. Las necesidades de
+corticosteroides pueden reducirse en pacientes que toman estrgenos (por ejemplo,
 anticonceptivos).
--     Antiácidos (aluminio y magnesio): Posible disminución de los niveles plasmáticos de
-prednisona, con posible reducción de su actividad, por disminución de su absorción.
-La administración de prednisona puede afectar a la acción de los siguientes fármacos:
--     Digitálicos: En caso de administración simultánea de prednisona y glucósidos
-digitálicos debe tenerse en cuenta que el efecto de éstos puede potenciarse por la
+-     Anticidos (aluminio y magnesio): Posible disminucin de los niveles plasmticos de
+prednisona, con posible reduccin de su actividad, por disminucin de su absorcin.
+La administracin de prednisona puede afectar a la accin de los siguientes frmacos:
+-     Digitlicos: En caso de administracin simultnea de prednisona y glucsidos
+digitlicos debe tenerse en cuenta que el efecto de stos puede potenciarse por la
 hipocaliemia.
 -     Relajantes musculares: El uso de relajantes musculares no despolarizantes en
-pacientes tratados con corticosteroides sistémicos, puede producir una relajación
+pacientes tratados con corticosteroides sistmicos, puede producir una relajacin
 prolongada (ver Reacciones Adversas).
--     Diuréticos: La administración concomitante de diuréticos puede aumentar la
-excreción de potasio.
+-     Diurticos: La administracin concomitante de diurticos puede aumentar la
+excrecin de potasio.
 -     Anfotericina B: Los corticosteroides pueden potenciar la hipokalemia ocasionada por
 la anfotericina B.
--     Antidiabéticos: Los glucocorticoides pueden reducir el efecto hipoglucemiante de los
-antidiabéticos.
+-     Antidiabticos: Los glucocorticoides pueden reducir el efecto hipoglucemiante de los
+antidiabticos.
 -     Anticoagulantes: Los glucocorticoides pueden reducir el efecto anticoagulante de los
 derivados de la cumarina.
--     Ciclosporina: Debido a la inhibición mutua del metabolismo, ciclosporina y
+-     Ciclosporina: Debido a la inhibicin mutua del metabolismo, ciclosporina y
 prednisona no deben ser administrados conjuntamente, ya que puede incrementarse
-el riesgo de aparición de convulsiones cerebrales.
--     Ciclofosfamida: La administración conjunta de ciclofosfamida con prednisona puede
-dar lugar a variaciones en los niveles plasmáticos de ciclofosfamida, pudiendo
-reducir o aumentar la actividad terapéutica.
--     Antiinflamatorios no esteroídicos: La administración concomitante de
-antiinflamatorios no esteroideos o de agentes antirreumáticos (p. ej., ácido acetil
-salicílico, indometacina) puede incrementar el riesgo de hemorragia gastrointestinal.
--     Las reacciones dérmicas a los tests de alergia podrían verse afectadas.
+el riesgo de aparicin de convulsiones cerebrales.
+-     Ciclofosfamida: La administracin conjunta de ciclofosfamida con prednisona puede
+dar lugar a variaciones en los niveles plasmticos de ciclofosfamida, pudiendo
+reducir o aumentar la actividad teraputica.
+-     Antiinflamatorios no esterodicos: La administracin concomitante de
+antiinflamatorios no esteroideos o de agentes antirreumticos (p. ej., cido acetil
+saliclico, indometacina) puede incrementar el riesgo de hemorragia gastrointestinal.
+-     Las reacciones drmicas a los tests de alergia podran verse afectadas.
  4.6   EMBARAZO Y LACTANCIA
 Los estudios en animales han registrado toxicidad reproductiva (ver apartado 5.3 Datos
-preclínicos sobre seguridad). Hasta la fecha, la utilización de prednisona en mujeres
-embarazadas no se ha asociado a efectos adversos en el feto o recién nacido, sin embargo,
+preclnicos sobre seguridad). Hasta la fecha, la utilizacin de prednisona en mujeres
+embarazadas no se ha asociado a efectos adversos en el feto o recin nacido, sin embargo,
 no se pueden excluir los trastornos de crecimiento intrauterino causados por los
 glucocorticoides en tratamientos prolongados. En el caso de tratamientos cercanos al final
-del embarazo, existe riesgo de atrofia del córtex adrenal fetal, que requerirá de una terapia
-de sustitución en el recién nacido.
+del embarazo, existe riesgo de atrofia del crtex adrenal fetal, que requerir de una terapia
+de sustitucin en el recin nacido.
        Durante el embarazo o en caso de que exista posibilidad de embarazo, el tratamiento debe
-limitarse a los casos absolutamente necesarios (tratamientos de restauración hormonal, etc).
-La prednisona y la prednisolona se han utilizado con éxito para prevenir el distres
-respiratorio en prematuros nacidos entre la semana 28 y 36 de gestación. La mujer
-embarazada debe consultar al médico en caso de aparición de síntomas de enfermedades
-agudas: infecciosas, digestivas o alteraciones psíquicas.
+limitarse a los casos absolutamente necesarios (tratamientos de restauracin hormonal, etc).
+La prednisona y la prednisolona se han utilizado con xito para prevenir el distres
+respiratorio en prematuros nacidos entre la semana 28 y 36 de gestacin. La mujer
+embarazada debe consultar al mdico en caso de aparicin de sntomas de enfermedades
+agudas: infecciosas, digestivas o alteraciones psquicas.
        Los glucocorticoides se excretan con la leche materna, aunque la prednisona se excreta en
-mínimas cantidades. No se ha reportado ningún caso de daño en el niño, sin embargo,
-tratamientos prolongados con dosis elevadas pudieran afectar a la función adrenal del
-lactante, por lo que se recomienda monitorización del mismo. No obstante, durante el
-período de lactancia, sólo se administrarán glucocorticoides en casos de clara necesidad. Si
-se requieren dosis muy elevadas por razones terapéuticas, se debe interrumpir la lactancia.
+mnimas cantidades. No se ha reportado ningn caso de dao en el nio, sin embargo,
+tratamientos prolongados con dosis elevadas pudieran afectar a la funcin adrenal del
+lactante, por lo que se recomienda monitorizacin del mismo. No obstante, durante el
+perodo de lactancia, slo se administrarn glucocorticoides en casos de clara necesidad. Si
+se requieren dosis muy elevadas por razones teraputicas, se debe interrumpir la lactancia.
  4.7 EFECTOS SOBRE LA CAPACIDAD PARA CONDUCIR Y UTILIZAR
 MAQUINARIA
 Debido a que en tratamientos prolongados con glucocorticoides puede producirse una
-disminución de la agudeza visual por opacificación del cristalino, en algunos casos podría
+disminucin de la agudeza visual por opacificacin del cristalino, en algunos casos podra
 verse afectada la capacidad para conducir y utililizar maquinaria
  4.8    REACCIONES ADVERSAS
-En tratamientos de corta duración con prednisona la incidencia de aparición de reacciones
-adversas es baja. No obstante deberá tenerse en cuenta la posible aparición de úlceras
-gástricas y duodenales (con frecuencia debidas al estrés), que pueden seguir un curso
-asintomático, así como una reducción de la tolerancia a la glucosa y una menor resistencia
+En tratamientos de corta duracin con prednisona la incidencia de aparicin de reacciones
+adversas es baja. No obstante deber tenerse en cuenta la posible aparicin de lceras
+gstricas y duodenales (con frecuencia debidas al estrs), que pueden seguir un curso
+asintomtico, as como una reduccin de la tolerancia a la glucosa y una menor resistencia
 a las infecciones.
-       En caso de tratamientos de larga duración con glucocorticoides pueden aparecer los
+       En caso de tratamientos de larga duracin con glucocorticoides pueden aparecer los
 siguientes efectos secundarios:
--     Sistema endocrino: Síndrome de Cushing. Obesidad faciotroncular con cara de luna
-llena, alteraciones en la secreción de hormonas sexuales (amenorrea, hirsutismo,
+-     Sistema endocrino: Sndrome de Cushing. Obesidad faciotroncular con cara de luna
+llena, alteraciones en la secrecin de hormonas sexuales (amenorrea, hirsutismo,
 impotencia).
--     Dermatológicos: Acné esteroideo, retrasos en el tiempo de cicatrización de heridas,
-aparición de estrías.
--     Sistema musculoesquelético: Atrofia y debilidad muscular, osteoporosis.
--     Oftalmológicos: Glaucoma, cataratas.
--     Sistema nervioso central:Depresión, irritabilidad, euforia, aumento del apetito y
+-     Dermatolgicos: Acn esteroideo, retrasos en el tiempo de cicatrizacin de heridas,
+aparicin de estras.
+-     Sistema musculoesqueltico: Atrofia y debilidad muscular, osteoporosis.
+-     Oftalmolgicos: Glaucoma, cataratas.
+-     Sistema nervioso central:Depresin, irritabilidad, euforia, aumento del apetito y
 vigor, pseudotumor cerebral, manifestaciones de epilepsia latente.
--     Sistema digestivo: Úlceras gástricas y duodenales, hemorragias gastrointestinales.
--     Metabolismo: Reducción de la tolerancia a la glucosa, diabetes mellitus. Alteraciones
-electrolíticas tales como retención de sodio con formación de edemas y excreción
-aumentada de potasio. Inactividad o atrofia del córtex adrenal, retraso de crecimiento
-en los niños.
-Sistema cardiovascular:Hipertensión arterial.
--     Sistema inmunitario y hematopoyético: Linfopenia, eosinopenia, policitemia,
+-     Sistema digestivo: lceras gstricas y duodenales, hemorragias gastrointestinales.
+-     Metabolismo: Reduccin de la tolerancia a la glucosa, diabetes mellitus. Alteraciones
+electrolticas tales como retencin de sodio con formacin de edemas y excrecin
+aumentada de potasio. Inactividad o atrofia del crtex adrenal, retraso de crecimiento
+en los nios.
+Sistema cardiovascular:Hipertensin arterial.
+-     Sistema inmunitario y hematopoytico: Linfopenia, eosinopenia, policitemia,
 empeoramiento de los procesos inmunes, enmascaramiento de infecciones.
                                                                                                        MINISTERIO
-Se tendrá en cuenta que si se realiza una reducción demasiado rápida de la dosis en
-tratamientos de larga duración podría darse alguno de los siguientes síntomas: mialgias,
-artralgias, disnea, anorexia, náuseas, vómitos, fiebre, hipotensión, hipoglucemia o
+Se tendr en cuenta que si se realiza una reduccin demasiado rpida de la dosis en
+tratamientos de larga duracin podra darse alguno de los siguientes sntomas: mialgias,
+artralgias, disnea, anorexia, nuseas, vmitos, fiebre, hipotensin, hipoglucemia o
 insuficiencia adrenocortical aguda que puede llegar a ser fatal.
- 4.9     SOBREDOSIFICACIÓN
+ 4.9     SOBREDOSIFICACIN
 No se conocen intoxicaciones agudas con prednisona. En el caso de sobredosis se espera
 que ocurran en mayor grado las reacciones adversas (ver apartado 4.8), especialmente del
-sistema endocrinológico, metabolismo y balance electrolítico.
-        La sobredosis puede provocar excitación, ansiedad, depresión, confusión mental, espasmos
-o hemorragias gastrointestinales, hiperglucemia, hipertensión arterial y edema. El
-tratamiento debe incluir medidas para contrarrestar la sintomatología, óxigeno,
-fluidoterapia, correcta ingesta de líquidos y mantenimiento de la temperatura corporal.
-Deberán monitorizarse de forma estrecha los niveles de electrolitos en sangre y orina,
+sistema endocrinolgico, metabolismo y balance electroltico.
+        La sobredosis puede provocar excitacin, ansiedad, depresin, confusin mental, espasmos
+o hemorragias gastrointestinales, hiperglucemia, hipertensin arterial y edema. El
+tratamiento debe incluir medidas para contrarrestar la sintomatologa, xigeno,
+fluidoterapia, correcta ingesta de lquidos y mantenimiento de la temperatura corporal.
+Debern monitorizarse de forma estrecha los niveles de electrolitos en sangre y orina,
 especialmente en lo que respecta a los niveles de sodio y potasio. Por otra parte, la
-administración de barbitúricos pueden reducir la vida media plasmática de la prednisona.
+administracin de barbitricos pueden reducir la vida media plasmtica de la prednisona.
  
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	5.1.   PROPIEDADES FARMACODINÁMICAS
-Código ATC: H02AB
-Grupo farmacoterapéutico: Corticosteroides sistémicos solos: Glucocorticoides.
-        El glucocorticoide no fluorado prednisona se utiliza en tratamientos sistémicos y afecta,
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	5.1.   PROPIEDADES FARMACODINMICAS
+Cdigo ATC: H02AB
+Grupo farmacoteraputico: Corticosteroides sistmicos solos: Glucocorticoides.
+        El glucocorticoide no fluorado prednisona se utiliza en tratamientos sistmicos y afecta,
 dependiendo de la dosis, al metabolismo de casi todos los tejidos. Desde el punto de vista
-fisiológico, este efecto es vital para el mantenimiento de la homeostasis del organismo en
-reposo y en esfuerzo, así como para la regulación de las actividades del sistema
-inmunológico.
-        En el caso de la insuficiencia del córtex adrenal, la prednisona puede sustituir a la
-hidrocortisona endógena. Influencia (a través de otros factores) el metabolismo de los
-hidratos de carbono, proteínas y grasas. El efecto de 5 mg de prednisona es equivalente al
+fisiolgico, este efecto es vital para el mantenimiento de la homeostasis del organismo en
+reposo y en esfuerzo, as como para la regulacin de las actividades del sistema
+inmunolgico.
+        En el caso de la insuficiencia del crtex adrenal, la prednisona puede sustituir a la
+hidrocortisona endgena. Influencia (a travs de otros factores) el metabolismo de los
+hidratos de carbono, protenas y grasas. El efecto de 5 mg de prednisona es equivalente al
 de 20 mg de hidrocortisona. Debido al escaso efecto mineralocorticoide de la prednisona, es
 necesario administrar un mineralocorticoide adicional en el tratamiento sustitutivo en caso
 de insuficiencia adrenocortical.
-        En el síndrome adrenogenital, la prednisona sustituye al cortisol que falta debido al defecto
-de un enzima e inhibe la excesiva formación de corticotropina de la hipófisis, así como de
-andrógenos por el córtex adrenal. Si el defecto enzimático afecta también a la síntesis de
-mineralocorticoides, éste deberá también ser adicionalmente sustituido.
-        A dosis mayores a las necesarias para la sustitución, la prednisona tiene un rápido efecto
-antiflogístico (antiexudativo y antiproliferativo) y un retrasado efecto inmunosupresor.
-Inhibe la quimiotaxis y actividad de las células del sistema inmunológico, así como la
-liberación y efecto de mediadores de la inflamación y reacciones inmunes, ej. enzimas
-lisosomales, prostaglandinas y leucotrienos. En la obstrucción bronquial se potencia el
-efecto de los broncodilatadores betamiméticos (efecto permisivo). El tratamiento
-prolongado con altas dosis lleva a la involución del sistema inmunologico y del córtex
-adrenal. El efecto mineralotrópico, que la hidrocortisona claramente posee y que es aún
-detectable en la prednisona, puede requerir de la monitorización de los electrolitos séricos.
-El efecto de la prednisona en la obstrucción de las vías aéreas está esencialmente basado en
-la inhibición de los procesos inflamatorios, supresión o prevención del edema de mucosa,
-inhibición de la obstrucción bronquial, inhibición o restricción de la producción de moco,
-así como en la reducción de la viscosidad del moco. Estos efectos se deben a los siguientes
-mecanismos: cierre vascular y estabilización de la membrana, normalización de la respuesta
-de la musculatura bronquial a los 2-simpaticomiméticos, que han sido reducidos debido al
-permanente uso, atenuación de la reacción de tipo I desde la segunda semana de inicio del
+        En el sndrome adrenogenital, la prednisona sustituye al cortisol que falta debido al defecto
+de un enzima e inhibe la excesiva formacin de corticotropina de la hipfisis, as como de
+andrgenos por el crtex adrenal. Si el defecto enzimtico afecta tambin a la sntesis de
+mineralocorticoides, ste deber tambin ser adicionalmente sustituido.
+        A dosis mayores a las necesarias para la sustitucin, la prednisona tiene un rpido efecto
+antiflogstico (antiexudativo y antiproliferativo) y un retrasado efecto inmunosupresor.
+Inhibe la quimiotaxis y actividad de las clulas del sistema inmunolgico, as como la
+liberacin y efecto de mediadores de la inflamacin y reacciones inmunes, ej. enzimas
+lisosomales, prostaglandinas y leucotrienos. En la obstruccin bronquial se potencia el
+efecto de los broncodilatadores betamimticos (efecto permisivo). El tratamiento
+prolongado con altas dosis lleva a la involucin del sistema inmunologico y del crtex
+adrenal. El efecto mineralotrpico, que la hidrocortisona claramente posee y que es an
+detectable en la prednisona, puede requerir de la monitorizacin de los electrolitos sricos.
+El efecto de la prednisona en la obstruccin de las vas areas est esencialmente basado en
+la inhibicin de los procesos inflamatorios, supresin o prevencin del edema de mucosa,
+inhibicin de la obstruccin bronquial, inhibicin o restriccin de la produccin de moco,
+as como en la reduccin de la viscosidad del moco. Estos efectos se deben a los siguientes
+mecanismos: cierre vascular y estabilizacin de la membrana, normalizacin de la respuesta
+de la musculatura bronquial a los 2-simpaticomimticos, que han sido reducidos debido al
+permanente uso, atenuacin de la reaccin de tipo I desde la segunda semana de inicio del
 tratamiento.
- 5.2.   PROPIEDADES FARMACOCINÉTICAS
-Absorción
-La prednisona se absorbe rápida y casi completamente después de su administración por vía
-oral, la concentración plasmática máxima se alcanza entre 1 y 2 horas después de su
-administración.
-        Distribución
-Se une de forma reversible a la transcortina y a la albúmina plasmática y se distribuye por
-el organismo de forma amplia. Su volumen aparente de distribución va de 0,4 a 1l/kg.
+ 5.2.   PROPIEDADES FARMACOCINTICAS
+Absorcin
+La prednisona se absorbe rpida y casi completamente despus de su administracin por va
+oral, la concentracin plasmtica mxima se alcanza entre 1 y 2 horas despus de su
+administracin.
+        Distribucin
+Se une de forma reversible a la transcortina y a la albmina plasmtica y se distribuye por
+el organismo de forma amplia. Su volumen aparente de distribucin va de 0,4 a 1l/kg.
         Metabolismo
-Entre el 80 y el 100% de la prednisona sufre efecto de primer paso hepático y es
+Entre el 80 y el 100% de la prednisona sufre efecto de primer paso heptico y es
 metabolizada a prednisolona, para ser activa. Esta se metaboliza predominantemente en el
-hígado, un 70 % por glucuronidación y alrededor del 30% por sulfatación. Se produce una
-conversión parcial a 11, 17-dihidroxiandrosta-1, 4-dien-3-ona y a 1,4-regnadien-20-ol,
+hgado, un 70 % por glucuronidacin y alrededor del 30% por sulfatacin. Se produce una
+conversin parcial a 11, 17-dihidroxiandrosta-1, 4-dien-3-ona y a 1,4-regnadien-20-ol,
 metabolitos hormonalmente inactivos. La prednisona y prednisolona pasan a la leche
-materna en pequeña cantidad (0,07-0,23% de la dosis). La relación concentración en
-leche/plasma aumenta con dosis mayores (25% de la concentración sérica en la leche a la
-dosis de 80mg/día de prednisolona).
-        Eliminación
-La eliminación se realiza principalmente por vía renal. Sólo una mínima proporción de
-prednisona aparece en la orina de forma inalterada. La semivida de eliminación plasmática
-es de unas 3 horas pero su semivida biológica asciende a 18-36 h.
-        En caso de que existan trastornos severos de la función hepática la semivida se encuentra
+materna en pequea cantidad (0,07-0,23% de la dosis). La relacin concentracin en
+leche/plasma aumenta con dosis mayores (25% de la concentracin srica en la leche a la
+dosis de 80mg/da de prednisolona).
+        Eliminacin
+La eliminacin se realiza principalmente por va renal. Slo una mnima proporcin de
+prednisona aparece en la orina de forma inalterada. La semivida de eliminacin plasmtica
+es de unas 3 horas pero su semivida biolgica asciende a 18-36 h.
+        En caso de que existan trastornos severos de la funcin heptica la semivida se encuentra
 aumentada.
- 5.3.   DATOS PRECLÍNICOS SOBRE SEGURIDAD
+ 5.3.   DATOS PRECLNICOS SOBRE SEGURIDAD
 Toxicidad aguda:
 En estudios de toxicidad aguda realizados con prednisolona y prednisona en ratas , la
 DL50 fue de 240 mg prednisolona/Kg de peso corporal.
         En humanos, dosis de hasta 200mg de prednisona son bien toleradas. En ciertas
-indicaciones (ej. formas específicas de shock, shock pulmonar o para la inmunosupresión
-tras el transplante de órganos) se recomiendan dosis de hasta 3000 mg de prednisolona.
-        Toxicidad crónica:
-Tras varias semanas de administración a cobayas de 0,5 a 5 mg/Kg de peso y de 4mg/Kg de
-peso en perros, se han descrito efectos histotóxicos como necrosis muscular.
- En ratas, tras la administración diaria de prednisolona (33 mg/Kg de peso) por vía
-intraperitoneal durante 7 a 14 días, se observaron alteraciones en los islotes de Langerhans.
-En conejos se indujo daño hepático con una dosis diaria de 2 a 3 mg/Kg de peso durante 2
+indicaciones (ej. formas especficas de shock, shock pulmonar o para la inmunosupresin
+tras el transplante de rganos) se recomiendan dosis de hasta 3000 mg de prednisolona.
+        Toxicidad crnica:
+Tras varias semanas de administracin a cobayas de 0,5 a 5 mg/Kg de peso y de 4mg/Kg de
+peso en perros, se han descrito efectos histotxicos como necrosis muscular.
+ En ratas, tras la administracin diaria de prednisolona (33 mg/Kg de peso) por va
+intraperitoneal durante 7 a 14 das, se observaron alteraciones en los islotes de Langerhans.
+En conejos se indujo dao heptico con una dosis diaria de 2 a 3 mg/Kg de peso durante 2
 a 4 semanas.
-        Potencial mutagénico y teratogénico:
-Los efectos mutagénicos de la prednisolona y de la prednisona no han sido suficientemente
-investigados, aunque existen informes preliminares que parecen indicar efecto mutagénico.
+        Potencial mutagnico y teratognico:
+Los efectos mutagnicos de la prednisolona y de la prednisona no han sido suficientemente
+investigados, aunque existen informes preliminares que parecen indicar efecto mutagnico.
         No se han realizado estudios a largo plazo en animales en los que se haya investigado el
-efecto teratogénico.
-        Toxicidad en la reproducción:
-En experimentos realizados en ratones, hamsters y conejos, la prednisolona causó paladar
-hendido. La administración parenteral en ratas mostró una leve anomalía en cráneo,
-mandíbula y lengua. Se observaron igualmente trastornos del crecimiento intrauterino.
+efecto teratognico.
+        Toxicidad en la reproduccin:
+En experimentos realizados en ratones, hamsters y conejos, la prednisolona caus paladar
+hendido. La administracin parenteral en ratas mostr una leve anomala en crneo,
+mandbula y lengua. Se observaron igualmente trastornos del crecimiento intrauterino.
         En humanos, unos 200 (140 prednisona, 60 prednisolona) casos publicados no han indicado
-que exista mayor riesgo de malformaciones, aunque el número de casos no es significativo
-como para descartar que existan estos riesgos. La experiencia clínica con glucocorticoides
-durante el primer trimestre del embarazo no ha indicado hasta ahora ningún efecto
-teratogénico en humanos.
-        Administrado a altas dosis y por un período de tiempo prolongado (30 mg/día durante al
-menos 4 semanas) la prednisolona ha causado trastornos reversibles de la espermatogénesis
-que persistieron durante varios meses tras el cese de la administración del fármaco.
+que exista mayor riesgo de malformaciones, aunque el nmero de casos no es significativo
+como para descartar que existan estos riesgos. La experiencia clnica con glucocorticoides
+durante el primer trimestre del embarazo no ha indicado hasta ahora ningn efecto
+teratognico en humanos.
+        Administrado a altas dosis y por un perodo de tiempo prolongado (30 mg/da durante al
+menos 4 semanas) la prednisolona ha causado trastornos reversibles de la espermatognesis
+que persistieron durante varios meses tras el cese de la administracin del frmaco.
  
-6.     DATOS FARMACÉUTICOS
-	6.1    RELACIÓN DE EXCIPIENTES
-Lactosa monohidrato, almidón de maíz, povidona, carboximetilalmidón de sodio Tipo B,
+6.     DATOS FARMACUTICOS
+	6.1    RELACIN DE EXCIPIENTES
+Lactosa monohidrato, almidn de maz, povidona, carboximetilalmidn de sodio Tipo B,
 talco, estearato de magnesio y agua purificada.
 6.2    INCOMPATIBILIDADES
 No se han descrito.
- 6.3    PERÍODO DE VALIDEZ
-5 años.
- 6.4.   PRECAUCIONES ESPECIALES DE CONSERVACIÓN
+ 6.3    PERODO DE VALIDEZ
+5 aos.
+ 6.4.   PRECAUCIONES ESPECIALES DE CONSERVACIN
 Ninguna especial.
  6.5.   NATURALEZA Y CONTENIDO DEL ENVASE
 Envases con 30comprimidos.
 Placa de blister PVC/aluminio
- 6.6    INSTRUCCIONES DE USO/MANIPULACIÓN
+ 6.6    INSTRUCCIONES DE USO/MANIPULACIN
 Ninguna especial
  
-7.     TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
+7.     TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
 	
-8.    NÚMERO DE AUTORIZACIÓN
+8.    NMERO DE AUTORIZACIN
 	
-9.    FECHA DE LA PRIMERA AUTORIZACIÓN O DE LA RENOVACIÓN DE LA
-	10. FECHA DE LA REVISIÓN DEL TEXTO
+9.    FECHA DE LA PRIMERA AUTORIZACIN O DE LA RENOVACIN DE LA
+	10. FECHA DE LA REVISIN DEL TEXTO
        Noviembre, 2002
 
 	 
-      DACORTÍN 30 mg comprimidos , 500 comprimidos
+      DACORTN 30 mg comprimidos , 500 comprimidos
          Prospectos de medicamentos.

@@ -1,9 +1,9 @@
 TALCID 500 mg comprimidos masticables, 50 comprimidos
-	Información Basica del medicamento Toda la información del medicamento 
-1.    DENOMINACIÓN DEL MEDICAMENTO
-	TALCID® 500 mg comprimidos masticables
-TALCID® 500 mg pastillas de goma
-TALCID® 1000 mg suspensión oral
+	Informacin Basica del medicamento Toda la informacin del medicamento 
+1.    DENOMINACIN DEL MEDICAMENTO
+	TALCID 500 mg comprimidos masticables
+TALCID 500 mg pastillas de goma
+TALCID 1000 mg suspensin oral
  
 2.    COMPOSICION CUALITATIVA Y CUANTITATIVA
 	      Cada comprimido masticable contiene:
@@ -12,125 +12,125 @@ Hidrotalcita, 500 mg
 Hidrotalcita, 500 mg
        Cada sobre de 10 ml contiene:
 Hidrotalcita, 1000 mg
-       Excipientes, ver epígrafe 6.1
+       Excipientes, ver epgrafe 6.1
  
 3.    FORMA FARMACEUTICA
 	      Talcid 500 mg comprimidos masticables:
 Comprimidos masticables redondos y de color blanco.
        Talcid 500 mg pastillas de goma
 Pastillas de goma de color beige.
-       Talcid 1000 mg suspensión oral
-Suspensión oral de color blanco.
+       Talcid 1000 mg suspensin oral
+Suspensin oral de color blanco.
  
 4.    DATOS CLINICOS
-	4.1   Indicaciones terapéuticas
-       Alivio sintomático de las molestias gástricas ocasionales relacionadas con hiperacidez
-(acidez de estómago, ardores).
- 4.2   Posología y forma de administración
-       Vía oral
-       Adultos y mayores de 12 años:
-       La dosis es de 500 mg a 1000 mg de hidrotalcita, 3 ó 4 veces al día, 1-2 horas después de las
-comidas o al sentir molestias gástricas.
+	4.1   Indicaciones teraputicas
+       Alivio sintomtico de las molestias gstricas ocasionales relacionadas con hiperacidez
+(acidez de estmago, ardores).
+ 4.2   Posologa y forma de administracin
+       Va oral
+       Adultos y mayores de 12 aos:
+       La dosis es de 500 mg a 1000 mg de hidrotalcita, 3  4 veces al da, 1-2 horas despus de las
+comidas o al sentir molestias gstricas.
        La dosis diaria no debe superar los 4 gramos de hidrotalcita (8 comprimidos o pastillas de goma
 o 4 sobres)
        Talcid 500 mg comprimidos masticables: Los comprimidos masticables deben masticarse antes
 de tragarse.
 Talcid 500 mg pastillas de goma: Las pastillas de goma se deben chupar o masticar antes de
 tragarse.
-Talcid 1000 mg suspensión oral: Se puede tomar el medicamento directamente del sobre.
-       No debe tomarse con bebidas ácidas como zumos de frutas o vino, ni con con otros medicamentos,
+Talcid 1000 mg suspensin oral: Se puede tomar el medicamento directamente del sobre.
+       No debe tomarse con bebidas cidas como zumos de frutas o vino, ni con con otros medicamentos,
 especialmente los medicamentos efervescentes.
-       No debe utilizarse durante más de 14 días.
-       Uso en niños:No debe administrase a niños menores de 12 años ya que no hay suficiente
-experiencia en este grupo de población.
+       No debe utilizarse durante ms de 14 das.
+       Uso en nios:No debe administrase a nios menores de 12 aos ya que no hay suficiente
+experiencia en este grupo de poblacin.
        Uso en pacientes con insuficiencia renal: No debe ser utilizado por pacientes con insuficiencia
-renal grave y se debe tener precaución en pacientes con insuficiencia renal de leve a moderada
-(ver epígrafes 4.3 Contraindicaciones y 4.4 Advertencias y precauciones especiales de empleo)
+renal grave y se debe tener precaucin en pacientes con insuficiencia renal de leve a moderada
+(ver epgrafes 4.3 Contraindicaciones y 4.4 Advertencias y precauciones especiales de empleo)
  4.3   Contraindicaciones
        Hipersensibilidad al principio activo o a cualquiera de los componentes de este
 medicamento.
        Insuficiencia renal grave (aclaramiento de creatinina < 30 ml/min) ya que puede haber
-acumulación de los iones aluminio y magnesio en el organismo.
+acumulacin de los iones aluminio y magnesio en el organismo.
        Hipofosfatemia.
-       Obstrucción intestinal.
+       Obstruccin intestinal.
  4.4   Advertencias y precauciones especiales de empleo
-       Si los síntomas empeoran o si a pesar del tratamiento persisten más de 14 días o recurren, se
-debe realizar un examen clínico para eliminar el riesgo de una enfermedad subyacente grave,
-por ejemplo una úlcera péptica o un proceso maligno.
-       No debe administrarse a menores de 12 años.
-       Los pacientes con insuficiencia renal de leve a moderada (aclaración de creatinina  30
-ml/min), deben tomar este medicamento con precaución: Se deben evitar las dosis altas en este
-tipo de pacientes ya que existe el riesgo de intoxicación por hipermagnesemia e
+       Si los sntomas empeoran o si a pesar del tratamiento persisten ms de 14 das o recurren, se
+debe realizar un examen clnico para eliminar el riesgo de una enfermedad subyacente grave,
+por ejemplo una lcera pptica o un proceso maligno.
+       No debe administrarse a menores de 12 aos.
+       Los pacientes con insuficiencia renal de leve a moderada (aclaracin de creatinina  30
+ml/min), deben tomar este medicamento con precaucin: Se deben evitar las dosis altas en este
+tipo de pacientes ya que existe el riesgo de intoxicacin por hipermagnesemia e
 hiperaluminemia.
-Tratamientos crónicos en este tipo de pacientes pueden dar lugar a encefalopatías (intoxicación
+Tratamientos crnicos en este tipo de pacientes pueden dar lugar a encefalopatas (intoxicacin
 por aluminio) o hipermagnesemia.
-        Se administrará con precaución en pacientes con dieta baja en fósforo, diarrea,
-malabsorción o trasplante renal, ya que las sales de aluminio tienden a formar fosfatos
-insolubles en el intestino, disminuyendo su absorción y excretándose en las heces. En estos
+        Se administrar con precaucin en pacientes con dieta baja en fsforo, diarrea,
+malabsorcin o trasplante renal, ya que las sales de aluminio tienden a formar fosfatos
+insolubles en el intestino, disminuyendo su absorcin y excretndose en las heces. En estos
 enfermos y sobre todo con tratamientos prolongados, se puede provocar hipofosfatemia
 (anorexia, debilidad muscular, malestar general, etc. ) y osteomalacia, osteoporosis y
-fracturas sobre todo en pacientes con otras enfermedades óseas. Se deberá evitar el uso
-crónico de este medicamento.
-       En caso de tratamiento prolongado se deben monitorizar los niveles sanguíneos de aluminio y
+fracturas sobre todo en pacientes con otras enfermedades seas. Se deber evitar el uso
+crnico de este medicamento.
+       En caso de tratamiento prolongado se deben monitorizar los niveles sanguneos de aluminio y
 no deben superar los 40 microgramos por litro.
-       No se recomienda es uso de antiácidos que contienen aluminio en pacientes con la enfermedad
+       No se recomienda es uso de anticidos que contienen aluminio en pacientes con la enfermedad
 de Alzheimer. Las investigaciones sugieren que el aluminio puede contribuir al desarrollo de la
-enfermedad, ya que se ha demostrado que se concentra en la maraña de neurofibrillas del tejido
+enfermedad, ya que se ha demostrado que se concentra en la maraa de neurofibrillas del tejido
 cerebral.
-         Se evaluará la relación beneficio-riesgo en las siguientes situaciones clínicas:
--     Pacientes que presenten apendicitis o síntomas de apendicitis ya que los efectos laxantes
-o astringentes pueden aumentar el peligro de perforación o ruptura.
--      Pacientes con Ileostomía ya que aumenta el riesgo de desequilibrio de líquidos o de
-electrolítos.
--    Pacientes con estreñimiento o impactación fecal ya que pueden exacerbarse.
--    Pacientes con obstrucción del píloro.
+         Se evaluar la relacin beneficio-riesgo en las siguientes situaciones clnicas:
+-     Pacientes que presenten apendicitis o sntomas de apendicitis ya que los efectos laxantes
+o astringentes pueden aumentar el peligro de perforacin o ruptura.
+-      Pacientes con Ileostoma ya que aumenta el riesgo de desequilibrio de lquidos o de
+electroltos.
+-    Pacientes con estreimiento o impactacin fecal ya que pueden exacerbarse.
+-    Pacientes con obstruccin del ploro.
 -    Pacientes con hemorroides ya que pueden exacerbarse.
-         Los pacientes con úlcera gástrica o duodenal deberán ser examinados para evaluar la posible
-infección por H. pylori. En caso de un hallazgo positivo se deberá considerar una terapia de
-erradicación reconocida.
+         Los pacientes con lcera gstrica o duodenal debern ser examinados para evaluar la posible
+infeccin por H. pylori. En caso de un hallazgo positivo se deber considerar una terapia de
+erradicacin reconocida.
          Advertencias sobre excipientes
         Talcid 500 mg pastillas de goma contiene glucosa y sacarosa, los pacientes con intolerancia
-hereditaria a la fructosa, problemas de absorción de glucosa o galactosa, o insuficiencia de
+hereditaria a la fructosa, problemas de absorcin de glucosa o galactosa, o insuficiencia de
 sacarasa-isomaltasa, no deben tomar este medicamento. Puede perjudicar los dientes.
 Los pacientes con diabetes mellitus deben tener en cuenta que este medicamento contiene 1067
 mg de sacarosa y 1739 mg de glucosa.
-4.5 Interacción con con otros medicamentos y otras formas de interacción
-         No se debe tomar hidrotalcita simultáneamente con ciertos medicamentos (p.ej.: con glicósidos
-cardiacos (digoxina), tetraciclinas, ketoconazol, cumarinas, preparaciones con hierro, ácido
-quenodesoxicólico, cimetidina, anticolinérgicos, isoniazida, carbenoxolona, quinidina,
+4.5 Interaccin con con otros medicamentos y otras formas de interaccin
+         No se debe tomar hidrotalcita simultneamente con ciertos medicamentos (p.ej.: con glicsidos
+cardiacos (digoxina), tetraciclinas, ketoconazol, cumarinas, preparaciones con hierro, cido
+quenodesoxiclico, cimetidina, anticolinrgicos, isoniazida, carbenoxolona, quinidina,
 fenobarbital, salicilatos o derivados de quinolonas como norfloxacio, ciprofloxacino u
-ofloxacino), ya que la absorción de estos medicamentos puede verse afectada. En general,
-cualquier medicamento debe tomarse 1-2 horas antes de la administración de hidrotalcita para
-que la absorción de los con otros medicamentos no se vea afectada.
-El efecto alcalinizante de la orina producido por hidrotalcita puede influir la excreción renal de
-algunos fármacos. Esto puede, por ejemplo, reducir los niveles de salicilato o elevar los niveles
+ofloxacino), ya que la absorcin de estos medicamentos puede verse afectada. En general,
+cualquier medicamento debe tomarse 1-2 horas antes de la administracin de hidrotalcita para
+que la absorcin de los con otros medicamentos no se vea afectada.
+El efecto alcalinizante de la orina producido por hidrotalcita puede influir la excrecin renal de
+algunos frmacos. Esto puede, por ejemplo, reducir los niveles de salicilato o elevar los niveles
 de quinidina.
-         Debe evitarse la administración simultánea de este medicamento con bebidas ácidas como los
-zumos de fruta, vino, etc. y con comprimidos efervescentes que contienen ácido cítrico o
-tartárico ya que estos aumentan la absorción intestinal del aluminio.
-         Por su contenido en magnesio la administración conjunta de este medicamento con fosfato
-sódico de celulosa puede dar lugar a la unión del magnesio, se debe advertir a los pacientes
-que no tomen este medicamento en la hora anterior o posterior a la toma del fosfato sódico
+         Debe evitarse la administracin simultnea de este medicamento con bebidas cidas como los
+zumos de fruta, vino, etc. y con comprimidos efervescentes que contienen cido ctrico o
+tartrico ya que estos aumentan la absorcin intestinal del aluminio.
+         Por su contenido en magnesio la administracin conjunta de este medicamento con fosfato
+sdico de celulosa puede dar lugar a la unin del magnesio, se debe advertir a los pacientes
+que no tomen este medicamento en la hora anterior o posterior a la toma del fosfato sdico
 de celulosa.
          No administrar conjuntamente con mecamilamina o metenamina ya que puede disminuir la
 eficacia de estos medicamentos.
          No administrar conjuntamente con poliestireno sulfonato de sodio ya que puede verse
-afectada la neutralización del ácido gástrico, dando lugar a una posible alcalosis sistémica.
-         Interacción con pruebas diagnósticas:
+afectada la neutralizacin del cido gstrico, dando lugar a una posible alcalosis sistmica.
+         Interaccin con pruebas diagnsticas:
                                                                                                               MINISTERIO
-El uso conjunto de antiácidos puede antagonizar los efectos de pentagastrin e histamina en
-la evaluación de la función secretora de ácido gástrico. Por este motivo no se recomienda la
-administración de antiácidos en la mañana que se va a realizar la prueba.
+El uso conjunto de anticidos puede antagonizar los efectos de pentagastrin e histamina en
+la evaluacin de la funcin secretora de cido gstrico. Por este motivo no se recomienda la
+administracin de anticidos en la maana que se va a realizar la prueba.
  4.6    Embarazo y lactancia
-        Se debe valorar la relación beneficio-riesgo antes de utilizar este medicamento en mujeres
+        Se debe valorar la relacin beneficio-riesgo antes de utilizar este medicamento en mujeres
 embarazadas. Se han realizado estudios en humanos en neonatos prematuros, en los que se
-observó acumulación de aluminio en los huesos. Es probable que ocurra lo mismo en los fetos
-en el útero.
+observ acumulacin de aluminio en los huesos. Es probable que ocurra lo mismo en los fetos
+en el tero.
         Hidrotalcita solamente debe administrarse durante cortos periodos de tiempo durante el
 embarazo para evitar la sobredosis de aluminio en el feto. Los estudios en animales han
-mostrado que la administración de sales de aluminio causa efectos perjudiciales en la
+mostrado que la administracin de sales de aluminio causa efectos perjudiciales en la
 descendencia (ver apartado 5.3).
-        Tras la exposición durante el embarazo, la excreción de aluminio en la leche materna está
+        Tras la exposicin durante el embarazo, la excrecin de aluminio en la leche materna est
 elevada temporalmente.
         Lactancia:
 No se han detectado problemas en humanos. Cierta cantidad de aluminio y magnesio puede
@@ -143,133 +143,133 @@ No se han descrito.
 Trastornos gastrointestinales: deposiciones blandas y un aumento en la frecuencia de las
 deposiciones o diarrea.
         Raras (>1/10.000, <1/1.000)
-Trastornos del metabolismo y de la nutrición: En pacientes con insuficiencia renal que
-reciben altas dosis durante periodos prolongados: hipermagnesemia, depósitos de aluminio,
-particularmente en los nervios y el tejido óseo, deficiencia de fosfato
-        En caso de observarse la aparición de reacciones adversas, debe suspenderse el tratamiento
+Trastornos del metabolismo y de la nutricin: En pacientes con insuficiencia renal que
+reciben altas dosis durante periodos prolongados: hipermagnesemia, depsitos de aluminio,
+particularmente en los nervios y el tejido seo, deficiencia de fosfato
+        En caso de observarse la aparicin de reacciones adversas, debe suspenderse el tratamiento
 y notificarlas a los sistemas de farmacovigilancia.
  4.9    Sobredosis
-No se han descrito casos de sobredosificación. En caso de ingestión accidental de dosis
-extremadamente altas se experimentarán los efectos descritos en la sección 4.8.
+No se han descrito casos de sobredosificacin. En caso de ingestin accidental de dosis
+extremadamente altas se experimentarn los efectos descritos en la seccin 4.8.
  
 5.     PROPIEDADES FARMACOLOGICAS
-	      Grupo farmacoterapéutico: Antiácidos.
-Código ATC: A02A D
- 5.1    Propiedades farmacodinámicas
+	      Grupo farmacoteraputico: Anticidos.
+Cdigo ATC: A02A D
+ 5.1    Propiedades farmacodinmicas
                                                                                                        MINISTERIO
-La hidrotalcita es un antiácido a base de aluminio y magnesio que se absorbe en mínimas
-cantidades a la circulación sistémica, por tanto, su efecto está localizado en el estómago y se
-basa principalmente en la capacidad de neutralización de la hiperacidez gástrica. La
-neutralización tiene lugar gradualmente, el pH se incrementa hasta valores de 3-5 en pocos
+La hidrotalcita es un anticido a base de aluminio y magnesio que se absorbe en mnimas
+cantidades a la circulacin sistmica, por tanto, su efecto est localizado en el estmago y se
+basa principalmente en la capacidad de neutralizacin de la hiperacidez gstrica. La
+neutralizacin tiene lugar gradualmente, el pH se incrementa hasta valores de 3-5 en pocos
 segundos y se mantiene en este rango durante 75-90 min.
- La estructura de la retícula de la hidrotalcita se disuelve independientemente del pH y los iones
-de magnesio y aluminio se liberan en el estómago. Estos iones ocasionan la neutralización de
-dicho ácido. La reacción finaliza en el momento que los iones H+ se agotan, la sustancia residual
-permanece en el estomago. A pH 3-5 se ha tamponado el ácido gástrico, al menos en un 99% y
-el 80% de la pepsina está inactivada. El incremento del pH hasta valor neutro no es
-recomendable debido a que se puede inducir un efecto rebote y la digestión de las proteínas
-podría alterarse por la desnaturalización de la pepsina.
+ La estructura de la retcula de la hidrotalcita se disuelve independientemente del pH y los iones
+de magnesio y aluminio se liberan en el estmago. Estos iones ocasionan la neutralizacin de
+dicho cido. La reaccin finaliza en el momento que los iones H+ se agotan, la sustancia residual
+permanece en el estomago. A pH 3-5 se ha tamponado el cido gstrico, al menos en un 99% y
+el 80% de la pepsina est inactivada. El incremento del pH hasta valor neutro no es
+recomendable debido a que se puede inducir un efecto rebote y la digestin de las protenas
+podra alterarse por la desnaturalizacin de la pepsina.
        Un comprimido o una pastilla de goma de Talcid 500 mg tiene una capacidad neutralizante de
 13 mEq de HCl 1 N y un sobre de Talcid 1000 mg tiene una capacidad de 27 mEq de HCl 1 N.
-       El efecto inhibidor de la actividad de la pepsina es debido al incremento del pH, la precipitación
-de la pepsina producida por los iones Mg y Al, y la adsorción de la pepsina en la superficie del
-antiácido.
-       Se ha demostrado en estudios in vitro e in-vivo que los ácidos biliares son citotóxicos en medio
-ácido.
-       Tras analítica, no se observan alteraciones en hemoglobina, leucocitos y hematocrito. Asimismo
-los parámetros bioquímicos (Na, K, Ca, urea, glucosa) también permanecen en valores
-fisiológicos.
- 5.2   Propiedades farmacocinéticas
-       La estructura de la retícula de la hidrotalcita se disuelve independientemente del pH y los iones
-de magnesio y aluminio se liberan en el estómago. Los iones precipitan como carbonatos y
-fosfatos en el intestino delgado. En presencia de alimentos la precipitación puede tener lugar en
-el estómago.
-       Una pequeña porción del aluminio contenido en la hidrotalcita es absorbido, causando una
-elevación transitoria de la concentración sérica de aluminio lo que conduce a un aumento de la
-excreción renal de aluminio. El nivel sérico de aluminio permanece por debajo del nivel tóxico
-y se normaliza a los 2 - 4 días tras la interrupción del tratamiento.
-       Una pequeña fracción del magnesio se absorbe. La concentración de magnesio en suero
-permanece constante debido a la eliminación renal.
+       El efecto inhibidor de la actividad de la pepsina es debido al incremento del pH, la precipitacin
+de la pepsina producida por los iones Mg y Al, y la adsorcin de la pepsina en la superficie del
+anticido.
+       Se ha demostrado en estudios in vitro e in-vivo que los cidos biliares son citotxicos en medio
+cido.
+       Tras analtica, no se observan alteraciones en hemoglobina, leucocitos y hematocrito. Asimismo
+los parmetros bioqumicos (Na, K, Ca, urea, glucosa) tambin permanecen en valores
+fisiolgicos.
+ 5.2   Propiedades farmacocinticas
+       La estructura de la retcula de la hidrotalcita se disuelve independientemente del pH y los iones
+de magnesio y aluminio se liberan en el estmago. Los iones precipitan como carbonatos y
+fosfatos en el intestino delgado. En presencia de alimentos la precipitacin puede tener lugar en
+el estmago.
+       Una pequea porcin del aluminio contenido en la hidrotalcita es absorbido, causando una
+elevacin transitoria de la concentracin srica de aluminio lo que conduce a un aumento de la
+excrecin renal de aluminio. El nivel srico de aluminio permanece por debajo del nivel txico
+y se normaliza a los 2 - 4 das tras la interrupcin del tratamiento.
+       Una pequea fraccin del magnesio se absorbe. La concentracin de magnesio en suero
+permanece constante debido a la eliminacin renal.
        Los pacientes con insuficiencia renal que toman altas dosis durante un periodo prolongado de
-tiempo pueden desarrollar hipermagnesemia alcanzando niveles tóxicos y pueden sufrir una
-acumulación gradual de aluminio, particularmente en nervio y tejido óseo.
- 5.3   Datos preclínicos sobre seguridad
+tiempo pueden desarrollar hipermagnesemia alcanzando niveles txicos y pueden sufrir una
+acumulacin gradual de aluminio, particularmente en nervio y tejido seo.
+ 5.3   Datos preclnicos sobre seguridad
 Toxicidad aguda
-No ha podido determinarse debido a la baja absorción oral (10% para magnesio y 1% para
-aluminio) y la relativamente rápida eliminación renal.
+No ha podido determinarse debido a la baja absorcin oral (10% para magnesio y 1% para
+aluminio) y la relativamente rpida eliminacin renal.
                                                                                                             MINISTERIO
 Los estudios de toxicidad aguda demuestran que la hidrotalcita es una sustancia
-extremadamente segura. Incluso, tras la administración de 10 g/kg de hidrotalcita en ratones, no
+extremadamente segura. Incluso, tras la administracin de 10 g/kg de hidrotalcita en ratones, no
 se produjeron muertes.
-         Toxicidad crónica
-Los estudios de toxicidad subcrónica y crónica no han revelado una sensibilidad no habitual. En
+         Toxicidad crnica
+Los estudios de toxicidad subcrnica y crnica no han revelado una sensibilidad no habitual. En
 ratas Wistar no se observaron, entre el grupo control y los grupos que recibieron hidrotalcita
-durante 6 meses (500, 1000 y 2000 mg/kg), diferencias en los parámetros hematológicos, peso o
-volumen de órganos.
-        Potencial mutagénico y tumorgénico
+durante 6 meses (500, 1000 y 2000 mg/kg), diferencias en los parmetros hematolgicos, peso o
+volumen de rganos.
+        Potencial mutagnico y tumorgnico
 No se disponen de estudios. No hay evidencias que hagan suponer la existencia de potencial
-mutagénico en los compuestos de aluminio.
+mutagnico en los compuestos de aluminio.
          Toxicidad reproductiva
-No se disponen estudios sobre la capacidad de reproducción. Únicamente se dispone de un
-estudio de toxicidad en el embrión donde se comprueba la inexistencia de daño embriofetal a
-dosis orales de 1000 mg/kg/día. Sin embargo, los efectos de la exposición durante la fase fetal y
+No se disponen estudios sobre la capacidad de reproduccin. nicamente se dispone de un
+estudio de toxicidad en el embrin donde se comprueba la inexistencia de dao embriofetal a
+dosis orales de 1000 mg/kg/da. Sin embargo, los efectos de la exposicin durante la fase fetal y
 los aspectos funcionales no se han investigado.
-Los efectos postnatales de la exposición al aluminio incluyen aumento de las tasas de
+Los efectos postnatales de la exposicin al aluminio incluyen aumento de las tasas de
 nacimientos prematuros, mortalidad per-/post-natal, crecimiento retardado, cambios en el
-comportamiento y cambios bioquímicos en el cerebro como efecto a largo plazo.
-Los estudios en varias especies animales (conejo, ratón) han mostrado que el aluminio atraviesa
+comportamiento y cambios bioqumicos en el cerebro como efecto a largo plazo.
+Los estudios en varias especies animales (conejo, ratn) han mostrado que el aluminio atraviesa
 la barrera placentaria y se acumula en el tejido fetal, principalmente en los huesos. En los
-estudios en animales ha habido una mayor deposición del aluminio en los huesos de los fetos
+estudios en animales ha habido una mayor deposicin del aluminio en los huesos de los fetos
 que en la de los animales adultos. Se han realizado estudios en humanos en neonatos
-prematuros, en los que se observó acumulación de aluminio en los huesos. Es probable que
-ocurra lo mismo en los fetos en el útero.
-Tras la exposición durante el embarazo, la excreción de aluminio en la leche materna está
+prematuros, en los que se observ acumulacin de aluminio en los huesos. Es probable que
+ocurra lo mismo en los fetos en el tero.
+Tras la exposicin durante el embarazo, la excrecin de aluminio en la leche materna est
 elevada temporalmente.
  
 6.    DATOS FARMACEUTICOS
 	6.1   Lista de excipientes
-Talcid 500 mg comprimidos masticables: manitol (E-421), almidón de maíz, estearato de
-magnesio, sacarina sódica, aroma de menta y aroma de plátano.
-       Talcid 500 mg pastillas de goma: glucosa líquida, sacarosa, gelatina, aceite de semilla de
-palmera, goma arábiga atomizada y desecada y aroma de menta.
-       Talcid 1000 mg suspensión oral: carmelosa sódica, sílice coloidal anhidra, bentonita, sacarina
-sódica, esencia de canela, aroma de menta y agua purificada.
+Talcid 500 mg comprimidos masticables: manitol (E-421), almidn de maz, estearato de
+magnesio, sacarina sdica, aroma de menta y aroma de pltano.
+       Talcid 500 mg pastillas de goma: glucosa lquida, sacarosa, gelatina, aceite de semilla de
+palmera, goma arbiga atomizada y desecada y aroma de menta.
+       Talcid 1000 mg suspensin oral: carmelosa sdica, slice coloidal anhidra, bentonita, sacarina
+sdica, esencia de canela, aroma de menta y agua purificada.
  6.2   Incompatibilidades
 No se han descrito.
- 6.3   Período de validez
-Talcid 500 mg comprimidos masticables: 5 años
-Talcid 500 mg pastillas de goma: 3 años
-Talcid 1000 mg suspensión oral: 3 años
- 6.4   Precauciones especiales de conservación
-No requiere condiciones especiales de conservación.
+ 6.3   Perodo de validez
+Talcid 500 mg comprimidos masticables: 5 aos
+Talcid 500 mg pastillas de goma: 3 aos
+Talcid 1000 mg suspensin oral: 3 aos
+ 6.4   Precauciones especiales de conservacin
+No requiere condiciones especiales de conservacin.
                                                                                                            MINISTERIO
 6.5   Naturaleza y contenido del recipiente
 Talcid 500 mg comprimidos masticables: blisters de PP/Aluminio. Envases de 20 y 50
 comprimidos masticables.
-       Talcid 500 mg pastillas de goma: Cada pastilla de goma está envuelta en una lámina de
-aluminio, y éstas en grupos de 10 forman un paquetito envuelto en una lámina de papel. Cada
+       Talcid 500 mg pastillas de goma: Cada pastilla de goma est envuelta en una lmina de
+aluminio, y stas en grupos de 10 forman un paquetito envuelto en una lmina de papel. Cada
 envase contiene 2 paquetitos de 10 pastillas de goma.
-       Talcid 1000 mg suspensión oral: sobres compuestos por papel/PE/alumnio/PE. Cada sobre
-individual contiene 10 ml de suspensión. Envases de 20 y 50 sobres.
- 6.6   Instrucciones especiales de eliminación
-       La eliminación de los productos no utilizados o de los envases se establecerá de acuerdo con las
+       Talcid 1000 mg suspensin oral: sobres compuestos por papel/PE/alumnio/PE. Cada sobre
+individual contiene 10 ml de suspensin. Envases de 20 y 50 sobres.
+ 6.6   Instrucciones especiales de eliminacin
+       La eliminacin de los productos no utilizados o de los envases se establecer de acuerdo con las
 exigencias locales
  
 7.    TITULAR DE LA AUTORIZACION DE COMERCIALIZACION
 	      QUIMICA FARMACEUTICA BAYER, S.L.
 Av. Baix Llobregat, 3-5
 - 08970 -Sant Joan Despi (Barcelona)
-NÚMERO DE AUTORIZACIÓN DE COMERCIALIZACIÓN
+NMERO DE AUTORIZACIN DE COMERCIALIZACIN
 8.
        Talcid 500 mg comprimidos masticables: 55.425
 Talcid 500 mg pastillas de goma: 65.212
-Talcid 1000 mg suspensión oral: 65.227
+Talcid 1000 mg suspensin oral: 65.227
  
-9.    FECHA DE LA PRIMERA AUTORIZACIÓN O DE LA RENOVACIÓN DE LA
+9.    FECHA DE LA PRIMERA AUTORIZACIN O DE LA RENOVACIN DE LA
 	      Talcid 500 mg comprimidos masticables: Noviembre 2001
 Talcid 500 mg pastillas de goma: Febrero 2003
-Talcid 1000 mg suspensión oral: Febrero 2003
- 10. FECHA DE LA REVISIÓN DEL TEXTO
+Talcid 1000 mg suspensin oral: Febrero 2003
+ 10. FECHA DE LA REVISIN DEL TEXTO
  Octubre de 2006
 
 	 

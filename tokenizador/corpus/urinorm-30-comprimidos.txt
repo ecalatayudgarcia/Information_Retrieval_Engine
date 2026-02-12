@@ -1,161 +1,161 @@
 URINORM, 30 comprimidos
-	Información Basica del medicamento Toda la información del medicamento 
-1.     DENOMINACIÓN DEL MEDICAMENTO
+	Informacin Basica del medicamento Toda la informacin del medicamento 
+1.     DENOMINACIN DEL MEDICAMENTO
 	URINORM, 100 mg, comprimidos.
  
-2.     COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
+2.     COMPOSICIN CUALITATIVA Y CUANTITATIVA
 	Cada comprimido contiene:
 Benzbromarona (D.C.I.)...............................................100 mg
  Lista de excipientes, en 6.1
  
-3.     FORMA FARMACÉUTICA
+3.     FORMA FARMACUTICA
 	Comprimidos.
  
 
 
-4.     DATOS CLÍNICOS
-	4.1    Indicaciones terapéuticas
-Urinorm es un medicamento hepatotóxico y por tanto está indicado únicamente en
+4.     DATOS CLNICOS
+	4.1    Indicaciones teraputicas
+Urinorm es un medicamento hepatotxico y por tanto est indicado nicamente en
 pacientes que no respondan o no toleren el tratamiento con alopurinol en alguna de las
 siguientes situaciones:
-            -     Pacientes con gota severa (gota poliarticular o gota tofácea) en los que es
+            -     Pacientes con gota severa (gota poliarticular o gota tofcea) en los que es
 imprescindible el control de la hiperuricemia
 -     Hiperuricemia en pacientes con insuficiencia renal con aclaramiento de creatinina
 superior a 20 ml/min
 -     Hiperuricemia en pacientes con transplante renal
-        Urinorm es una especialidad de Diagnóstico Hospitalario, por lo que los tratamientos con
-esta especialidad únicamente deben ser iniciados por médicos especialistas en reumatología
-o nefrología.
- 4.2    Posología y forma de administración
-La dosificación es habitualmente de 50 a 100 mg/día (medio o un comprimido).
-Las dosis pueden incrementarse a 2 comprimidos al día (200 mg), especialmente en la gota
-tofácea.
+        Urinorm es una especialidad de Diagnstico Hospitalario, por lo que los tratamientos con
+esta especialidad nicamente deben ser iniciados por mdicos especialistas en reumatologa
+o nefrologa.
+ 4.2    Posologa y forma de administracin
+La dosificacin es habitualmente de 50 a 100 mg/da (medio o un comprimido).
+Las dosis pueden incrementarse a 2 comprimidos al da (200 mg), especialmente en la gota
+tofcea.
  4.3    Contraindicaciones
 - Alergia conocida a Benzbromarona.
-- Pacientes con insuficiencia hepática.
-- Porfiria hepática.
-       - Uso concomitante de fármacos hepatotóxicos, especialmente agentes antituberculosos
-(ver apartado 4.5 Interacción con con otros medicamentos y otras formas de interacción).
+- Pacientes con insuficiencia heptica.
+- Porfiria heptica.
+       - Uso concomitante de frmacos hepatotxicos, especialmente agentes antituberculosos
+(ver apartado 4.5 Interaccin con con otros medicamentos y otras formas de interaccin).
 - Hiperuraturia superior a 700 mg/24 h.
-- Litiasis úrica.
-- Gota secundaria a hemopatía.
+- Litiasis rica.
+- Gota secundaria a hemopata.
  4.4   Advertencias y precauciones especiales de empleo
        4.4.1 Advertencias especiales
        Hepatotoxicidad: se han notificado casos de hepatotoxicidad grave, algunos de ellos
-con desenlace mortal. La lesión hepática es predominantemente de tipo citolítico y
-aparece principalmente en el curso del primer año de tratamiento, por lo que se
-recomienda realizar pruebas de la función hepática con una periodicidad quincenal
-durante el primer año de tratamiento. No obstante, esta pauta en la periodicidad de
-los controles de función hepática puede modificarse a criterio médico o según los
-protocolos clínicos establecidos
-       En caso de que los valores de las transaminasas excediesen en dos veces o más el límite
-superior normal, debe de valorarse bien el aumentar la frecuencia de los controles analíticos
-o la interrupción del tratamiento. El paciente debe ser sometido a una vigilancia estricta
-hasta la normalización de las pruebas de función hepática. En caso de que los valores de las
-transaminasas siguieran aumentando, se deberá de interrumpir el tratamiento.
+con desenlace mortal. La lesin heptica es predominantemente de tipo citoltico y
+aparece principalmente en el curso del primer ao de tratamiento, por lo que se
+recomienda realizar pruebas de la funcin heptica con una periodicidad quincenal
+durante el primer ao de tratamiento. No obstante, esta pauta en la periodicidad de
+los controles de funcin heptica puede modificarse a criterio mdico o segn los
+protocolos clnicos establecidos
+       En caso de que los valores de las transaminasas excediesen en dos veces o ms el lmite
+superior normal, debe de valorarse bien el aumentar la frecuencia de los controles analticos
+o la interrupcin del tratamiento. El paciente debe ser sometido a una vigilancia estricta
+hasta la normalizacin de las pruebas de funcin heptica. En caso de que los valores de las
+transaminasas siguieran aumentando, se deber de interrumpir el tratamiento.
  Antes del comienzo del tratamiento, es preciso informar a los pacientes de la posible
-aparición de trastornos hepáticos graves (ver apartado 4.8.: Reacciones Adversas),
+aparicin de trastornos hepticos graves (ver apartado 4.8.: Reacciones Adversas),
 obteniendo su consentimiento expreso para comenzar el tratamiento. Se le debe de
 advertir que debe interrumpir el tratamiento y ponerse inmediatamente en contacto
-con su médico si experimenta náuseas, vómitos, dolor abdominal, astenia, anorexia,
+con su mdico si experimenta nuseas, vmitos, dolor abdominal, astenia, anorexia,
 ictericia o coluria.
        4.4.2 Precauciones especiales
        Antes del inicio del tratamiento debe determinarse la uraturia de 24 horas, que no debe
 superar los 700 mg/24 h (ver apartado 4.3 Contraindicaciones). Para prevenir el riesgo de
-cálculos renales (litiasis úrica) y cólico renal (ver apartado 4.8 Reacciones adversas) se
-indicará al paciente que aumente la la ingesta de líquidos para incrementar la diuresis y se
-le prescribirá un agente alcalinizante de la orina.
+clculos renales (litiasis rica) y clico renal (ver apartado 4.8 Reacciones adversas) se
+indicar al paciente que aumente la la ingesta de lquidos para incrementar la diuresis y se
+le prescribir un agente alcalinizante de la orina.
        Benzbromarona debe utilizarse con prudencia en pacientes con insuficiencia renal,
-especialmente en pacientes con insuficiencia renal grave (tasa de filtración glomerular <
+especialmente en pacientes con insuficiencia renal grave (tasa de filtracin glomerular <
 20ml), ya que en estos pacientes la eficacia del tratamiento es muy limitada. Por tanto,
- deberá considerarse de forma individual el beneficio que se obtiene frente al riesgo
+ deber considerarse de forma individual el beneficio que se obtiene frente al riesgo
 potencial del tratamiento.
-Igual que con otros uricosúricos, el tratamiento con Benzbromarona no debe iniciarse en el
+Igual que con otros uricosricos, el tratamiento con Benzbromarona no debe iniciarse en el
 curso de un ataque agudo de gota.
        Al inicio del tratamiento conviene adoptar las precauciones habituales para evitar un ataque
-agudo de gota, como ocurre frecuentemente al inicio de un tratamiento uricosúrico. Para
+agudo de gota, como ocurre frecuentemente al inicio de un tratamiento uricosrico. Para
 reducir la frecuencia de los ataques puede prescribirse colchicina conjuntamente con
 Benzbromarona
-       El médico valorará en todos los casos la conveniencia de otras medidas terapéuticas e
-higiénico-dietéticas (tratamiento diurético, dieta)
- 4.5   Interacción con con otros medicamentos y otras formas de interacción
-       Fármacos hepatotóxicos: Debe evitarse su administración concomitante, especialmente con
-los fármacos antituberculosos (ver apartado 4.3 Contraindicaciones).
-       La piracinamida puede interferir con la actividad uricosúrica de Benzbromarona; su
-administración concomitante puede disminuir la eficacia de Benzbromarona. Además, tal
+       El mdico valorar en todos los casos la conveniencia de otras medidas teraputicas e
+higinico-dietticas (tratamiento diurtico, dieta)
+ 4.5   Interaccin con con otros medicamentos y otras formas de interaccin
+       Frmacos hepatotxicos: Debe evitarse su administracin concomitante, especialmente con
+los frmacos antituberculosos (ver apartado 4.3 Contraindicaciones).
+       La piracinamida puede interferir con la actividad uricosrica de Benzbromarona; su
+administracin concomitante puede disminuir la eficacia de Benzbromarona. Adems, tal
 como se ha indicado anteriormente, puede constituir un factor de riesgo de hepatotoxicidad.
-       Salicilatos: Los salicilatos disminuyen el efecto uricosúrico (competencia con la
-eliminación de ácido úrico en los túbulos renales).
+       Salicilatos: Los salicilatos disminuyen el efecto uricosrico (competencia con la
+eliminacin de cido rico en los tbulos renales).
        Anticoagulantes orales: Benzbromarona puede incrementar la actividad anticoagulante de
 las antivitaminas K.
  4.6   Embarazo y lactancia
        Embarazo:
-Aunque en los estudios de experimentación animal no se han demostrado efectos
-teratógenos, no se dispone de datos suficientes para administrar Benzbromarona en mujeres
-gestantes; en consecuencia, no se efectuarán tratamientos con Benzbromarona durante el
+Aunque en los estudios de experimentacin animal no se han demostrado efectos
+teratgenos, no se dispone de datos suficientes para administrar Benzbromarona en mujeres
+gestantes; en consecuencia, no se efectuarn tratamientos con Benzbromarona durante el
 embarazo.
        Lactancia: Debido a la carencia de datos, no se recomienda administrar Benzbromarona
 durante la lactancia.
- 4.7   Efectos sobre la capacidad para conducir y utilizar máquinas
+ 4.7   Efectos sobre la capacidad para conducir y utilizar mquinas
 No procede.
  4.8   Reacciones adversas
-       Trastornos hepáticos: Se han notificado infrecuentemente casos de lesión hepática,
-incluyendo casos de hepatitis fulminante. Esta lesión hepática, predominantemente de tipo
-citolítico, aparece principalmente en el curso del primer año de tratamiento (ver apartados
+       Trastornos hepticos: Se han notificado infrecuentemente casos de lesin heptica,
+incluyendo casos de hepatitis fulminante. Esta lesin heptica, predominantemente de tipo
+citoltico, aparece principalmente en el curso del primer ao de tratamiento (ver apartados
 4.3 Contraindicaciones y 4.4.1 Advertencias especiales).
-Trastornos renales como litiasis úrica y cólico renal (ver apartado 4.4.2 Precauciones
+Trastornos renales como litiasis rica y clico renal (ver apartado 4.4.2 Precauciones
 especiales).
        Reacciones de Hipersensibilidad: con escasa frecuencia se han notificado exantemas
-alérgicos.
-       Trastornos gastrointestinales: diarrea, náuseas.
+alrgicos.
+       Trastornos gastrointestinales: diarrea, nuseas.
  4.9   Sobredosis
-En caso de sobredosis pueden aparecer, náuseas, vómitos, diarrea, trastornos de la función
-renal y lesión hepatocelular. Debe controlarse la función renal y las transaminasas y
-administrar el tratamiento sintomático apropiado.
+En caso de sobredosis pueden aparecer, nuseas, vmitos, diarrea, trastornos de la funcin
+renal y lesin hepatocelular. Debe controlarse la funcin renal y las transaminasas y
+administrar el tratamiento sintomtico apropiado.
  
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	5.1   Propiedades farmacodinámicas
-Benzbromarona es un agente hipouricémico y uricosúrico.
-Benzbromarona inhibe la reabsorción tubular de ácido úrico incrementando su aclaramiento
-renal y también puede aumentar la eliminación intestinal del mismo.
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	5.1   Propiedades farmacodinmicas
+Benzbromarona es un agente hipouricmico y uricosrico.
+Benzbromarona inhibe la reabsorcin tubular de cido rico incrementando su aclaramiento
+renal y tambin puede aumentar la eliminacin intestinal del mismo.
 Aumenta la uraturia y la alantoinuria y reduce al mismo tiempo la uricemia.
-Benzbromarona corrige específicamente la hiperuricemia derivada de una eliminación
-deficiente pero no la originada por un exceso de síntesis de ácido úrico.
- 5.2   Propiedades farmacocinéticas
-Se han estudiado las propiedades farmacocinéticas con Benzbromarona marcada con tritio.
-Tras la administración de una única dosis oral de 100 mg, la concentración plasmática
-aumenta durante unas 6 horas. La concentración plasmática máxima es en promedio de 1,5
+Benzbromarona corrige especficamente la hiperuricemia derivada de una eliminacin
+deficiente pero no la originada por un exceso de sntesis de cido rico.
+ 5.2   Propiedades farmacocinticas
+Se han estudiado las propiedades farmacocinticas con Benzbromarona marcada con tritio.
+Tras la administracin de una nica dosis oral de 100 mg, la concentracin plasmtica
+aumenta durante unas 6 horas. La concentracin plasmtica mxima es en promedio de 1,5
 g/ml.
-La radiactividad declina hasta la duodécima hora; seguidamente, se mantiene durante un
-periodo prolongado comprendido entre 12 y 48 horas. Por último, la radiactividad
-desaparece rápidamente de la sangre.
-       Se excreta principalmente por el intestino: 94% en las heces (sólo 6% en la orina).
+La radiactividad declina hasta la duodcima hora; seguidamente, se mantiene durante un
+periodo prolongado comprendido entre 12 y 48 horas. Por ltimo, la radiactividad
+desaparece rpidamente de la sangre.
+       Se excreta principalmente por el intestino: 94% en las heces (slo 6% en la orina).
  
-6.    DATOS FARMACÉUTICOS
+6.    DATOS FARMACUTICOS
 	6.1   Lista de excipientes
-Almidón de maíz, lactosa, povidona K-90, carboximetilalmidón sódico y estearato
-magnésico.
+Almidn de maz, lactosa, povidona K-90, carboximetilalmidn sdico y estearato
+magnsico.
  6.2   Incompatibilidades
 No procede.
  6.3   Periodo de validez
-Tres años.
+Tres aos.
                                                                                                     MINISTERIO
-6.4   Precauciones especiales de conservación
-Debe conservarse en un lugar seco y a temperatura ambiente (inferior a 25ºC).
+6.4   Precauciones especiales de conservacin
+Debe conservarse en un lugar seco y a temperatura ambiente (inferior a 25C).
  6.5   Naturaleza y contenido del recipiente
 Blister de PVC y aluminio. Envase con 30 comprimidos.
- 6.6   Instrucciones de uso y manipulación
+ 6.6   Instrucciones de uso y manipulacin
 Ninguna especial.
  
-7.    TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
+7.    TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
 	PROSTRAKAN FARMACEUTICA, S.L.
-Avda. burgos, 17 - 1ª Planta
-28036 Madrid (España)
- 8.    NÚMERO(S) DE AUTORIZACIÓN DE COMERCIALIZACIÓN
- 9.    FECHA DE LA PRIMERA AUTORIZACIÓN/RENOVACIÓN DE LA
-AUTORIZACIÓN
- Este producto se autorizó en España en fecha 22-06-1971.
- 10. FECHA DE LA REVISIÓN DEL TEXTO
+Avda. burgos, 17 - 1 Planta
+28036 Madrid (Espaa)
+ 8.    NMERO(S) DE AUTORIZACIN DE COMERCIALIZACIN
+ 9.    FECHA DE LA PRIMERA AUTORIZACIN/RENOVACIN DE LA
+AUTORIZACIN
+ Este producto se autoriz en Espaa en fecha 22-06-1971.
+ 10. FECHA DE LA REVISIN DEL TEXTO
  Febrero 2004
 
 	 

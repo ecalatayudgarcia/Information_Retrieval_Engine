@@ -1,15 +1,15 @@
 TAMOXIFENO CINFA 20MG 30 COMPRIMIDOS EFG
-	Información Basica del medicamento Toda la información del medicamento 
+	Informacin Basica del medicamento Toda la informacin del medicamento 
 1.      NOMBRE DEL MEDICAMENTO
-	      tamoxifeno cinfa® 10 mg comprimidos EFG
-tamoxifeno cinfa® 20 mg comprimidos EFG
+	      tamoxifeno cinfa 10 mg comprimidos EFG
+tamoxifeno cinfa 20 mg comprimidos EFG
  
 2.      COMPOSICION CUALITATIVA Y CUANTITATIVA
-	Cada comprimido de tamoxifeno cinfa® 10 mg comprimidos contiene:
+	Cada comprimido de tamoxifeno cinfa 10 mg comprimidos contiene:
 Citrato de tamoxifeno..................................15,2 mg
 Equivalente a tamoxifeno (DOE)...................10 mg
  Excipientes, ver apartado 6.1.
- Cada comprimido de tamoxifeno cinfa® 20 mg comprimidos contiene:
+ Cada comprimido de tamoxifeno cinfa 20 mg comprimidos contiene:
 Citrato de tamoxifeno..................................30,4 mg
 Equivalente a tamoxifeno (DOE)...................15 mg
  Excipientes, ver apartado 6.1.
@@ -17,210 +17,210 @@ Equivalente a tamoxifeno (DOE)...................15 mg
 3.      FORMA FARMACEUTICA
 	Comprimidos
  
-4.      DATOS CLÍNICOS
-	"4.1     Indicaciones terapéuticas
- Tamoxifeno está indicado en el tratamiento del cáncer de mama.
- 4.2     Posología y forma de administración
- Adultos (incluyendo pacientes geriátricas): La dosis varía de 20 mg a 40 mg administrando 10 ó
-20 mg dos veces al día, ó 20 mg una vez al día. Se recomienda administrar el tratamiento durante
-al menos 5 años. No obstante, la duración óptima de la terapia con tamoxifeno sigue estando por
+4.      DATOS CLNICOS
+	"4.1     Indicaciones teraputicas
+ Tamoxifeno est indicado en el tratamiento del cncer de mama.
+ 4.2     Posologa y forma de administracin
+ Adultos (incluyendo pacientes geritricas): La dosis vara de 20 mg a 40 mg administrando 10 
+20 mg dos veces al da,  20 mg una vez al da. Se recomienda administrar el tratamiento durante
+al menos 5 aos. No obstante, la duracin ptima de la terapia con tamoxifeno sigue estando por
 determinar.
- Pediatría: Tamoxifeno no está indicado para el tratamiento en niños.
+ Pediatra: Tamoxifeno no est indicado para el tratamiento en nios.
  4.3     Contraindicaciones
- No debe administrarse tamoxifeno durante el embarazo. Existe un número
-reducido de informes sobre abortos espontáneos, defectos de nacimiento y
-muertes fetales después de la administración de tamoxifeno a mujeres, aunque
-no se ha establecido relación causal. (Ver ""Embarazo y lactancia"", en el apartado
+ No debe administrarse tamoxifeno durante el embarazo. Existe un nmero
+reducido de informes sobre abortos espontneos, defectos de nacimiento y
+muertes fetales despus de la administracin de tamoxifeno a mujeres, aunque
+no se ha establecido relacin causal. (Ver ""Embarazo y lactancia"", en el apartado
 4.6.).
- No se administrará tamoxifeno a pacientes que hayan experimentado hipersensibilidad
+ No se administrar tamoxifeno a pacientes que hayan experimentado hipersensibilidad
 al producto o a cualquiera de sus componentes.
  MINISTERIO
 DE SANIDAD
 Y CONSUMO
-Agencia Española de
+Agencia Espaola de
 Medicamentos y
 Productos Sanitarios
 4.4.   Advertencias y precauciones especiales de empleo
- En una proporción de mujeres pre-menopáusicas que recibieron tamoxifeno, la
-menstruación fue suprimida.
- Se ha comunicado una mayor incidencia de cáncer de endometrio y sarcoma
-uterino (principalmente tumores Müllerianos mixtos malignos) en asociación con
+ En una proporcin de mujeres pre-menopusicas que recibieron tamoxifeno, la
+menstruacin fue suprimida.
+ Se ha comunicado una mayor incidencia de cncer de endometrio y sarcoma
+uterino (principalmente tumores Mllerianos mixtos malignos) en asociacin con
 tamoxifeno. Se desconoce el mecanismo fundamental, pero puede estar
-relacionado con el efecto similar al estrogénico de tamoxifeno; por lo tanto,
-cualquier mujer a la que se esté administrando o que previamente se le haya
-administrado tamoxifeno y que comunique síntomas ginecológicos anormales,
-especialmente hemorragia vaginal, deberá ser examinada inmediatamente. (Ver
+relacionado con el efecto similar al estrognico de tamoxifeno; por lo tanto,
+cualquier mujer a la que se est administrando o que previamente se le haya
+administrado tamoxifeno y que comunique sntomas ginecolgicos anormales,
+especialmente hemorragia vaginal, deber ser examinada inmediatamente. (Ver
 ""Reacciones adversas"", en el apartado 4.8.).
- Se deberá advertir a las mujeres de no quedarse embarazadas mientras toman
-tamoxifeno, por lo que deberán utilizar métodos de barrera u otros métodos
-anticonceptivos no hormonales, si son potencialmente fértiles. Las pacientes
-premenopáusicas serán examinadas cuidadosamente antes de comenzar el
-tratamiento, para excluir la posibilidad de embarazo. Igualmente, se deberá
+ Se deber advertir a las mujeres de no quedarse embarazadas mientras toman
+tamoxifeno, por lo que debern utilizar mtodos de barrera u otros mtodos
+anticonceptivos no hormonales, si son potencialmente frtiles. Las pacientes
+premenopusicas sern examinadas cuidadosamente antes de comenzar el
+tratamiento, para excluir la posibilidad de embarazo. Igualmente, se deber
 informar a las mujeres de los riesgos potenciales para el feto, si se quedaran
-embarazadas mientras se les administra tamoxifeno o en un período de dos
-meses desde la suspensión del tratamiento. (Ver ""Embarazo y lactancia"", en el
+embarazadas mientras se les administra tamoxifeno o en un perodo de dos
+meses desde la suspensin del tratamiento. (Ver ""Embarazo y lactancia"", en el
 apartado 4.6.).
- En estudios clínicos se ha comunicado un número de segundos tumores
-primarios en zonas diferentes al endometrio y la mama contralateral, después del
-tratamiento con tamoxifeno en pacientes con cáncer de mama. El significado
-clínico de esas observaciones permanece sin aclarar.
- Cuando se administra tamoxifeno en combinación con anticoagulantes tipo
-cumarínicos, puede presentarse un incremento significativo del efecto
+ En estudios clnicos se ha comunicado un nmero de segundos tumores
+primarios en zonas diferentes al endometrio y la mama contralateral, despus del
+tratamiento con tamoxifeno en pacientes con cncer de mama. El significado
+clnico de esas observaciones permanece sin aclarar.
+ Cuando se administra tamoxifeno en combinacin con anticoagulantes tipo
+cumarnicos, puede presentarse un incremento significativo del efecto
 anticoagulante, por lo que en este caso se recomienda vigilar cuidadosamente a
-la paciente. (Ver ""Interacción con con otros medicamentos y otras formas de
-interacción"", en el apartado 4.5.).
- Cuando se emplea tamoxifeno en combinación con agentes citotóxicos existe un
-mayor riesgo de aparición de efectos adversos tromboembólicos. (Ver
-""Interacción con con otros medicamentos y otras formas de interacción"" y
+la paciente. (Ver ""Interaccin con con otros medicamentos y otras formas de
+interaccin"", en el apartado 4.5.).
+ Cuando se emplea tamoxifeno en combinacin con agentes citotxicos existe un
+mayor riesgo de aparicin de efectos adversos tromboemblicos. (Ver
+""Interaccin con con otros medicamentos y otras formas de interaccin"" y
 ""Reacciones adversas"", en los apartados 4.5. y 4.8, respectivamente).
- Un pequeño número de pacientes con metástasis óseas ha desarrollado
-hipercalcemia cuando se inició la terapia. (Ver ""Reacciones adversas"", en el
+ Un pequeo nmero de pacientes con metstasis seas ha desarrollado
+hipercalcemia cuando se inici la terapia. (Ver ""Reacciones adversas"", en el
 apartado 4.8.).
- Antes de iniciar tratamiento con tamoxifeno el médico deberá valorar los
+ Antes de iniciar tratamiento con tamoxifeno el mdico deber valorar los
 antecedentes familiares y factores de riesgo de trombosis que presenta la
-paciente. En pacientes con un mayor riesgo protrombótico se deberá valorar la
+paciente. En pacientes con un mayor riesgo protrombtico se deber valorar la
                                                                                     MINISTERIO
-pertinencia de instaurar tratamiento anticoagulante profiláctico que estaría
-siempre justificado en caso de cirugía e inmovilidad prolongada.
- Si la paciente presenta un episodio de tromboembolismo venoso, deberá
+pertinencia de instaurar tratamiento anticoagulante profilctico que estara
+siempre justificado en caso de ciruga e inmovilidad prolongada.
+ Si la paciente presenta un episodio de tromboembolismo venoso, deber
 retirarse tamoxifeno de forma inmediata e iniciar tratamiento anticoagulante. La
-decisión de reintroducir tamoxifeno deberá tomarse tras el análisis ponderado de
-la relación beneficio-riesgo para la paciente. En caso de que se decidiera
-reinstaurar el tratamiento con este fármaco, deberán instaurarse medidas
+decisin de reintroducir tamoxifeno deber tomarse tras el anlisis ponderado de
+la relacin beneficio-riesgo para la paciente. En caso de que se decidiera
+reinstaurar el tratamiento con este frmaco, debern instaurarse medidas
 anticoagulantes.
- 4.5.   Interacción con con otros medicamentos y otras formas de interacción
- Cuando se administra tamoxifeno en combinación con anticoagulantes tipo
-cumarínicos, puede presentarse un incremento significativo del efecto
+ 4.5.   Interaccin con con otros medicamentos y otras formas de interaccin
+ Cuando se administra tamoxifeno en combinacin con anticoagulantes tipo
+cumarnicos, puede presentarse un incremento significativo del efecto
 anticoagulante, por lo que en este caso se recomienda vigilar cuidadosamente a
 la paciente. (Ver ""Advertencias y precauciones especiales de empleo"", en el
 apartado 4.4.).
- Cuando se emplea tamoxifeno en combinación con agentes citotóxicos existe un
-mayor riesgo de aparición de efectos adversos tromboembólicos. (Ver
+ Cuando se emplea tamoxifeno en combinacin con agentes citotxicos existe un
+mayor riesgo de aparicin de efectos adversos tromboemblicos. (Ver
 ""Advertencias y precauciones especiales de empleo"" y ""Reacciones adversas"",
 en los apartados 4.4. y 4.8, respectivamente).
  La principal ruta para el metabolismo de tamoxifeno identificada en humanos, es
-la demetilación catalizada por los enzimas CYP3A4. Se ha comunicado
-interacción farmacocinética con el agente inductor de CYP3A4, rifampicina,
-mostrando una reducción en los niveles plasmáticos de tamoxifeno. Se
-desconoce la relevancia clínica de esta interacción con otros fármacos
+la demetilacin catalizada por los enzimas CYP3A4. Se ha comunicado
+interaccin farmacocintica con el agente inductor de CYP3A4, rifampicina,
+mostrando una reduccin en los niveles plasmticos de tamoxifeno. Se
+desconoce la relevancia clnica de esta interaccin con otros frmacos
 inductores o inhibidores de CYP3A4.
  4.6.   Embarazo y lactancia
  Embarazo: Tamoxifeno no debe administrarse durante el embarazo. Existe un
-número escaso de informes sobre abortos espontáneos, defectos de nacimiento
-y muertes fetales, después de administrar tamoxifeno a mujeres gestantes,
-aunque no ha sido establecida relación causal. (Ver ""Contraindicaciones"", en el
+nmero escaso de informes sobre abortos espontneos, defectos de nacimiento
+y muertes fetales, despus de administrar tamoxifeno a mujeres gestantes,
+aunque no ha sido establecida relacin causal. (Ver ""Contraindicaciones"", en el
 apartado 4.3.).
- Los estudios toxicológicos de reproducción en ratas, conejos y monos no han
-mostrado potencial teratogénico.
+ Los estudios toxicolgicos de reproduccin en ratas, conejos y monos no han
+mostrado potencial teratognico.
  En modelos de roedores del desarrollo del tracto reproductivo fetal, tamoxifeno
 estuvo asociado con cambios similares a los causados por estradiol,
 etinilestradiol, clomifeno y dietilestilbestrol (DES). Aunque se desconoce la
-relevancia clínica de estos cambios, algunos de ellos, especialmente la adenosis
-vaginal, son similares a los observados en mujeres jóvenes, expuestas intraútero
-a DES y que presentan un riesgo en una proporción de 1 en 1000 de desarrollar
-carcinoma de células claras de vagina o cérvix. Únicamente un reducido número
-de mujeres embarazadas ha sido expuesto a tamoxifeno, no comunicándose que
-tal exposición cause adenosis vaginal posterior o carcinoma de células claras de
-la vagina o cérvix en mujeres jóvenes expuestas intraútero a tamoxifeno.
- Se deberá advertir a las mujeres de no quedarse embarazadas mientras toman
-tamoxifeno por lo que deberán utilizar métodos de barrera u otros métodos
-anticonceptivos no hormonales, si son potencialmente fértiles. Las pacientes pre-
-menopáusicas serán examinadas cuidadosamente antes de comenzar el tratamiento,
-para excluir la posibilidad de embarazo. Igualmente, se deberá informar a las mujeres de
+relevancia clnica de estos cambios, algunos de ellos, especialmente la adenosis
+vaginal, son similares a los observados en mujeres jvenes, expuestas intratero
+a DES y que presentan un riesgo en una proporcin de 1 en 1000 de desarrollar
+carcinoma de clulas claras de vagina o crvix. nicamente un reducido nmero
+de mujeres embarazadas ha sido expuesto a tamoxifeno, no comunicndose que
+tal exposicin cause adenosis vaginal posterior o carcinoma de clulas claras de
+la vagina o crvix en mujeres jvenes expuestas intratero a tamoxifeno.
+ Se deber advertir a las mujeres de no quedarse embarazadas mientras toman
+tamoxifeno por lo que debern utilizar mtodos de barrera u otros mtodos
+anticonceptivos no hormonales, si son potencialmente frtiles. Las pacientes pre-
+menopusicas sern examinadas cuidadosamente antes de comenzar el tratamiento,
+para excluir la posibilidad de embarazo. Igualmente, se deber informar a las mujeres de
 los riesgos potenciales para el feto, si se quedaran embarazadas mientras se les
-administra tamoxifeno o en un período de dos meses desde la suspensión del
+administra tamoxifeno o en un perodo de dos meses desde la suspensin del
 tratamiento. (Ver ""Advertencias y precauciones especiales de empleo"", en el apartado
 4.4.).
  Lactancia: No se conoce si tamoxifeno es excretado en leche humana y, por
-tanto, el fármaco no se recomienda a mujeres durante la lactancia. La decisión
+tanto, el frmaco no se recomienda a mujeres durante la lactancia. La decisin
 de suspender la lactancia o la terapia con tamoxifeno debe ser tomada, teniendo
-en cuenta la importancia del fármaco para la madre.
+en cuenta la importancia del frmaco para la madre.
  4.7.   Efectos sobre la capacidad para conducir y utilizar maquinaria
- No existe evidencia en relación a la alteración de estas habilidades por tamoxifeno.
+ No existe evidencia en relacin a la alteracin de estas habilidades por tamoxifeno.
  4.8.     Reacciones adversas
  Sistema corporal           Frecuencia         Acontecimiento adverso
-Cardiovascular               Frecuentes (>1%)       · Sofocos
-Reproductor y mama           Frecuentes (> 1 %)     · Hemorragia vaginal
-Gastrointestinal             Frecuentes (>1%)       · Intolerancia gastrointestinal
-Dermatológico                Frecuentes (>1%)       · Alopecia
-Nervioso                     Frecuentes (>1%)       · Cefalea
-Generales                    Frecuentes (>l%)       · Síntomas relacionados con el tumor
-Oftalmológico                Poco frecuentes        · Cataratas
-Laboratorio                  Poco frecuentes        · Trombocitopenia
-Hepático y biliar            Raras (0,01%-0, 1 %)   · Hígado, graso
- Pulmonar                 Muy raras              · Neumonía intersticial
-   4.9.   Sobredosificación
-   Teóricamente, se podría esperar que la sobredosificación intensificara las
-reacciones adversas farmacológicas mencionadas anteriormente. Las
-observaciones en animales muestran que una sobredosificación extrema (100-
-200 veces la dosis diaria recomendada) puede producir efectos estrogénicos.
-   No existe antídoto específico y el tratamiento debe ser sintomático.
-   5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-   5.1.   Propiedades farmacodinámicas
-   Tamoxifeno es un fármaco no esteroideo basado en trifeniletileno que muestra un
-espectro complejo de antagonista estrogénico y efectos farmacológicos similares a los
-agonistas de los estrógenos en diferentes tejidos. En pacientes con cáncer de mama, a
-nivel tumoral, tamoxifeno actúa principalmente como un anti-estrógeno, previniendo la
-unión del estrógeno al receptor estrogénico. Sin embargo, los estudios clínicos han
-mostrado algún beneficio en los tumores receptor estrógeno negativo, lo cual puede
-indicar otros mecanismos de acción. En la situación clínica, se reconoce que tamoxifeno
-produce reducciones, del orden del 10-20%, en los niveles de colesterol sanguíneo total
-y en las lipoproteínas de baja densidad en mujeres post-menopáusicas. Adicionalmente,
-se ha comunicado que tamoxifeno mantiene la densidad mineral ósea en mujeres post-
-menopáusicas.
-   5.2.   Propiedades farmacocinéticas
-   Después de la administración oral, tamoxifeno es absorbido rápidamente, alcanzando
-concentraciones séricas máximas a las 4-7 horas. Las concentraciones en estado de
-equilibrio (alrededor de 300 ng/ml) se alcanzan después de administrar 40 mg al día,
-durante 4 semanas. El fármaco posee una fuerte unión a albúmina sérica (>99%). El
-metabolismo es por hidroxilación, desmetilación y conjugación, dando lugar a elevación
-de diferentes metabolitos, los cuales poseen un perfil farmacológico similar al
-compuesto original, contribuyendo al efecto terapéutico. La excreción tiene lugar
-principalmente por heces con una vida media de eliminación de unos 7 días para el
-fármaco y de 14 días para el metabolito principal circulante N-desmetiltamoxifeno.
-   5.3.   Datos preclínicos sobre seguridad
-   En una serie de estudios mutagénicos ""in vitro"" e ""in vivo"", tamoxifeno no fue
-mutagénico; pero en algunas pruebas de genotoxicidad ""in vitro"" e ""in vivo"" en
-roedores fue genotóxico. Se han comunicado tumores gonadales en ratones y
-tumores hepáticos en ratas, que recibieron tamoxifeno en estudios de larga
-duración. La relevancia clínica de esos hallazgos no ha sido establecida.
+Cardiovascular               Frecuentes (>1%)        Sofocos
+Reproductor y mama           Frecuentes (> 1 %)      Hemorragia vaginal
+Gastrointestinal             Frecuentes (>1%)        Intolerancia gastrointestinal
+Dermatolgico                Frecuentes (>1%)        Alopecia
+Nervioso                     Frecuentes (>1%)        Cefalea
+Generales                    Frecuentes (>l%)        Sntomas relacionados con el tumor
+Oftalmolgico                Poco frecuentes         Cataratas
+Laboratorio                  Poco frecuentes         Trombocitopenia
+Heptico y biliar            Raras (0,01%-0, 1 %)    Hgado, graso
+ Pulmonar                 Muy raras               Neumona intersticial
+   4.9.   Sobredosificacin
+   Tericamente, se podra esperar que la sobredosificacin intensificara las
+reacciones adversas farmacolgicas mencionadas anteriormente. Las
+observaciones en animales muestran que una sobredosificacin extrema (100-
+200 veces la dosis diaria recomendada) puede producir efectos estrognicos.
+   No existe antdoto especfico y el tratamiento debe ser sintomtico.
+   5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+   5.1.   Propiedades farmacodinmicas
+   Tamoxifeno es un frmaco no esteroideo basado en trifeniletileno que muestra un
+espectro complejo de antagonista estrognico y efectos farmacolgicos similares a los
+agonistas de los estrgenos en diferentes tejidos. En pacientes con cncer de mama, a
+nivel tumoral, tamoxifeno acta principalmente como un anti-estrgeno, previniendo la
+unin del estrgeno al receptor estrognico. Sin embargo, los estudios clnicos han
+mostrado algn beneficio en los tumores receptor estrgeno negativo, lo cual puede
+indicar otros mecanismos de accin. En la situacin clnica, se reconoce que tamoxifeno
+produce reducciones, del orden del 10-20%, en los niveles de colesterol sanguneo total
+y en las lipoprotenas de baja densidad en mujeres post-menopusicas. Adicionalmente,
+se ha comunicado que tamoxifeno mantiene la densidad mineral sea en mujeres post-
+menopusicas.
+   5.2.   Propiedades farmacocinticas
+   Despus de la administracin oral, tamoxifeno es absorbido rpidamente, alcanzando
+concentraciones sricas mximas a las 4-7 horas. Las concentraciones en estado de
+equilibrio (alrededor de 300 ng/ml) se alcanzan despus de administrar 40 mg al da,
+durante 4 semanas. El frmaco posee una fuerte unin a albmina srica (>99%). El
+metabolismo es por hidroxilacin, desmetilacin y conjugacin, dando lugar a elevacin
+de diferentes metabolitos, los cuales poseen un perfil farmacolgico similar al
+compuesto original, contribuyendo al efecto teraputico. La excrecin tiene lugar
+principalmente por heces con una vida media de eliminacin de unos 7 das para el
+frmaco y de 14 das para el metabolito principal circulante N-desmetiltamoxifeno.
+   5.3.   Datos preclnicos sobre seguridad
+   En una serie de estudios mutagnicos ""in vitro"" e ""in vivo"", tamoxifeno no fue
+mutagnico; pero en algunas pruebas de genotoxicidad ""in vitro"" e ""in vivo"" en
+roedores fue genotxico. Se han comunicado tumores gonadales en ratones y
+tumores hepticos en ratas, que recibieron tamoxifeno en estudios de larga
+duracin. La relevancia clnica de esos hallazgos no ha sido establecida.
                                                                                              MINISTERIO
-Tamoxifeno es un fármaco del que se dispone de una amplia experiencia clínica.
-Toda la información relevante para el prescriptor se proporciona en esta Ficha
-Técnica. (Ver ""Embarazo y lactancia"", en el apartado 4.6.).
+Tamoxifeno es un frmaco del que se dispone de una amplia experiencia clnica.
+Toda la informacin relevante para el prescriptor se proporciona en esta Ficha
+Tcnica. (Ver ""Embarazo y lactancia"", en el apartado 4.6.).
  "
-6.     DATOS FARMACÉUTICOS
-	6.1.   Relación de excipientes
- Hidrógeno fosfato de calcio dihidrato, celulosa microcristalina, carboximetilamidón de sodio tipo
-A, povidona, estearato de magnesio y sílice coloidal anhidra.
+6.     DATOS FARMACUTICOS
+	6.1.   Relacin de excipientes
+ Hidrgeno fosfato de calcio dihidrato, celulosa microcristalina, carboximetilamidn de sodio tipo
+A, povidona, estearato de magnesio y slice coloidal anhidra.
  6.2    Incompatibilidades
  No se han descrito.
  6.3.   Periodo de validez
- 5 años
- 6.4.   Precauciones especiales de conservación
- tamoxifeno cinfa® 10 mg comprimidos: no se precisan condiciones especiales de conservación
-tamoxifeno cinfa® 20 mg comprimidos: no conservar a temperatura superior a 30ºC
+ 5 aos
+ 6.4.   Precauciones especiales de conservacin
+ tamoxifeno cinfa 10 mg comprimidos: no se precisan condiciones especiales de conservacin
+tamoxifeno cinfa 20 mg comprimidos: no conservar a temperatura superior a 30C
  6.5.   Naturaleza y contenido del recipiente
  Blister de PVC/Aluminio.
- tamoxifeno cinfa® 10 mg comprimidos se presenta en estuches que contienen 30 ó 100
+ tamoxifeno cinfa 10 mg comprimidos se presenta en estuches que contienen 30  100
 comprimidos.
-tamoxifeno cinfa® 20 mg comprimidos se presenta en estuches que contienen 30 ó 60
+tamoxifeno cinfa 20 mg comprimidos se presenta en estuches que contienen 30  60
 comprimidos.
- 6.6.   Instrucciones de uso/manipulación
+ 6.6.   Instrucciones de uso/manipulacin
  No se precisan.
  
-7.     NOMBRE O RAZÓN SOCIAL Y DOMICILIO PERMANENTE O SEDE SOCIAL DEL TITULAR DE
+7.     NOMBRE O RAZN SOCIAL Y DOMICILIO PERMANENTE O SEDE SOCIAL DEL TITULAR DE
 	Laboratorios Cinfa, S.A.
-Olaz-Chipi, 10. Polígono Areta.
-31620 HUARTE-PAMPLONA (Navarra) España.
+Olaz-Chipi, 10. Polgono Areta.
+31620 HUARTE-PAMPLONA (Navarra) Espaa.
  
-8.     NÚMERO DE REGISTRO
-	tamoxifeno cinfa® 10 mg comprimidos, nº de registro: 63.754.
-tamoxifeno cinfa® 20 mg comprimidos, nº de registro: 63.774.
+8.     NMERO DE REGISTRO
+	tamoxifeno cinfa 10 mg comprimidos, n de registro: 63.754.
+tamoxifeno cinfa 20 mg comprimidos, n de registro: 63.774.
  
-9.     FECHA DE LA PRIMERA AUTORIZACIÓN O DE LA REVALIDACIÓN DE LA AUTORIZACIÓN
+9.     FECHA DE LA PRIMERA AUTORIZACIN O DE LA REVALIDACIN DE LA AUTORIZACIN
 	Marzo de 2001.
- 10.   FECHA DE LA APROBACIÓN/REVISIÓN DE LA FICHA TÉCNICA
+ 10.   FECHA DE LA APROBACIN/REVISIN DE LA FICHA TCNICA
  Diciembre de 2003.
 
 	 

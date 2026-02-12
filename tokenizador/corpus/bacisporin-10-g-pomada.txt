@@ -1,5 +1,5 @@
 BACISPORIN, 10 g Pomada
-	Información Basica del medicamento Toda la información del medicamento NOMBRE DEL MEDICAMENTO
+	Informacin Basica del medicamento Toda la informacin del medicamento NOMBRE DEL MEDICAMENTO
  BACISPORIN
  COMPOSICION CUALITATIVA Y CUANTITATIVA
  Cada gramo de pomada contiene:
@@ -10,130 +10,130 @@ Hidrocortisona (D.C.I.) ....                          10 mg
  FORMA FARMACEUTICA
  Pomada
  DATOS CLINICOS
- Indicaciones terapéuticas
- BACISPORIN pomada está indicado para el tratamiento tópico de dermatitis o eccemas
-incluyendo eccema atópico, dermatitis irritante primaria, dermatitis alérgica de contacto,
-dermatitis seborréica e intértrigo en las que esté presente o se pueda presentar una infección
+ Indicaciones teraputicas
+ BACISPORIN pomada est indicado para el tratamiento tpico de dermatitis o eccemas
+incluyendo eccema atpico, dermatitis irritante primaria, dermatitis alrgica de contacto,
+dermatitis seborrica e intrtrigo en las que est presente o se pueda presentar una infeccin
 bacteriana.
-También está indicado en mordeduras de insectos infectadas de forma secundaria.
-La utilización de BACISPORIN pomada no excluye la terapia sistémica concomitante con otros
-fármacos (como antibióticos) cuando se considere adecuado (ver
+Tambin est indicado en mordeduras de insectos infectadas de forma secundaria.
+La utilizacin de BACISPORIN pomada no excluye la terapia sistmica concomitante con otros
+frmacos (como antibiticos) cuando se considere adecuado (ver
 PRECAUCIONES/ADVERTENCIAS).
- Posología y Forma de Administración
+ Posologa y Forma de Administracin
  Adultos
-Se recomienda antes de comenzar el tratamiento, eliminar cualquier resto orgánico como pus, o
-costras del área afectada. Posteriormente, aplicar una fina película de pomada en el área afectada
-de una a tres veces al día, dependiendo de la intensidad de la infección.
-Niños y lactantes
-En niños, el uso de BACISPORIN a la misma dosis que en adultos es adecuada, pero en el caso de
+Se recomienda antes de comenzar el tratamiento, eliminar cualquier resto orgnico como pus, o
+costras del rea afectada. Posteriormente, aplicar una fina pelcula de pomada en el rea afectada
+de una a tres veces al da, dependiendo de la intensidad de la infeccin.
+Nios y lactantes
+En nios, el uso de BACISPORIN a la misma dosis que en adultos es adecuada, pero en el caso de
 los lactantes se debe reducir la dosis y se debe considerar cuidadosamente el hecho de prolongar
-el tratamiento durante más de siete días. No se recomienda el uso de BACISPORIN en recién
+el tratamiento durante ms de siete das. No se recomienda el uso de BACISPORIN en recin
 nacidos. (Ver Precauciones y Advertencias)
 Uso en ancianos
-No se dispone de información específica sobre el uso de BACISPORIN en pacientes ancianos. Se
-deberá tener precaución en los casos en los que exista un descenso de la función renal, y en los
-que se pueda producir una absorción sistémica significativa de sulfato de neomicina.
+No se dispone de informacin especfica sobre el uso de BACISPORIN en pacientes ancianos. Se
+deber tener precaucin en los casos en los que exista un descenso de la funcin renal, y en los
+que se pueda producir una absorcin sistmica significativa de sulfato de neomicina.
  Contraindicaciones
- El uso de BACISPORIN está contraindicado en pacientes que presenten hipersensibilidad a
+ El uso de BACISPORIN est contraindicado en pacientes que presenten hipersensibilidad a
 sulfato de neomicina, bacitracina-cinc, sulfato de polimixina B, hidrocortisona, aceites minerales
 o sustancias que produzcan sensibilidades cruzadas.
 Se puede producir sensibilidad cruzada entre sulfato de neomicina y framicetina, kanamicina, y
-otros antibióticos relacionados.
-BACISPORIN está contraindicado en pacientes con sordera neurológica pre-existente, en
-circunstancias en las que se pueda producir absorción sistémica significativa.
-No se debe utilizar BACISPORIN para tratar la otitis externa en pacientes con perforación de
-tímpano debido al riesgo de ototoxicidad.
-Debido al potencial ototóxico y nefrotóxico conocido de sulfato de neomicina, no se recomienda
-el uso de BACISPORIN en grandes cantidades o en grandes áreas durante periodos prolongados
-de tiempo, en circunstancias en las que pueda producirse una absorción sistémica significativa.
-El uso de BACISPORIN Pomada está contraindicado en los casos de infecciones virales,
-tuberculosas o bacterianas primarias y fúngicas.
-Existe la posibilidad de un incremento de la absorción en niños muy pequeños, por lo tanto, no se
-recomienda el uso de BACISPORIN en recién nacidos.
+otros antibiticos relacionados.
+BACISPORIN est contraindicado en pacientes con sordera neurolgica pre-existente, en
+circunstancias en las que se pueda producir absorcin sistmica significativa.
+No se debe utilizar BACISPORIN para tratar la otitis externa en pacientes con perforacin de
+tmpano debido al riesgo de ototoxicidad.
+Debido al potencial ototxico y nefrotxico conocido de sulfato de neomicina, no se recomienda
+el uso de BACISPORIN en grandes cantidades o en grandes reas durante periodos prolongados
+de tiempo, en circunstancias en las que pueda producirse una absorcin sistmica significativa.
+El uso de BACISPORIN Pomada est contraindicado en los casos de infecciones virales,
+tuberculosas o bacterianas primarias y fngicas.
+Existe la posibilidad de un incremento de la absorcin en nios muy pequeos, por lo tanto, no se
+recomienda el uso de BACISPORIN en recin nacidos.
  Advertencias y Precauciones Especiales de Empleo
- No se recomienda el uso concomitante de otros antibióticos aminoglucósidos en circunstancias en
-las que se pueda producir una absorción sistémica significativa tras la administración tópica.
-Todos los corticosteroides activos tópicamente presentan la posibilidad de suprimir el eje
-hipofisario-adrenal tras la absorción sistémica, supresión que puede aumentar por la utilización de
+ No se recomienda el uso concomitante de otros antibiticos aminoglucsidos en circunstancias en
+las que se pueda producir una absorcin sistmica significativa tras la administracin tpica.
+Todos los corticosteroides activos tpicamente presentan la posibilidad de suprimir el eje
+hipofisario-adrenal tras la absorcin sistmica, supresin que puede aumentar por la utilizacin de
 vendajes oclusivos.
-No se debe continuar el uso de BACISPORIN durante más de 7 días si no se observa mejoría
-clínica.
-Hidrocortisona puede enmascarar los efectos alérgicos producidos por cualquiera de los
+No se debe continuar el uso de BACISPORIN durante ms de 7 das si no se observa mejora
+clnica.
+Hidrocortisona puede enmascarar los efectos alrgicos producidos por cualquiera de los
 componentes de BACISPORIN.
-Cuando se produce una absorción sistémica significativa, sulfato de neomicina, sulfato de
-polimixina B y bacitracina-cinc tienen potencial nefrotóxico y además sulfato de polimixina B
-tiene potencial neurotóxico.
+Cuando se produce una absorcin sistmica significativa, sulfato de neomicina, sulfato de
+polimixina B y bacitracina-cinc tienen potencial nefrotxico y adems sulfato de polimixina B
+tiene potencial neurotxico.
 Se informa a los deportistas que este medicamento contiene un componente que puede establecer
-un resultado analítico de control de dopaje como positivo.
+un resultado analtico de control de dopaje como positivo.
 Al igual que con otras preparaciones de corticosteroides/antimicrobianos, el uso prolongado
 puede dar lugar a un crecimiento aumentado de organismos no susceptibles incluyendo hongos.
-Evitar la introducción de BACISPORIN en los ojos.
-En recién nacidos y en lactantes, la absorción se puede incrementar a través de la piel inmadura y
-la función renal puede estar, asimismo inmadura.
- Interacción con con otros medicamentos y Otras Formas de Interacción
- Tras una absorción sistémica significativa, tanto sulfato de neomicina como sulfato de polimixina
-B pueden intensificar y prolongar los efectos de depresión respiratoria de los agentes bloqueantes
+Evitar la introduccin de BACISPORIN en los ojos.
+En recin nacidos y en lactantes, la absorcin se puede incrementar a travs de la piel inmadura y
+la funcin renal puede estar, asimismo inmadura.
+ Interaccin con con otros medicamentos y Otras Formas de Interaccin
+ Tras una absorcin sistmica significativa, tanto sulfato de neomicina como sulfato de polimixina
+B pueden intensificar y prolongar los efectos de depresin respiratoria de los agentes bloqueantes
 neuromusculares. Sin embargo, la actividad de bloqueo neuromuscular de sulfato de neomicina y
 polimixina B no parece presentar un riesgo durante el uso de BACISPORIN Pomada.
  Embarazo y Lactancia
- Se dispone de escasa información que demuestre el posible efecto de neomicina aplicada por vía
-tópica durante el embarazo y la lactancia. En cualquier caso, la neomicina presente en la sangre
- materna puede cruzar la placenta y puede conducir a un riesgo teórico de toxicidad fetal, por lo
+ Se dispone de escasa informacin que demuestre el posible efecto de neomicina aplicada por va
+tpica durante el embarazo y la lactancia. En cualquier caso, la neomicina presente en la sangre
+ materna puede cruzar la placenta y puede conducir a un riesgo terico de toxicidad fetal, por lo
 que no se recomienda el uso de BACISPORIN durante el embarazo o lactancia.
- Efectos sobre la capacidad de conducir vehículos y utilizar maquinaria
+ Efectos sobre la capacidad de conducir vehculos y utilizar maquinaria
  No procede
  Reacciones Adversas
- La incidencia de hipersensibilidad alérgica de contacto a sulfato de neomicina en la población
-general es baja. Sin embargo, en la práctica dermatológica existe una incidencia aumentada de
+ La incidencia de hipersensibilidad alrgica de contacto a sulfato de neomicina en la poblacin
+general es baja. Sin embargo, en la prctica dermatolgica existe una incidencia aumentada de
 hipersensibilidad a sulfato de neomicina en ciertos grupos determinados de pacientes, en
-particular eccema varicoso y en ulceración.
-La hipersensibilidad alérgica a neomicina después del uso tópico se puede manifestar por sí
-misma como un enrojecimiento y descamación de la piel afectada, como una exacerbación
-eccematosa de la lesión o como una dificultad de la lesión para curar.
-Las reacciones de hipersensibilidad alérgica después de la administración tópica de
+particular eccema varicoso y en ulceracin.
+La hipersensibilidad alrgica a neomicina despus del uso tpico se puede manifestar por s
+misma como un enrojecimiento y descamacin de la piel afectada, como una exacerbacin
+eccematosa de la lesin o como una dificultad de la lesin para curar.
+Las reacciones de hipersensibilidad alrgica despus de la administracin tpica de
 bacitracina-cinc, hidrocortisona y sulfato de polimixina B son sucesos raros.
-Hidrocortisona aplicada tópicamente puede producir atrofia cutánea, como telangiectasia y estrías.
-Sin embargo, este efecto solo se produce después del uso prolongado, de dosificación alta, de
-oclusión del lugar tópico (por ejemplo, por oclusión plástica o natural como en la ingle), y
-particularmente se produce en niños y lactantes.
-Se han registrado reacciones anafilácticas después de la administración tópica de bacitracina-cinc,
+Hidrocortisona aplicada tpicamente puede producir atrofia cutnea, como telangiectasia y estras.
+Sin embargo, este efecto solo se produce despus del uso prolongado, de dosificacin alta, de
+oclusin del lugar tpico (por ejemplo, por oclusin plstica o natural como en la ingle), y
+particularmente se produce en nios y lactantes.
+Se han registrado reacciones anafilcticas despus de la administracin tpica de bacitracina-cinc,
 pero estas alteraciones se presentan raramente.
- Sobredosificación
- No se dispone de información relacionada con una ingestión accidental de BACISPORIN
+ Sobredosificacin
+ No se dispone de informacin relacionada con una ingestin accidental de BACISPORIN
 Pomada.
-La sobredosificación con BACISPORIN Pomada no parece presentar un problema clínico pero
+La sobredosificacin con BACISPORIN Pomada no parece presentar un problema clnico pero
 ver PRECAUCIONES, ADVERTENCIAS y REACCIONES ADVERSAS.
  PROPIEDADES FARMACOLOGICAS
- Propiedades farmacodinámicas
- Bacitracina zinc, sulfato de neomicina y sulfato de polimixina B, son todos antibióticos
-bactericidas. Hidrocortisona posee actividad antiinflamatoria, antialérgica y antipruriginosa.
+ Propiedades farmacodinmicas
+ Bacitracina zinc, sulfato de neomicina y sulfato de polimixina B, son todos antibiticos
+bactericidas. Hidrocortisona posee actividad antiinflamatoria, antialrgica y antipruriginosa.
  Actividad in-vitro:
- BACISPORIN Pomada es activo frente a una amplia gama de bacterias patógenas encontradas en
-infecciones dermatológicas superficiales. Los organismos susceptibles incluyen bacterias
+ BACISPORIN Pomada es activo frente a una amplia gama de bacterias patgenas encontradas en
+infecciones dermatolgicas superficiales. Los organismos susceptibles incluyen bacterias
 grampositivas como Staphylococcus spp, incluyendo Staphylococcus aureus, Streptococcus spp,
 incluyendo S. pyogenes; y bacterias gramnegativas como Enterobacter spp, Escherichia spp,
 Haemophilus spp, Klebsiella spp, Proteus spp, Pseudomonas spp, incluyendo Pseudomonas
 aeruginosa.
- Propiedades farmacocinéticas
- Bacitracina zinc, sulfato de neomicina y sulfato de polimixina B no se absorben sistémicamente
-en cantidades significativas a través de la piel intacta, pero existe la posibilidad de absorción
-significativa cuando se tratan áreas extensas. Hidrocortisona se absorbe parcialmente a través de
-la piel intacta y esta absorción se intensifica cuando la piel está erosionada u ocluída.
- Datos preclínicos sobre seguridad
- No se dispone de información.
+ Propiedades farmacocinticas
+ Bacitracina zinc, sulfato de neomicina y sulfato de polimixina B no se absorben sistmicamente
+en cantidades significativas a travs de la piel intacta, pero existe la posibilidad de absorcin
+significativa cuando se tratan reas extensas. Hidrocortisona se absorbe parcialmente a travs de
+la piel intacta y esta absorcin se intensifica cuando la piel est erosionada u ocluda.
+ Datos preclnicos sobre seguridad
+ No se dispone de informacin.
  DATOS FARMACEUTICOS
  Lista de excipientes
  Parafina blanca blanda
  Incompatibilidades
- No se dispone de información
- Periodo de Validez y Precauciones especiales de conservación
- El periodo de validez es de cinco años. Conservar en lugar fresco y seco. No utilizar después de la
-fecha de caducidad que figura en el envase de cartón.
-No se recomienda la dilución de BACISPORIN Pomada; la reducción de las concentraciones de
-antibióticos puede reducir su eficacia terapéutica.
- Nombre o razón social y domicilio permanente o sede social del titular de la autorización de
-comercialización.
- LABORATORIOS ALCALÁ FARMA, S.L.
+ No se dispone de informacin
+ Periodo de Validez y Precauciones especiales de conservacin
+ El periodo de validez es de cinco aos. Conservar en lugar fresco y seco. No utilizar despus de la
+fecha de caducidad que figura en el envase de cartn.
+No se recomienda la dilucin de BACISPORIN Pomada; la reduccin de las concentraciones de
+antibiticos puede reducir su eficacia teraputica.
+ Nombre o razn social y domicilio permanente o sede social del titular de la autorizacin de
+comercializacin.
+ LABORATORIOS ALCAL FARMA, S.L.
 Ctra. M-300, Km. 29,920
-28802 ALCALÁ DE HENARES (MADRID)
+28802 ALCAL DE HENARES (MADRID)
  Prospectos de medicamentos.

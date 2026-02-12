@@ -1,130 +1,130 @@
 EFAZEL 1 mg/g + 25 mg/g gel , 60 g
-	"Información Basica del medicamento Toda la información del medicamento NOMBRE DEL MEDICAMENTO
+	"Informacin Basica del medicamento Toda la informacin del medicamento NOMBRE DEL MEDICAMENTO
 Efazel 1 mg/g + 25 mg/g gel
- COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
+ COMPOSICIN CUALITATIVA Y CUANTITATIVA
 1 g de gel contiene:
 Adapaleno 1 mg (0,1%)
-Peróxido de benzoilo 25 mg (2,5%)
+Perxido de benzoilo 25 mg (2,5%)
  Excipiente: Propilenglicol.
- Para consultar la lista completa de excipientes, ver sección 6.1
- FORMA FARMACÉUTICA
+ Para consultar la lista completa de excipientes, ver seccin 6.1
+ FORMA FARMACUTICA
 Gel.
-Gel opaco blanco a amarillo muy pálido.
+Gel opaco blanco a amarillo muy plido.
  
 
- DATOS CLÍNICOS
- Indicaciones terapéuticas
-Tratamiento cutáneo del acné vulgar en presencia de comedones, pápulas y pústulas (ver apartado
+ DATOS CLNICOS
+ Indicaciones teraputicas
+Tratamiento cutneo del acn vulgar en presencia de comedones, ppulas y pstulas (ver apartado
 5.1).
-       Posología y forma de administración
-Efazel debe aplicarse sobre la totalidad de las áreas afectadas de acné una vez al día antes de
-acostarse y sobre la piel limpia y seca. Se debe aplicar una fina película de gel con la yema de los
+       Posologa y forma de administracin
+Efazel debe aplicarse sobre la totalidad de las reas afectadas de acn una vez al da antes de
+acostarse y sobre la piel limpia y seca. Se debe aplicar una fina pelcula de gel con la yema de los
 dedos, evitando los ojos y los labios (ver apartado 4.4.).
- Si se produce irritación, se debe indicar al paciente que utilice productos hidratantes no
-comedogénicos, que utilice la medicación con menor frecuencia (por ejemplo, en días alternos),
-suspender el uso de la medicación de forma temporal o discontinuar el uso de la medicación.
- La duración del tratamiento debe ser determinada por el médico teniendo en cuenta el estado
-clínico. Los signos iniciales de mejoría clínica normalmente aparecen después de 1 a 4 semanas
+ Si se produce irritacin, se debe indicar al paciente que utilice productos hidratantes no
+comedognicos, que utilice la medicacin con menor frecuencia (por ejemplo, en das alternos),
+suspender el uso de la medicacin de forma temporal o discontinuar el uso de la medicacin.
+ La duracin del tratamiento debe ser determinada por el mdico teniendo en cuenta el estado
+clnico. Los signos iniciales de mejora clnica normalmente aparecen despus de 1 a 4 semanas
 de tratamiento.
- La seguridad y eficacia de Efazel no ha sido evaluada en niños menores de 12 años de edad.
+ La seguridad y eficacia de Efazel no ha sido evaluada en nios menores de 12 aos de edad.
        Contraindicaciones
 Hipersensibilidad a los principios activos o a alguno de los excipientes.
 Advertencias y precauciones especiales de empleo
-Efazel Gel no debe aplicarse a piel dañada, ni sobre piel no intacta (cortes o abrasiones) o
+Efazel Gel no debe aplicarse a piel daada, ni sobre piel no intacta (cortes o abrasiones) o
 eczematosa.
  Efazel no debe entrar en contacto con los ojos, boca, orificios nasales o membranas mucosas. Si
 entraran en contacto con los ojos, lavar inmediatamente con agua templada.
- Este producto contiene propilenglicol (E1520) el cual puede causar irritación de la piel.
- Si se produce una reacción que sugiera sensibilidad a cualquiera de los componentes de la
-fórmula, el uso de Efazel debe interrumpirse.
- Se debe evitar la exposición excesiva a la luz solar o radicación UV.
- Efazel no debe entrar en contacto con ningún material teñido incluyendo el pelo o tejidos ya que
-puede producir decoloración.
-       Interacción con con otros medicamentos y otras formas de interacción
+ Este producto contiene propilenglicol (E1520) el cual puede causar irritacin de la piel.
+ Si se produce una reaccin que sugiera sensibilidad a cualquiera de los componentes de la
+frmula, el uso de Efazel debe interrumpirse.
+ Se debe evitar la exposicin excesiva a la luz solar o radicacin UV.
+ Efazel no debe entrar en contacto con ningn material teido incluyendo el pelo o tejidos ya que
+puede producir decoloracin.
+       Interaccin con con otros medicamentos y otras formas de interaccin
 No se han realizado estudios de interacciones con Efazel.
- Basándose en la experiencia previa con adapaleno y peróxido de benzoilo, no se conoce
-interacción con con otros medicamentos que puedan utilizarse por vía cutánea y conjuntamente con
-Efazel. Sin embargo, no deben utilizarse de forma conjunta otros retinoides, peróxido de benzoilo
-o fármacos con un modo de acción similar. Se debe tener precaución si se utilizan cosméticos con
-efectos descamativos, irritantes o resecantes, ya que éstos pueden producir efectos irritativos
+ Basndose en la experiencia previa con adapaleno y perxido de benzoilo, no se conoce
+interaccin con con otros medicamentos que puedan utilizarse por va cutnea y conjuntamente con
+Efazel. Sin embargo, no deben utilizarse de forma conjunta otros retinoides, perxido de benzoilo
+o frmacos con un modo de accin similar. Se debe tener precaucin si se utilizan cosmticos con
+efectos descamativos, irritantes o resecantes, ya que stos pueden producir efectos irritativos
 aditivos con Efazel.
- La absorción de adapaleno a través de la piel humana es baja (ver apartado 5.2) y por tanto la
-interacción con medicamentos sistémicos es poco probable.
- La penetración percutánea de peróxido de benzoilo en la piel es baja y la sustancia activa es
-completamente metabolizada a ácido benzoico que se elimina rápidamente. Por lo tanto, es poco
-probable que ocurran interacciones potenciales de ácido benzoico con medicamentos sistémicos.
+ La absorcin de adapaleno a travs de la piel humana es baja (ver apartado 5.2) y por tanto la
+interaccin con medicamentos sistmicos es poco probable.
+ La penetracin percutnea de perxido de benzoilo en la piel es baja y la sustancia activa es
+completamente metabolizada a cido benzoico que se elimina rpidamente. Por lo tanto, es poco
+probable que ocurran interacciones potenciales de cido benzoico con medicamentos sistmicos.
        Embarazo y lactancia
 Embarazo:
-Los estudios en animales por la vía oral mostraron toxicidad sobre la reproducción a altas
-exposiciones sistémicas (véase 5.3).
- La experiencia clínica con adapaleno y peróxido de benzoilo aplicados localmente en el embarazo
+Los estudios en animales por la va oral mostraron toxicidad sobre la reproduccin a altas
+exposiciones sistmicas (vase 5.3).
+ La experiencia clnica con adapaleno y perxido de benzoilo aplicados localmente en el embarazo
 es limitada pero se dispone de algunos datos que no son indicativos de efectos nocivos en
 pacientes expuestas en las fases tempranas del embarazo.
- Debido a que los datos disponibles son limitados y debido a que un escaso paso cutáneo de
+ Debido a que los datos disponibles son limitados y debido a que un escaso paso cutneo de
 adapaleno es posible, Efazel no debe utilizarse durante el embarazo.
  En caso de que se produzca un embarazo no esperado, se debe interrumpir el tratamiento.
  Lactancia:
 No se han realizado estudios de transferencia a la leche en animales o en el hombre tras la
-aplicación cutánea de Efazel (adapaleno / peróxido de benzoilo) Gel.
+aplicacin cutnea de Efazel (adapaleno / perxido de benzoilo) Gel.
                                                                                                      MINISTERIO
-No se anticipan efectos en el lactante puesto que la exposición sistémica de las mujeres en el
+No se anticipan efectos en el lactante puesto que la exposicin sistmica de las mujeres en el
 periodo de lactancia a Efazel es insignificante. Efazel puede utilizarse durante la lactancia.
- Para evitar la exposición del bebé, se debe evitar la aplicación de Efazel sobre el pecho cuando se
-esté utilizando durante la lactancia.
-      Efectos sobre la capacidad para conducir y utilizar máquinas
+ Para evitar la exposicin del beb, se debe evitar la aplicacin de Efazel sobre el pecho cuando se
+est utilizando durante la lactancia.
+      Efectos sobre la capacidad para conducir y utilizar mquinas
 No procede.
        Reacciones adversas
-Efazel puede causar las siguientes reacciones adversas en el lugar de aplicación:
- Frecuentes ( 1/100, <1/10): sequedad cutánea, dermatitis de contacto irritativa, descamación,
-eritema y quemazón.
- Poco frecuentes ( 1/1000, 1/100): irritación y quemadura solar.
- Si se produce irritación cutánea después de la aplicación de Efazel, la intensidad de la misma es
-generalmente de leve a moderada, con signos y síntomas de tolerabilidad local alcanzando su
-punto más alto durante las dos primeras semanas y disminuyendo después.
+Efazel puede causar las siguientes reacciones adversas en el lugar de aplicacin:
+ Frecuentes ( 1/100, <1/10): sequedad cutnea, dermatitis de contacto irritativa, descamacin,
+eritema y quemazn.
+ Poco frecuentes ( 1/1000, 1/100): irritacin y quemadura solar.
+ Si se produce irritacin cutnea despus de la aplicacin de Efazel, la intensidad de la misma es
+generalmente de leve a moderada, con signos y sntomas de tolerabilidad local alcanzando su
+punto ms alto durante las dos primeras semanas y disminuyendo despus.
        Sobredosis
-Efazel es sólo para uso cutáneo una vez al día.
- En caso de ingestión accidental, se deben tomar medidas sintomáticas apropiadas.
- PROPIEDADES FARMACOLÓGICAS
-       Propiedades farmacodinámicas
-Grupo farmacoterapéutico: D10A Preparaciones Anti-Acné para uso tópico
-Código ATC: D10AD53
- Mecanismo de acción y efectos Farmacodinámicos:
-Efazel combina dos sustancias activas, que actúan a través de mecanismos de acción diferentes,
+Efazel es slo para uso cutneo una vez al da.
+ En caso de ingestin accidental, se deben tomar medidas sintomticas apropiadas.
+ PROPIEDADES FARMACOLGICAS
+       Propiedades farmacodinmicas
+Grupo farmacoteraputico: D10A Preparaciones Anti-Acn para uso tpico
+Cdigo ATC: D10AD53
+ Mecanismo de accin y efectos Farmacodinmicos:
+Efazel combina dos sustancias activas, que actan a travs de mecanismos de accin diferentes,
 pero complementarios.
- - Adapaleno: Adapaleno es un derivado del ácido naftoico químicamente estable con actividad
-retinoide. Los estudios de perfil bioquímico y farmacológico han demostrado que adapaleno actúa
-en la patología del acné vulgar: es un potente modulador de la diferenciación y queratinización
-celular y tiene propiedades antiinflamatorias. Farmacodinámicamente, adapaleno se une a
-receptores nucleares específicos del ácido retinoico. La evidencia hasta la fecha sugiere que
-adapaleno tópico normaliza la diferenciación de las células epiteliales foliculares resultando en
-una disminución en la formación del microcomedón. Adapaleno inhibe las respuestas
-quimiotáctica (direccional) y quimiocinética (aleatoria) de los leucocitos polimorfonucleares
-humanos en modelos de ensayo in vitro; también inhibe el metabolismo del ácido araquidónico a
-mediadores inflamatorios. Los estudios in vitro mostraron inhibición de los factores AP-1 y la
-inhibición de la expresión de los receptores Toll like 2. Este perfil sugiere que el componente
-inflamatorio de mediación celular del acné es reducido por adapaleno.
-- Peróxido de benzoilo: peróxido de benzoilo ha mostrado tener actividad antimicrobiana,
-particularmente frente a P. acnes, que está presente de manera anormal en la unidad pilosebácea
-afectada de acné. De forma adicional, peróxido de benzoilo ha mostrado tener actividades
-exfoliativas y queratolíticas. Peróxido de benzoilo es también sebostático, contrarrestando la
-excesiva producción de sebo asociada con el acné.
-    Eficacia Clínica de Efazel:
-La eficacia clínica se estableció en un ensayo multicéntrico, doble ciego, controlado por cada
-activo y por vehículo, de 12 semanas en 517 pacientes con acné, que fueron asignados de manera
-aleatoria a los 4 brazos paralelos del estudio. Los pacientes con acné vulgar incluidos en este
+ - Adapaleno: Adapaleno es un derivado del cido naftoico qumicamente estable con actividad
+retinoide. Los estudios de perfil bioqumico y farmacolgico han demostrado que adapaleno acta
+en la patologa del acn vulgar: es un potente modulador de la diferenciacin y queratinizacin
+celular y tiene propiedades antiinflamatorias. Farmacodinmicamente, adapaleno se une a
+receptores nucleares especficos del cido retinoico. La evidencia hasta la fecha sugiere que
+adapaleno tpico normaliza la diferenciacin de las clulas epiteliales foliculares resultando en
+una disminucin en la formacin del microcomedn. Adapaleno inhibe las respuestas
+quimiotctica (direccional) y quimiocintica (aleatoria) de los leucocitos polimorfonucleares
+humanos en modelos de ensayo in vitro; tambin inhibe el metabolismo del cido araquidnico a
+mediadores inflamatorios. Los estudios in vitro mostraron inhibicin de los factores AP-1 y la
+inhibicin de la expresin de los receptores Toll like 2. Este perfil sugiere que el componente
+inflamatorio de mediacin celular del acn es reducido por adapaleno.
+- Perxido de benzoilo: perxido de benzoilo ha mostrado tener actividad antimicrobiana,
+particularmente frente a P. acnes, que est presente de manera anormal en la unidad pilosebcea
+afectada de acn. De forma adicional, perxido de benzoilo ha mostrado tener actividades
+exfoliativas y queratolticas. Perxido de benzoilo es tambin sebosttico, contrarrestando la
+excesiva produccin de sebo asociada con el acn.
+    Eficacia Clnica de Efazel:
+La eficacia clnica se estableci en un ensayo multicntrico, doble ciego, controlado por cada
+activo y por vehculo, de 12 semanas en 517 pacientes con acn, que fueron asignados de manera
+aleatoria a los 4 brazos paralelos del estudio. Los pacientes con acn vulgar incluidos en este
 estudio fueron aproximadamente 60 % hombres y 40% mujeres, con una media de edad de los
-sujetos en estudio de 16,5 años, rango 12-56, presentando 20 a 50 lesiones inflamatorias sin
-nódulos ni quistes y 30 a 100 lesiones no-inflamatorias al inicio. Después de 3 meses de
-tratamiento la eficacia de Efazel fue estadísticamente mejor que la de cada uno de sus
-componentes individuales y que su vehículo en cuanto a la tasa de éxito y a todos los cambios en
-el recuento de lesiones de acné. El efecto beneficioso neto (activo menos vehículo) obtenido con
+sujetos en estudio de 16,5 aos, rango 12-56, presentando 20 a 50 lesiones inflamatorias sin
+ndulos ni quistes y 30 a 100 lesiones no-inflamatorias al inicio. Despus de 3 meses de
+tratamiento la eficacia de Efazel fue estadsticamente mejor que la de cada uno de sus
+componentes individuales y que su vehculo en cuanto a la tasa de xito y a todos los cambios en
+el recuento de lesiones de acn. El efecto beneficioso neto (activo menos vehculo) obtenido con
 Efazel fue superior que la suma de los beneficios netos obtenidos de cada componente individual,
-lo que es indicativo de una potenciación de las actividades terapéuticas de estos componentes
-cuando se usan en una combinación a dosis fijas (Tabla 1). No se ha establecido el beneficio sobre
-nódulos.
-Tabla 1:           Eficacia Clínica de Efazel
- Población ITT: Semana 12                   Efazel              Adapaleno       Peróxido        Gel
-(LOCF)                               Adapaleno/ Peróxido         0.1%          benzoilo      Vehículo
+lo que es indicativo de una potenciacin de las actividades teraputicas de estos componentes
+cuando se usan en una combinacin a dosis fijas (Tabla 1). No se ha establecido el beneficio sobre
+ndulos.
+Tabla 1:           Eficacia Clnica de Efazel
+ Poblacin ITT: Semana 12                   Efazel              Adapaleno       Perxido        Gel
+(LOCF)                               Adapaleno/ Perxido         0.1%          benzoilo      Vehculo
 Porcentaje de respuesta
 (limpio o casi limpio)
 Porcentaje de cambio
@@ -135,81 +135,81 @@ Recuento de lesiones no-                 -51%                  -33%           -3
 inflamatorias
 Recuento de lesiones Totales             -51%                  -35%           -36%          -31%
 Cambio de recuentos desde la
-línea basal
+lnea basal
 Recuento de lesiones                      -17                   -13            -13           -11
 inflamatorias
 Recuento de lesiones no-                                        -17            -16           -14
 inflamatorias
 Recuento de lesiones Totales                                    -29            -27           -26
-a : p=0,002 b : p<0,001, Adapaleno/Peróxido de benzoilo Gel comparado a Vehículo del Gel .
-Se alcanzo significación estadística también para Adapaleno/Peróxido de benzoilo en comparación con
+a : p=0,002 b : p<0,001, Adapaleno/Perxido de benzoilo Gel comparado a Vehculo del Gel .
+Se alcanzo significacin estadstica tambin para Adapaleno/Perxido de benzoilo en comparacin con
 sus sustancias activas individuales:
-- Tasa de éxito en curar las lesiones de acné: Adapaleno/Peróxido de benzoilo es
-significativamente superior a Adapaleno (p= 0,008) y a Peróxido de benzoilo (p=0,003)
-- Porcentaje de cambio y Cambio en los recuentos de lesiones: Adapaleno/Peróxido de benzoilo es
-significativamente superior a Adapaleno (p< 0,001) y a Peróxido de benzoilo (p< 0,001)
- Propiedades farmacocinéticas
-Las propiedades farmacocinéticas (PK) de Efazel son similares al perfil de adapaleno 0,1% gel
+- Tasa de xito en curar las lesiones de acn: Adapaleno/Perxido de benzoilo es
+significativamente superior a Adapaleno (p= 0,008) y a Perxido de benzoilo (p=0,003)
+- Porcentaje de cambio y Cambio en los recuentos de lesiones: Adapaleno/Perxido de benzoilo es
+significativamente superior a Adapaleno (p< 0,001) y a Perxido de benzoilo (p< 0,001)
+ Propiedades farmacocinticas
+Las propiedades farmacocinticas (PK) de Efazel son similares al perfil de adapaleno 0,1% gel
 solo.
- En un estudio clínico de PK de 30 días, llevado a cabo en pacientes con acné quienes fueron
-evaluados con la formulación en gel de combinación fija o con idéntica formulación a base de
-adapaleno al 0,1%, bajo condiciones de máxima exposición (con la aplicación de 2 g de gel al
-día), adapaleno no fue cuantificable en la mayoría de las muestras de plasma (límite de
-cuantificación 0,1 ng/ml). Se midieron bajos niveles de adapaleno (Cmax entre 0,1 y 0,2 ng/ml) en
+ En un estudio clnico de PK de 30 das, llevado a cabo en pacientes con acn quienes fueron
+evaluados con la formulacin en gel de combinacin fija o con idntica formulacin a base de
+adapaleno al 0,1%, bajo condiciones de mxima exposicin (con la aplicacin de 2 g de gel al
+da), adapaleno no fue cuantificable en la mayora de las muestras de plasma (lmite de
+cuantificacin 0,1 ng/ml). Se midieron bajos niveles de adapaleno (Cmax entre 0,1 y 0,2 ng/ml) en
 dos muestras de sangre tomadas de los sujetos tratados con Efazel y en 3 muestras tomadas de los
-sujetos tratados con Adapaleno 0,1% Gel. El AUC0-24h más alta para adapaleno, determinada en el
-grupo de la combinación fija, fue 1,99 ng.h/ml.
- Estos resultados son comparables a aquellos obtenidos en estudios clínicos previos de PK en
-distintas formulaciones de adapaleno al 0,1%, donde la exposición sistémica a adapaleno fue
+sujetos tratados con Adapaleno 0,1% Gel. El AUC0-24h ms alta para adapaleno, determinada en el
+grupo de la combinacin fija, fue 1,99 ng.h/ml.
+ Estos resultados son comparables a aquellos obtenidos en estudios clnicos previos de PK en
+distintas formulaciones de adapaleno al 0,1%, donde la exposicin sistmica a adapaleno fue
 consistentemente baja.
- La penetración percutánea de peróxido de benzoilo es baja; cuando se aplica en la piel, es
-completamente convertido a ácido benzoico el cual es rápidamente eliminado.
- Datos preclínicos sobre seguridad
-Los datos de los estudios pre-clínicos no muestran riesgos especiales para los seres humanos
-según los estudios convencionales de seguridad farmacológica, toxicidad a dosis repetidas,
-genotoxicidad, fototoxicidad o potencial carcinogénico.
- Los estudios de toxicidad para la reproducción con adapaleno se han realizado por las vías de
-administración oral y dérmica en rata y conejo. Se ha demostrado un efecto teratogénico a altas
-exposiciones sistémicas (dosis orales de 25 mg/kg/día).
+ La penetracin percutnea de perxido de benzoilo es baja; cuando se aplica en la piel, es
+completamente convertido a cido benzoico el cual es rpidamente eliminado.
+ Datos preclnicos sobre seguridad
+Los datos de los estudios pre-clnicos no muestran riesgos especiales para los seres humanos
+segn los estudios convencionales de seguridad farmacolgica, toxicidad a dosis repetidas,
+genotoxicidad, fototoxicidad o potencial carcinognico.
+ Los estudios de toxicidad para la reproduccin con adapaleno se han realizado por las vas de
+administracin oral y drmica en rata y conejo. Se ha demostrado un efecto teratognico a altas
+exposiciones sistmicas (dosis orales de 25 mg/kg/da).
  Los estudios en animales realizados con Efazel incluyen estudios de tolerancia local y toxicidad
-dérmica a dosis repetidas en rata, perro y cerdo ""minipig"" de hasta 13 semanas demostrándose
-irritación local y potencial de sensibilización, tal como era esperado para una combinación que
-contiene peróxido de benzoilo. La exposición sistémica a adapaleno tras la aplicación dérmica
-repetida de la combinación a dosis fijas en animales es muy baja, lo que es consistente con los
-datos clínicos farmacocinéticos. El peróxido de benzoilo es rápida y completamente convertido a
-ácido benzoico en la piel, el cual tras la absorción es eliminado en la orina, con limitada
-exposición sistémica.
- DATOS FARMACÉUTICOS
+drmica a dosis repetidas en rata, perro y cerdo ""minipig"" de hasta 13 semanas demostrndose
+irritacin local y potencial de sensibilizacin, tal como era esperado para una combinacin que
+contiene perxido de benzoilo. La exposicin sistmica a adapaleno tras la aplicacin drmica
+repetida de la combinacin a dosis fijas en animales es muy baja, lo que es consistente con los
+datos clnicos farmacocinticos. El perxido de benzoilo es rpida y completamente convertido a
+cido benzoico en la piel, el cual tras la absorcin es eliminado en la orina, con limitada
+exposicin sistmica.
+ DATOS FARMACUTICOS
  Lista de excipientes
 Edetato de disodio
 Docusato de sodio
 Glicerina
-Poloxámeros
+Poloxmeros
 Propilenglicol (E1520)
-Simulgel 600PHA (copolímero de acrilamida y acriloildimetiltaurato de sodio, isohexadecano,
+Simulgel 600PHA (copolmero de acrilamida y acriloildimetiltaurato de sodio, isohexadecano,
 polisorbato 80, sorbitan oleato)
 Agua Purificada
  Incompatibilidades
 No procede.
  Periodo de validez
-2 años.
-La estabilidad en uso de Efazel es de al menos 6 meses después de abrirlo por primera vez.
-Precauciones especiales de conservación
-Conservar por debajo de 30°C.
+2 aos.
+La estabilidad en uso de Efazel es de al menos 6 meses despus de abrirlo por primera vez.
+Precauciones especiales de conservacin
+Conservar por debajo de 30C.
  Naturaleza y contenido del envase
-Tubos de 2 g, 30 g, 45 g, 60 g y 90 g de plástico blanco de estructura laminada con cabeza de
+Tubos de 2 g, 30 g, 45 g, 60 g y 90 g de plstico blanco de estructura laminada con cabeza de
 polietileno de alta densidad y cerrados con tapones de rosca de polipropileno blanco.
-Puede que solamente estén comercializados algunos tamaños de envases.
- Precauciones especiales de eliminación y otras manipulaciones
+Puede que solamente estn comercializados algunos tamaos de envases.
+ Precauciones especiales de eliminacin y otras manipulaciones
 Ninguna especial.
-La eliminación del medicamento no utilizado y de todos los materiales que hayan estado en
-contacto con él, se realizará de acuerdo con la normativa local.
- TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
+La eliminacin del medicamento no utilizado y de todos los materiales que hayan estado en
+contacto con l, se realizar de acuerdo con la normativa local.
+ TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
  Laboratorios Galderma, S.A.
-C/Agustín de Foxá, 29, 6ª planta
+C/Agustn de Fox, 29, 6 planta
 28036 Madrid
- NÚMERO(S) DE AUTORIZACION DE COMERCIALIZACIÓN
- FECHA DE LA PRIMERA AUTORIZACIÓN/RENOVACIÓN DE LA AUTORIZACIÓN
+ NMERO(S) DE AUTORIZACION DE COMERCIALIZACIN
+ FECHA DE LA PRIMERA AUTORIZACIN/RENOVACIN DE LA AUTORIZACIN
 ABRIL 2008
  FECHA DE REVISION DEL TEXTO
   

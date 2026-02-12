@@ -1,405 +1,405 @@
 NEOSPECT 47MCG 1 VIAL
-	Información Basica del medicamento Toda la información del medicamento ANEXO I
- RESUMEN DE LAS CARACTERÍSTICAS DEL PRODUCTO
+	Informacin Basica del medicamento Toda la informacin del medicamento ANEXO I
+ RESUMEN DE LAS CARACTERSTICAS DEL PRODUCTO
  
-1.    DENOMINACIÓN DEL MEDICAMENTO
-	NeoSpect 47 microgramos, equipo de reactivos para preparación radiofarmacéutica.
+1.    DENOMINACIN DEL MEDICAMENTO
+	NeoSpect 47 microgramos, equipo de reactivos para preparacin radiofarmacutica.
  
-2.    COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
+2.    COMPOSICIN CUALITATIVA Y CUANTITATIVA
 	Cada vial contiene 47 microgramos de depreotida como trifluoroacetato de depreotida.
-Para la lista completa, ver sección 6.1.
- Se reconstituirá con una solución inyectable de pertecnetato (99mTc) de sodio (no incluida en este
+Para la lista completa, ver seccin 6.1.
+ Se reconstituir con una solucin inyectable de pertecnetato (99mTc) de sodio (no incluida en este
 equipo reactivo).
  
-3.    FORMA FARMACÉUTICA
-	Equipo reactivo para preparación radiofarmacéutica. Polvo blanco para solución inyectable.
+3.    FORMA FARMACUTICA
+	Equipo reactivo para preparacin radiofarmacutica. Polvo blanco para solucin inyectable.
  
 
 
-4.    DATOS CLÍNICOS
-	4.1   Indicaciones terapéuticas
- Este producto es solamente de uso diagnóstico.
-Para imágenes gammagráficas cuando existe sospecha de tumores malignos en el pulmón después de
-una detección inicial, en combinación con escáner de tomografía computarizada (TC) o rayos X de
-tórax, en pacientes con nódulos pulmonares solitarios.
- 4.2   Posología y forma de administración
+4.    DATOS CLNICOS
+	4.1   Indicaciones teraputicas
+ Este producto es solamente de uso diagnstico.
+Para imgenes gammagrficas cuando existe sospecha de tumores malignos en el pulmn despus de
+una deteccin inicial, en combinacin con escner de tomografa computarizada (TC) o rayos X de
+trax, en pacientes con ndulos pulmonares solitarios.
+ 4.2   Posologa y forma de administracin
  El producto es solamente de uso hospitalario o en servicios de Medicinea Nuclear autorizados, por
-personas con experiencia en el diagnóstico por imágen con radiosótopos.
-En la sección 12 se dan las instrucciones de uso, manipulación y eliminación.
-Después de la reconstitución y marcaje con solución inyectable de pertecnetato (99mTc) de sodio se
+personas con experiencia en el diagnstico por imgen con radiostopos.
+En la seccin 12 se dan las instrucciones de uso, manipulacin y eliminacin.
+Despus de la reconstitucin y marcaje con solucin inyectable de pertecnetato (99mTc) de sodio se
 forma 99mTc- depreotida.
 99m
-Tc-depreotida se administra por vía intravenosa en una única dosis. Para obtener un inyectable más
-conveniente, la solución puede ser diluida con cloruro sódico 0,9% p/v solución inyectable. Las
-imágenes SPECT (Tomografía Computarizada por Emisión de Fotón Único) obtenidas entre las 2 y 4
-horas siguientes a la inyección de 99mTc-depreotida son necesarias para una interpretación óptima de
+Tc-depreotida se administra por va intravenosa en una nica dosis. Para obtener un inyectable ms
+conveniente, la solucin puede ser diluida con cloruro sdico 0,9% p/v solucin inyectable. Las
+imgenes SPECT (Tomografa Computarizada por Emisin de Fotn nico) obtenidas entre las 2 y 4
+horas siguientes a la inyeccin de 99mTc-depreotida son necesarias para una interpretacin ptima de
 las mismas.
  Dosis para adultos
 La dosis recomendada es aproximadamente 47 microgramos de depreotida (un vial) marcado con
 555-740 MBq de tecnecio-99m.
- Dosis para ancianos (>65 años)
-La experiencia basada en los ensayos clínicos indica que no se requiere ningún ajuste de la dosis.
- Niños
-No se recomienda el uso de 99mTc-depreotida en pacientes menores de 18 años, debido a que no se
-dispone de datos para este grupo de población.
+ Dosis para ancianos (>65 aos)
+La experiencia basada en los ensayos clnicos indica que no se requiere ningn ajuste de la dosis.
+ Nios
+No se recomienda el uso de 99mTc-depreotida en pacientes menores de 18 aos, debido a que no se
+dispone de datos para este grupo de poblacin.
  Insuficiencia renal
-No es necesario ajustar la dosis. Ver sección 4.4
- Administración repetida
+No es necesario ajustar la dosis. Ver seccin 4.4
+ Administracin repetida
 99m
-Tc-depreotida está indicado para una sola dosis. Debe evitarse una administración repetida.
+Tc-depreotida est indicado para una sola dosis. Debe evitarse una administracin repetida.
  4.3   Contraindicaciones
  Antecedentes de reacciones de hipersensibilidad a depreotida, a cualquiera de los excipientes de
-NeoSpect o a la solución inyectable de pertecnetato (99mTc) de sodio. Embarazo y lactancia.
+NeoSpect o a la solucin inyectable de pertecnetato (99mTc) de sodio. Embarazo y lactancia.
  4.4   Advertencias y precauciones especiales de empleo
- El contenido de NeoSpect está destinado solamente para su uso en la preparación de la solución
-inyectable de 99mTc-depreotida (ver apartado 12). El contenido de NeoSpect sin marcar no deberá
+ El contenido de NeoSpect est destinado solamente para su uso en la preparacin de la solucin
+inyectable de 99mTc-depreotida (ver apartado 12). El contenido de NeoSpect sin marcar no deber
 administrarse directamente al paciente.
- Como ocurre con todas las especialidades farmacéuticas inyectables, pueden producirse reacciones
-anafilácticas o anafilactoides después de su administración. La familiaridad con la práctica y la técnica
-de reanimación y el tratamiento de la anafilaxis es esencial. El tratamiento y el equipo apropiados
-deberán estar fácilmente disponibles.
- Es necesario un especial cuidado en pacientes con insuficiencia de la función renal, debido a la menor
-excreción y probable incremento en la exposición a la radioactividad.
- Es necesario un especial cuidado en pacientes con la función hepática disminuida.
- Este radiofármaco puede ser utilizado sólo por personas cualificadas en centros asistenciales
-autorizados. Su recepción, almacenamiento, uso, traslado y eliminación están sujetos a las normas y/o
+ Como ocurre con todas las especialidades farmacuticas inyectables, pueden producirse reacciones
+anafilcticas o anafilactoides despus de su administracin. La familiaridad con la prctica y la tcnica
+de reanimacin y el tratamiento de la anafilaxis es esencial. El tratamiento y el equipo apropiados
+debern estar fcilmente disponibles.
+ Es necesario un especial cuidado en pacientes con insuficiencia de la funcin renal, debido a la menor
+excrecin y probable incremento en la exposicin a la radioactividad.
+ Es necesario un especial cuidado en pacientes con la funcin heptica disminuida.
+ Este radiofrmaco puede ser utilizado slo por personas cualificadas en centros asistenciales
+autorizados. Su recepcin, almacenamiento, uso, traslado y eliminacin estn sujetos a las normas y/o
 licencias apropiadas de las organismos oficiales competentes locales.
- Los radiofármacos deben ser preparados por el usuario de tal manera que satisfagan tanto los
-requisitos de seguridad radiológica como los de calidad farmacéutica. Deberán tomarse precauciones
-asépticas apropiadas, cumpliendo con los requerimientos de las Normas de Correcta Fabricación
+ Los radiofrmacos deben ser preparados por el usuario de tal manera que satisfagan tanto los
+requisitos de seguridad radiolgica como los de calidad farmacutica. Debern tomarse precauciones
+aspticas apropiadas, cumpliendo con los requerimientos de las Normas de Correcta Fabricacin
 (GMP) de medicamentos.
 99m
-Tc-depreotida debe ser manipulada con cuidado, y deberán tomarse medidas de seguridad
-apropiadas para minimizar la exposición a la radiación del personal clínico. También deberá tenerse la
-precaución de minimizar la exposición del paciente a la radiación, mediante un manejo adecuado del
+Tc-depreotida debe ser manipulada con cuidado, y debern tomarse medidas de seguridad
+apropiadas para minimizar la exposicin a la radiacin del personal clnico. Tambin deber tenerse la
+precaucin de minimizar la exposicin del paciente a la radiacin, mediante un manejo adecuado del
 mismo.
- Para minimizar la dosis de radiación absorbida por la vejiga, deberá recomendarse una hidratación
-adecuada para permitir un vaciado frecuente durante las primeras horas después de la inyección.
+ Para minimizar la dosis de radiacin absorbida por la vejiga, deber recomendarse una hidratacin
+adecuada para permitir un vaciado frecuente durante las primeras horas despus de la inyeccin.
  La terapia con acetato de octreotido puede producir hipoglucemia severa en pacientes con
-insulinomas, y otros análogos de la somatostatina que afectan a la tolerancia a la glucosa. Puesto que
-la depreotida también se une a receptores de somatostatina, se deberá tener precaución cuando este
+insulinomas, y otros anlogos de la somatostatina que afectan a la tolerancia a la glucosa. Puesto que
+la depreotida tambin se une a receptores de somatostatina, se deber tener precaucin cuando este
 producto se administre a pacientes con insulinomas o diabetes mellitus.
- No se recomienda el uso de NeoSpect en niños menores de 18 años porque no hay datos disponibles
+ No se recomienda el uso de NeoSpect en nios menores de 18 aos porque no hay datos disponibles
 para este grupo de edad.
- Administración repetida: Los datos clínicos que reflejan la seguridad y la eficacia de inyecciones
-múltiples sólo están disponibles para 13 pacientes. Se evitará la administración repetida.
- 4.5   Interacción con con otros medicamentos y otras formas de interacción
- No se han realizado estudios específicos de interacción con con otros medicamentos, y hay pocos datos
+ Administracin repetida: Los datos clnicos que reflejan la seguridad y la eficacia de inyecciones
+mltiples slo estn disponibles para 13 pacientes. Se evitar la administracin repetida.
+ 4.5   Interaccin con con otros medicamentos y otras formas de interaccin
+ No se han realizado estudios especficos de interaccin con con otros medicamentos, y hay pocos datos
 disponibles de tales interacciones.
  4.6   Embarazo y lactancia
  Embarazo
-Los procedimientos con radionucleidos llevados a cabo en mujeres embarazadas también implican
-dosis de radiación recibidas por el feto. En consecuencia, 99mTc-depreotida está contraindicado en
+Los procedimientos con radionucleidos llevados a cabo en mujeres embarazadas tambin implican
+dosis de radiacin recibidas por el feto. En consecuencia, 99mTc-depreotida est contraindicado en
 embarazo. (ver apartado 4.3)
  Cuando es necesario administrar medicamentos radiactivos a mujeres en edad reproductora, deben
 buscarse siempre indicios de un posible embarazo. Toda mujer que presente un retraso en la
-menstruación debe considerarse embarazada mientras no se demuestre lo contrario. Deberá
-considerarse el uso de técnicas alternativas que no impliquen radiaciones ionizantes.
+menstruacin debe considerarse embarazada mientras no se demuestre lo contrario. Deber
+considerarse el uso de tcnicas alternativas que no impliquen radiaciones ionizantes.
  Lactancia
-Se desconoce si 99mTc-depreotida es excretada en la leche materna, por eso 99mTc-depreotida está
+Se desconoce si 99mTc-depreotida es excretada en la leche materna, por eso 99mTc-depreotida est
 contraindicada durante la lactancia.
- 4.7   Efectos sobre la capacidad para conducir y utilizar máquinas
- No se han realizado estudios sobre la capacidad para conducir y utilizar máquinas.
+ 4.7   Efectos sobre la capacidad para conducir y utilizar mquinas
+ No se han realizado estudios sobre la capacidad para conducir y utilizar mquinas.
  4.8   Reacciones adversas
- La mayoría de las reacciones adversas comunicadas fueron transitorias y de intensidad leve. La
-aparición de todas éstas fue poco frecuente (0,1% - 1%). Las reacciones más frecuentemente
-comunicadas fueron dolor de cabeza, náuseas, vómitos, diarrea, dolor abdominal, mareos,
+ La mayora de las reacciones adversas comunicadas fueron transitorias y de intensidad leve. La
+aparicin de todas stas fue poco frecuente (0,1% - 1%). Las reacciones ms frecuentemente
+comunicadas fueron dolor de cabeza, nuseas, vmitos, diarrea, dolor abdominal, mareos,
 enrojecimiento y fatiga.
- Para cada paciente, la exposición a la radiación ionizante debe estar justificada en función del posible
-beneficio. La actividad administrada debe ser tal que la dosis de radiación resultante sea la más baja
+ Para cada paciente, la exposicin a la radiacin ionizante debe estar justificada en funcin del posible
+beneficio. La actividad administrada debe ser tal que la dosis de radiacin resultante sea la ms baja
 que se pueda lograr razonablemente, teniendo en cuenta la necesidad de obtener el resultado
-diagnóstico esperado.
-La exposición a la radiación ionizante está vinculada con la inducción de cáncer y la posibilidad de
-desarrollo de defectos hereditarios. En cuanto a las investigaciones diagnósticas en medicina nuclear,
-la evidencia actual indica que las reacciones adversas ocurrirán con poca frecuencia dadas las bajas
-dosis de radiación administradas.
-Para la mayor parte de las pruebas de diagnóstico que utilizan técnicas de medicina nuclear, la dosis de
-radiación proporcionada (dosis equivalente efectiva) es menor de 20 mSv. Dosis más altas pueden
-estar justificadas en determinadas circunstancias clínicas.
- Los cambios observados en los parámetros de laboratorio son: incremento en el recuento de leucocitos
-en sangre, basófilos, eosinófilos, monocitos y neutrófilos, GPT, GOT, LDH, bilirrubina total y
-proteína total; disminución del recuento de glóbulos rojos y la proteína total.
+diagnstico esperado.
+La exposicin a la radiacin ionizante est vinculada con la induccin de cncer y la posibilidad de
+desarrollo de defectos hereditarios. En cuanto a las investigaciones diagnsticas en medicina nuclear,
+la evidencia actual indica que las reacciones adversas ocurrirn con poca frecuencia dadas las bajas
+dosis de radiacin administradas.
+Para la mayor parte de las pruebas de diagnstico que utilizan tcnicas de medicina nuclear, la dosis de
+radiacin proporcionada (dosis equivalente efectiva) es menor de 20 mSv. Dosis ms altas pueden
+estar justificadas en determinadas circunstancias clnicas.
+ Los cambios observados en los parmetros de laboratorio son: incremento en el recuento de leucocitos
+en sangre, basfilos, eosinfilos, monocitos y neutrfilos, GPT, GOT, LDH, bilirrubina total y
+protena total; disminucin del recuento de glbulos rojos y la protena total.
  4.9   Sobredosis
  No se han descrito casos de sobredosis.
 El tratamiento de una sobredosis debe dirigirse hacia el mantenimiento de las funciones vitales.
  
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	5.1   Propiedades farmacodinámicas
- Grupo farmacoterapéutico: Radiofármaco de diagnóstico para uso en la detección de tumores.
-Código ATC: V09I A 05
- La solución inyectable de depreotida de tecnecio (99mTc) es un radiofármaco de diagnóstico basado en
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	5.1   Propiedades farmacodinmicas
+ Grupo farmacoteraputico: Radiofrmaco de diagnstico para uso en la deteccin de tumores.
+Cdigo ATC: V09I A 05
+ La solucin inyectable de depreotida de tecnecio (99mTc) es un radiofrmaco de diagnstico basado en
                                                     4
-un péptido sintético que se une a receptores de somatostatina. Los datos in vitro y los estudios en
+un pptido sinttico que se une a receptores de somatostatina. Los datos in vitro y los estudios en
 animales de laboratorio indican que 99mTc-depreotida se une con alta afinidad al receptor de
 somatostatina (SSTR) subtipo 2, 3 y 5. Estos receptores son hiper-expresados por los tumores
 malignos.
- La afinidad de la unión de 99mTc-depreotida a SSTR se demostró en estudios de tumores pancreáticos
+ La afinidad de la unin de 99mTc-depreotida a SSTR se demostr en estudios de tumores pancreticos
 en ratas Lewis e in vitro en membranas tumorales humanas. Los datos indican que 99mTc-depreotida
-desarolla una alta afinidad por la unión a receptores de somatostatina. El mismo péptido tiene una
-afinidad menor para estos receptores. En un estudio clínico, estudiando los efectos farmacodinámicos
-de la dosis recomendada del péptido en voluntarios sanos durante un test oral de tolerancia a la
-glucosa (TTG), no se observaron efectos diferentes de la respuesta fisiológica normal a la ingesta oral
+desarolla una alta afinidad por la unin a receptores de somatostatina. El mismo pptido tiene una
+afinidad menor para estos receptores. En un estudio clnico, estudiando los efectos farmacodinmicos
+de la dosis recomendada del pptido en voluntarios sanos durante un test oral de tolerancia a la
+glucosa (TTG), no se observaron efectos diferentes de la respuesta fisiolgica normal a la ingesta oral
 de glucosa.
  En los estudios pivotales el valor predictivo negativo para el NeoSpect asociado con TC para los
-nódulos pulmonares solitarios (NPSs) fue de 90-96% con una prevalencia de la enfermedad del 30-
+ndulos pulmonares solitarios (NPSs) fue de 90-96% con una prevalencia de la enfermedad del 30-
 50%. En el mismo rango de prevalencia el valor predictivo positivo estuvo en un intervalo de entre 52-
 72%. Los valores del valor predictivo negativo y valor predictivo positivo correspondientes al
-NeoSpect asociado con radiografía de tórax fueron de 96-98% y 61-78% respectivamente.
- En un estudio clínico reciente con una prevalencia de malignidad del 49%, el valor predictivo positivo
-de NeoSpect asociado con TC/radiografía de tórax fue del 84% (IC 63,1-94,7%) para todos los NPSs y
+NeoSpect asociado con radiografa de trax fueron de 96-98% y 61-78% respectivamente.
+ En un estudio clnico reciente con una prevalencia de malignidad del 49%, el valor predictivo positivo
+de NeoSpect asociado con TC/radiografa de trax fue del 84% (IC 63,1-94,7%) para todos los NPSs y
 del 81.8% para lesiones iguales o menores de 3 cm. El valor predictivo negativo fue del 87,5% (IC
 66,5-96,7%) para todas las lesiones y del 87,5% para las lesiones iguales o menores de 3 cm. Sin
-embargo, las muestras histológicas se obtuvieron fundamentalmente mediante aspiración con aguja
-fina (AAF) en 5 de 49 pacientes con toracotomías abiertas. En vista del bajo porcentaje de falsos
-negativos de la AAF ( 5-8% de falsos negativos notificados), la toratocomía se considera como el
-patrón estandard. Sobre los pacientes con AAF negativo, debería hacerse un seguimiento clínico ya
+embargo, las muestras histolgicas se obtuvieron fundamentalmente mediante aspiracin con aguja
+fina (AAF) en 5 de 49 pacientes con toracotomas abiertas. En vista del bajo porcentaje de falsos
+negativos de la AAF ( 5-8% de falsos negativos notificados), la toratocoma se considera como el
+patrn estandard. Sobre los pacientes con AAF negativo, debera hacerse un seguimiento clnico ya
 que algunas biopsias mediante AAF pueden dar resultados de falsos negativos.
- La dosis de radiación a partir del 18FDG-PET (Fluorodesoxiglucosa para Tomografía por Emisión de
+ La dosis de radiacin a partir del 18FDG-PET (Fluorodesoxiglucosa para Tomografa por Emisin de
 Positrones) es menor que la obtenida con NeoSpect aunque se siguen obteniendo una sensibilidad y
-especificidad altas. Sin embargo el PET no está aún ampliamente distribuido en Europa.
- 5.2   Propiedades farmacocinéticas
- Los estudios en voluntarios sanos han demostrado que el trazador confiere características de
-farmacocinética tri-compartimental con una vida media de distribución menor de 5 minutos y una vida
-media terminal de aproximadamente 20 horas, y un volumen de distribución en estado estacionario de
-1,5 a 3 l/kg. El aclaramiento total promedió 2 a 4 ml/min/kg. El aclaramiento renal promedió
-aproximadamente 0,3 ml/min/kg. La gammagrafía externa de cuerpo completo mostró una
-localización más alta de radiactividad en el abdomen. En la orina, 4 horas después de la inyección,
-apareció de un 1 a un 18% de la dosis de radiactividad inyectada.
- La radiactividad plasmática está predominantemente (>90%) en forma padre, es decir como 99mTc-
+especificidad altas. Sin embargo el PET no est an ampliamente distribuido en Europa.
+ 5.2   Propiedades farmacocinticas
+ Los estudios en voluntarios sanos han demostrado que el trazador confiere caractersticas de
+farmacocintica tri-compartimental con una vida media de distribucin menor de 5 minutos y una vida
+media terminal de aproximadamente 20 horas, y un volumen de distribucin en estado estacionario de
+1,5 a 3 l/kg. El aclaramiento total promedi 2 a 4 ml/min/kg. El aclaramiento renal promedi
+aproximadamente 0,3 ml/min/kg. La gammagrafa externa de cuerpo completo mostr una
+localizacin ms alta de radiactividad en el abdomen. En la orina, 4 horas despus de la inyeccin,
+apareci de un 1 a un 18% de la dosis de radiactividad inyectada.
+ La radiactividad plasmtica est predominantemente (>90%) en forma padre, es decir como 99mTc-
 depreotida. La mayor parte de la radiactividad excretada en orina es en la forma mencionada.
 99m
-Tc-depreotida se une hasta un 12% a las proteínas plasmáticas en pacientes y en voluntarios sanos.
- 5.3   Datos preclínicos sobre seguridad
+Tc-depreotida se une hasta un 12% a las protenas plasmticas en pacientes y en voluntarios sanos.
+ 5.3   Datos preclnicos sobre seguridad
 99m
-Tc-depreotida no fue mutagénico in vitro en el test Ames ni en el test de linfoma de ratón, y no
-resultó clastogénico in vivo en el test de micronúcleos de ratón. Los efectos tóxicos observados en los
-estudios en animales no se consideraron relevantes para su uso clínico en seres humanos. No se han
-llevado a cabo estudios para evaluar el potencial carcinogénico o efectos en la fertilidad.
+Tc-depreotida no fue mutagnico in vitro en el test Ames ni en el test de linfoma de ratn, y no
+result clastognico in vivo en el test de microncleos de ratn. Los efectos txicos observados en los
+estudios en animales no se consideraron relevantes para su uso clnico en seres humanos. No se han
+llevado a cabo estudios para evaluar el potencial carcinognico o efectos en la fertilidad.
  
-6.    DATOS FARMACÉUTICOS
+6.    DATOS FARMACUTICOS
 	6.1   Lista de excipientes
- Cloruro de estaño dihidrato, 50 microgramos (excipiente esencial)
--D-glucoheptonato sódico dihidrato
-Edetato disódico
-Ácido clorhídrico y/o hidróxido sódico (ajuste de pH).
+ Cloruro de estao dihidrato, 50 microgramos (excipiente esencial)
+-D-glucoheptonato sdico dihidrato
+Edetato disdico
+cido clorhdrico y/o hidrxido sdico (ajuste de pH).
  6.2   Incompatibilidades
- En ausencia de estudios de incompatibilidad, 99mTc-depreotida no debe mezclarse con con otros medicamentos. Deberá utilizarse una cánula separada.
- 6.3   Período de validez
+ En ausencia de estudios de incompatibilidad, 99mTc-depreotida no debe mezclarse con con otros medicamentos. Deber utilizarse una cnula separada.
+ 6.3   Perodo de validez
  18 meses.
- Después de la reconstitución y el radiomarcado, el material debe utilizarse en las 5 horas siguientes, ya
-que la pureza radioquímica y la estabilidad han sido demostradas para 5 horas a 25 ºC.
- 6.4   Precauciones especiales de conservación
- Conservar en un congelador a ­10 ºC o por debajo.
-Conservar la solución reconstituida para la inyección no más de 5 horas a 15 ºC - 25 ºC utilizando
-blindaje apropiado contra la radiación.
-El almacenamiento de radiofármacos debe realizarse de conformidad con la legislación nacional sobre
+ Despus de la reconstitucin y el radiomarcado, el material debe utilizarse en las 5 horas siguientes, ya
+que la pureza radioqumica y la estabilidad han sido demostradas para 5 horas a 25 C.
+ 6.4   Precauciones especiales de conservacin
+ Conservar en un congelador a 10 C o por debajo.
+Conservar la solucin reconstituida para la inyeccin no ms de 5 horas a 15 C - 25 C utilizando
+blindaje apropiado contra la radiacin.
+El almacenamiento de radiofrmacos debe realizarse de conformidad con la legislacin nacional sobre
 materiales radioactivos.
  6.5   Naturaleza y contenido del recipiente
 El producto se presenta en viales de vidrio. tipo I de 5 ml. Los envases se cierran con tapones de goma
-de butilo y se sellan con cápsulas de aluminio. NeoSpect se suministra en envases de 1 y 5 viales,
-conteniendo cada uno 47 microgramos de depreotida. Posible comercialización solamente de algunos
-tamaños de envases.
- 6.6    Precauciones especiales de eliminación
- Ver sección 12.
+de butilo y se sellan con cpsulas de aluminio. NeoSpect se suministra en envases de 1 y 5 viales,
+conteniendo cada uno 47 microgramos de depreotida. Posible comercializacin solamente de algunos
+tamaos de envases.
+ 6.6    Precauciones especiales de eliminacin
+ Ver seccin 12.
  
-7.    TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
+7.    TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
 	CIS bio international
 B.P. 32
 91192 GIF sur YVETTE cedex
 FRANCIA
  
-8.      NÚMEROS DE AUTORIZACIÓN DE COMERCIALIZACIÓN
+8.      NMEROS DE AUTORIZACIN DE COMERCIALIZACIN
 	EU/1/00/154/001
 EU/1/00/154/002
- 9.      FECHA DE LA PRIMERA AUTORIZACIÓN/RENOVACIÓN DE LA
-AUTORIZACIÓN
+ 9.      FECHA DE LA PRIMERA AUTORIZACIN/RENOVACIN DE LA
+AUTORIZACIN
  29.11.2000 / 31.01.2006
- 10. FECHA DE LA REVISIÓN DEL TEXTO
+ 10. FECHA DE LA REVISIN DEL TEXTO
  11.     DOSIMETRIA
- El tecnecio-(99mTc) se desintegra mediante transición isomérica por emisión de radiación gamma de
-una energía de 140 keV y un período de semidesintegración de 6 horas a tecnecio-99, que puede ser
+ El tecnecio-(99mTc) se desintegra mediante transicin isomrica por emisin de radiacin gamma de
+una energa de 140 keV y un perodo de semidesintegracin de 6 horas a tecnecio-99, que puede ser
 considerado cuasi estable.
  Para este producto la dosis efectiva resultante de una actividad administrada de 555-740 MBq es
-típicamente de 8,88 - 11,84 mSv para un individuo de 70 kg de peso.
- Basado en los datos en seres humanos, las dosis de radiación absorbidas por los órganos individuales
-de un adulto medio (70 kg) a partir de una inyección intravenosa del agente se relacionan a
-continuación. Los valores están enumerados en una lista en orden descendente como mGy/MBq y se
+tpicamente de 8,88 - 11,84 mSv para un individuo de 70 kg de peso.
+ Basado en los datos en seres humanos, las dosis de radiacin absorbidas por los rganos individuales
+de un adulto medio (70 kg) a partir de una inyeccin intravenosa del agente se relacionan a
+continuacin. Los valores estn enumerados en una lista en orden descendente como mGy/MBq y se
 asume el vaciado de la vejiga urinaria a las 4,8 horas.
- Dosis de radiación absorbida estimada
-  Órgano diana                                mGy/MBq
-Riñones                                        0,090
+ Dosis de radiacin absorbida estimada
+  rgano diana                                mGy/MBq
+Riones                                        0,090
 Bazo                                           0,042
-Testículos                                     0,031
-Glándula Tiroides                              0,024
-Médula ósea                                    0,021
-Hígado                                         0,021
-Superficie ósea                                0,015
-Pared cardíaca                                 0,014
+Testculos                                     0,031
+Glndula Tiroides                              0,024
+Mdula sea                                    0,021
+Hgado                                         0,021
+Superficie sea                                0,015
+Pared cardaca                                 0,014
 Pulmones                                       0,014
-Glándulas adrenales                            0,012
-Páncreas                                       0,010
+Glndulas adrenales                            0,012
+Pncreas                                       0,010
 Vejiga urinaria                               0,0089
-Útero                                         0,0084
+tero                                         0,0084
 Intestino delgado                             0,0050
 Intestino grueso superior                     0,0050
 Ovarios                                       0,0042
 Intestino grueso bajo                         0,0038
- Los cálculos de dosis fueron realizados utilizando el método estándar MIRD (MIRD Pamphlet Nº.
-1 rev., Soc. Nucl. Med., 1976). La dosis efectiva (DE) fue calculada de acuerdo con ICRP publicación
+ Los clculos de dosis fueron realizados utilizando el mtodo estndar MIRD (MIRD Pamphlet N.
+1 rev., Soc. Nucl. Med., 1976). La dosis efectiva (DE) fue calculada de acuerdo con ICRP publicacin
 60 (Pergamon Press, 1991) y dio un valor de 0,016 mSv/MBq, correspondiente a 11,84 mSv tras la
-administración de 740 MBq.
- Debido al corto período de semidesintegración de seis horas del tecnecio (99mTc), menos de un 0,1%
-de la radiactividad permanece durante 60 horas después de la administración.
+administracin de 740 MBq.
+ Debido al corto perodo de semidesintegracin de seis horas del tecnecio (99mTc), menos de un 0,1%
+de la radiactividad permanece durante 60 horas despus de la administracin.
  12.   INSTRUCCIONES PARA LA PREPARACION DE RADIOFARMACOS
- Después de su uso, el envase y cualquier material no utilizado debe eliminarse como residuo
+ Despus de su uso, el envase y cualquier material no utilizado debe eliminarse como residuo
                                                    7
 radiactivo de acuerdo con las exigencias locales.
- NeoSpect se usa para la preparación de solución inyectable de depreotida de tecnecio (99mTc). Para su
-reconstitución y marcaje se utiliza la solución inyectable de pertecnetato (99mTc) de sodio (Ph.Eur).
- Instrucciones para la preparación de 99mTc-depreotida:
- La administración de radiofármacos supone un riesgo para otras personas por la radiación externa o
-por la contaminación procedente de la gotas de orina, vómitos, etc. Deben tenerse en cuenta las
-oportunas precauciones de contaminación radiactiva y eliminación de residuos conformes a la
-legislación local.
- Utilizar una técnica aséptica desde el principio hasta el final. El usuario deberá utilizar guantes
+ NeoSpect se usa para la preparacin de solucin inyectable de depreotida de tecnecio (99mTc). Para su
+reconstitucin y marcaje se utiliza la solucin inyectable de pertecnetato (99mTc) de sodio (Ph.Eur).
+ Instrucciones para la preparacin de 99mTc-depreotida:
+ La administracin de radiofrmacos supone un riesgo para otras personas por la radiacin externa o
+por la contaminacin procedente de la gotas de orina, vmitos, etc. Deben tenerse en cuenta las
+oportunas precauciones de contaminacin radiactiva y eliminacin de residuos conformes a la
+legislacin local.
+ Utilizar una tcnica asptica desde el principio hasta el final. El usuario deber utilizar guantes
 impermeables y blindaje durante todo el tiempo que se manipule el vial reconstituido y marcado o las
 jeringas con agente radiactivo.
- La actividad administrada a los pacientes deberá medirse inmediatamente antes de su administración,
+ La actividad administrada a los pacientes deber medirse inmediatamente antes de su administracin,
 utilizando un calibrador de dosis adecuadamente calibrado.
- 1.    Preparar un baño de agua hirviendo e introducir un protector de vial plomado en posición
-vertical y en equilibrio con el baño de agua hirviendo.
-2.    Dejar que el vial alcance 15 ºC - 30 ºC y colocarlo en un contenedor blindado adecuado y
-desinfectar el tapón de goma con una torunda de alcohol para desinfección.
-3.    Utilizando una jeringa blindada, inyectar la actividad requerida hasta 1,8 GBq de solución
-inyectable de pertecnetato (99mTc) de sodio (diluido convenientemente con cloruro sódico
-solución inyectable 0,9% p/v hasta un total de 1 ml) en el vial protegido. Ver a continuación las
+ 1.    Preparar un bao de agua hirviendo e introducir un protector de vial plomado en posicin
+vertical y en equilibrio con el bao de agua hirviendo.
+2.    Dejar que el vial alcance 15 C - 30 C y colocarlo en un contenedor blindado adecuado y
+desinfectar el tapn de goma con una torunda de alcohol para desinfeccin.
+3.    Utilizando una jeringa blindada, inyectar la actividad requerida hasta 1,8 GBq de solucin
+inyectable de pertecnetato (99mTc) de sodio (diluido convenientemente con cloruro sdico
+solucin inyectable 0,9% p/v hasta un total de 1 ml) en el vial protegido. Ver a continuacin las
 notas de advertencias 1 y 2.
-Antes de retirar la jeringa del vial, extraer un volumen de gas, por encima de la solución, igual
-al volumen de pertecnetato añadido para normalizar la presión dentro del vial.
-Agitar suavemente durante 10 segundos para asegurar una disolución completa del polvo.
-4.    Seguidamente transferir el vial de reacción al protector de plomo colocado en el baño de agua
-hirviendo, manteniendo el vial en posición vertical. Incubar durante 10 minutos en estas
-condiciones. Dejar que el vial se enfríe hasta temperatura corporal (aproximadamente 15
-minutos) a temperatura ambiente antes de continuar. El vial no deberá enfriarse bajo agua
-corriente, puesto que esto podría impedir el marcado
+Antes de retirar la jeringa del vial, extraer un volumen de gas, por encima de la solucin, igual
+al volumen de pertecnetato aadido para normalizar la presin dentro del vial.
+Agitar suavemente durante 10 segundos para asegurar una disolucin completa del polvo.
+4.    Seguidamente transferir el vial de reaccin al protector de plomo colocado en el bao de agua
+hirviendo, manteniendo el vial en posicin vertical. Incubar durante 10 minutos en estas
+condiciones. Dejar que el vial se enfre hasta temperatura corporal (aproximadamente 15
+minutos) a temperatura ambiente antes de continuar. El vial no deber enfriarse bajo agua
+corriente, puesto que esto podra impedir el marcado
 5.    Medir la radiactividad total, completar la etiqueta de usuario y adherirla al vial blindado.
-6.    Los medicamentos parenterales se deberán inspeccionar visualmente buscando partículas y
-decoloración antes de su administración, siempre que la solución y el envase lo permita:
-inspeccionar visualmente la solución reconstituida a una distancia segura a través de cristal
-plomado. No utilizar si la solución no es clara o si contiene partículas extrañas.
-7.    Conservar la solución inyectable reconstituida en posición vertical a 15 ºC - 25 ºC y utilizarlo
-dentro de las 5 horas siguientes a la preparación.
+6.    Los medicamentos parenterales se debern inspeccionar visualmente buscando partculas y
+decoloracin antes de su administracin, siempre que la solucin y el envase lo permita:
+inspeccionar visualmente la solucin reconstituida a una distancia segura a travs de cristal
+plomado. No utilizar si la solucin no es clara o si contiene partculas extraas.
+7.    Conservar la solucin inyectable reconstituida en posicin vertical a 15 C - 25 C y utilizarlo
+dentro de las 5 horas siguientes a la preparacin.
  Notas de advertencia
-El volumen de la solución diluida de pertecnetato (99mTc) de sodio solución inyectable añadido
+El volumen de la solucin diluida de pertecnetato (99mTc) de sodio solucin inyectable aadido
 1.
 al vial, debe ser de un mililitro.
-2.    La concentración radiactiva del eluido del generador una vez diluido no debe exceder los 1,8
-GBq cuando se añada al vial. La cantidad de radiactividad se calcula conforme al tiempo
-previsto de inyección al paciente, para obtener una dosis individual de 555-740 MBq a partir del
+2.    La concentracin radiactiva del eluido del generador una vez diluido no debe exceder los 1,8
+GBq cuando se aada al vial. La cantidad de radiactividad se calcula conforme al tiempo
+previsto de inyeccin al paciente, para obtener una dosis individual de 555-740 MBq a partir del
 vial reconstituido completo.
 La seguridad y la eficacia de 99mTc-depreotida se establecieron utilizando material de
 3.
-investigación demostrando tener una pureza radioquímica de al menos el 90% por ITLC, previo
-a la administración a los pacientes en los estudios clínicos.
-4.    El contenido del vial de NeoSpect no es radiactivo; sin embargo, después de la adición de la
-solución inyectable de pertecnetato (99mTc) de sodio, debe mantenerse una protección adecuada
-de la preparación final.
-La reacción de marcaje que tiene lugar en la preparación de 99mTc-depreotida está basada en el
+investigacin demostrando tener una pureza radioqumica de al menos el 90% por ITLC, previo
+a la administracin a los pacientes en los estudios clnicos.
+4.    El contenido del vial de NeoSpect no es radiactivo; sin embargo, despus de la adicin de la
+solucin inyectable de pertecnetato (99mTc) de sodio, debe mantenerse una proteccin adecuada
+de la preparacin final.
+La reaccin de marcaje que tiene lugar en la preparacin de 99mTc-depreotida est basada en el
 5.
                                                      8
-mantenimiento del estaño en estado divalente (reducido). Cualquier oxidante presente en la
-solución inyectable de pertecnetato (99mTc) de sodio podría afectar adversamente la calidad de la
-preparación. Una solución inyectable de pertecnetato (99mTc) de sodio que contenga agentes
-oxidantes no debe ser utilizada para la preparación del producto marcado.
-6.      Debe utilizarse como diluyente solución inyectable de cloruro sódico 0,9% p/v. No utilizar
-solución inyectable de cloruro de sodio bacteriostático como diluyente del pertecnetato, porque
-podría afectar en forma adversa la pureza radioquímica y, por tanto, a la distribución biológica
+mantenimiento del estao en estado divalente (reducido). Cualquier oxidante presente en la
+solucin inyectable de pertecnetato (99mTc) de sodio podra afectar adversamente la calidad de la
+preparacin. Una solucin inyectable de pertecnetato (99mTc) de sodio que contenga agentes
+oxidantes no debe ser utilizada para la preparacin del producto marcado.
+6.      Debe utilizarse como diluyente solucin inyectable de cloruro sdico 0,9% p/v. No utilizar
+solucin inyectable de cloruro de sodio bacteriosttico como diluyente del pertecnetato, porque
+podra afectar en forma adversa la pureza radioqumica y, por tanto, a la distribucin biolgica
 del trazador.
-7.      El contenido del vial de NeoSpect es estéril. El vial no contiene conservantes bacteriostáticos.
-Es esencial que el usuario siga las normas cuidadosamente y utilice procedimientos asépticos
-durante la preparación del radiofármaco.
+7.      El contenido del vial de NeoSpect es estril. El vial no contiene conservantes bacteriostticos.
+Es esencial que el usuario siga las normas cuidadosamente y utilice procedimientos aspticos
+durante la preparacin del radiofrmaco.
  Control de calidad
- Puede realizarse una valoración de la pureza radioquímica del inyectable preparado utilizando los
-siguientes procedimientos cromatográficos.
+ Puede realizarse una valoracin de la pureza radioqumica del inyectable preparado utilizando los
+siguientes procedimientos cromatogrficos.
  Equipo y Materiales
 1.   Dos tiras Gelman ITLC-SG (2 cm x 10 cm)
-2.   Dos cubetas de cromatografía y sus tapas.
-Solución de cloruro sódico saturada (SCSS) 1 (ver apartado 1.) abajo)
+2.   Dos cubetas de cromatografa y sus tapas.
+Solucin de cloruro sdico saturada (SCSS) 1 (ver apartado 1.) abajo)
 3.
 Metanol/acetato de amonio 1M 1:1 (v/v) (MAM)2 (ver apartado 2.) abajo)
 4.
 5.   Una jeringa de 1 ml y una aguja de 21 G
 6.   Equipo contador adecuado
-      1) Solución de Cloruro de Sodio Saturada (SCSS)
-Puede prepararse añadiendo aproximadamente cinco gramos de cloruro de sodio al fondo de una
-cámara de cromatografía; añadir aproximadamente 10 mililitros de agua destilada al cloruro
-de sodio sólido y agitar periódicamente durante 10 a 15 minutos. El cloruro de sodio sólido
-deberá mantenerse en el fondo del contenedor; si no hay residuos, añadir más cloruro de sodio
-sólido y agitar nuevamente durante 10 a 15 minutos. Continuar hasta que quede un residuo
-sólido. (La solución de cloruro de sodio saturada puede reutilizarse. Añadir más agua destilada
-o cloruro de sodio según sea necesario para uso subsiguiente siempre manteniendo parte de
-cloruro de sodio sin disolver en la parte inferior de la cámara.)
+      1) Solucin de Cloruro de Sodio Saturada (SCSS)
+Puede prepararse aadiendo aproximadamente cinco gramos de cloruro de sodio al fondo de una
+cmara de cromatografa; aadir aproximadamente 10 mililitros de agua destilada al cloruro
+de sodio slido y agitar peridicamente durante 10 a 15 minutos. El cloruro de sodio slido
+deber mantenerse en el fondo del contenedor; si no hay residuos, aadir ms cloruro de sodio
+slido y agitar nuevamente durante 10 a 15 minutos. Continuar hasta que quede un residuo
+slido. (La solucin de cloruro de sodio saturada puede reutilizarse. Aadir ms agua destilada
+o cloruro de sodio segn sea necesario para uso subsiguiente siempre manteniendo parte de
+cloruro de sodio sin disolver en la parte inferior de la cmara.)
       2) Metanol/acetato de amonio 1M 1:1 (v/v) (MAM)
-Acetato de Amonio 1M. Añadir 3,9 ± 0,1 gramos de acetato de amonio sólido a un matraz
-aforado de 50 ml. Añadir aproximadamente 15 ml de agua destilada al matraz, tapar y agitar
-para disolver el sólido. Añadir agua destilada hasta la marca de 50 ml, mezclar
-adecuadamente. La solución de acetato de amonio puede utilizarse durante un mes. Etiquetar
-la solución con un mes de caducidad.
+Acetato de Amonio 1M. Aadir 3,9  0,1 gramos de acetato de amonio slido a un matraz
+aforado de 50 ml. Aadir aproximadamente 15 ml de agua destilada al matraz, tapar y agitar
+para disolver el slido. Aadir agua destilada hasta la marca de 50 ml, mezclar
+adecuadamente. La solucin de acetato de amonio puede utilizarse durante un mes. Etiquetar
+la solucin con un mes de caducidad.
 Metanol/Acetato de amonio 1M 1:1 (MAM). Mezclar cuidadosamente una parte de metanol
-con una parte de Acetato de Amonio 1M. El MAM deberá prepararse a diario.
- MÉTODO
+con una parte de Acetato de Amonio 1M. El MAM deber prepararse a diario.
+ MTODO
 1. Verter el MAM y la SCSS en cubetas separadas a una profundidad de aproximadamente 0,5 cm.
 Cubrirlas para dejar que se equilibren los vapores de solvente.
-2. Marcar dos tiras Gelman ITLC-SG con un lápiz claro a 1 cm de la parte inferior de cada una.
+2. Marcar dos tiras Gelman ITLC-SG con un lpiz claro a 1 cm de la parte inferior de cada una.
 Depositar una gota (aproximadamente 5-10 microlitros) de 99mTc-depreotida en el origen de
 3.
-cada tira utilizando una aguja hipodérmica. No permitir que las gotas se sequen.
+cada tira utilizando una aguja hipodrmica. No permitir que las gotas se sequen.
 ADVERTENCIA: No dejar que la aguja toque la tira.
-4. Colocar las cubetas de desarrollo detrás del blindaje de plomo.
+4. Colocar las cubetas de desarrollo detrs del blindaje de plomo.
 5. Colocar una tira ITLC-SG en el MAM como solvente de desarrollo. Colocar la segunda tira
-ITLC-SG en el solvente de desarrollo SCSS. Colocar las tiras en posición vertical en el solvente
-de desarrollo respectivo de forma que el depósito quede encima de la línea del solvente y la
+ITLC-SG en el solvente de desarrollo SCSS. Colocar las tiras en posicin vertical en el solvente
+de desarrollo respectivo de forma que el depsito quede encima de la lnea del solvente y la
 parte superior de cada tira se apoye contra el lado de la cubeta.
-ADVERTENCIA: No dejar que los lados de la tira estén en contacto con el costado de la
+ADVERTENCIA: No dejar que los lados de la tira estn en contacto con el costado de la
                                                      9
-cubeta. Tapar las cubetas de cromatografía.
+cubeta. Tapar las cubetas de cromatografa.
 6.    Dejar que el frente del solvente se mueva hasta la parte superior de la tira.
-7.    Retirar la tira de la cubeta y dejar que se seque detrás de una protección de plomo.
-8.    Cortar las tiras como se describe a continuación:
+7.    Retirar la tira de la cubeta y dejar que se seque detrs de una proteccin de plomo.
+8.    Cortar las tiras como se describe a continuacin:
 ITLC-SG MAM: cortar la tira a un Rf de 0,40 (40% de la distancia desde el origen hasta el
 frente del solvente).
 ITLC-SG SCSS: cortar la tira a un Rf de 0,75 (75% de la distancia a partir del origen hasta el
 frente del solvente)
-9.    Contar cada sección de la tira en un calibrador de dosis e interpretar los resultados como sigue:
+9.    Contar cada seccin de la tira en un calibrador de dosis e interpretar los resultados como sigue:
        Porcentaje de material no-movible de Tecnecio-99m = A
                    Radiactividad en la parte inferior de la tira acuosa ITLC - SG MAM (Rf 0 - 0,40)
-A = 100 ×
+A = 100 
        Porcentaje de tecnecio (99mTc) pertecnetato, tecnecio-99m marcado con glucoheptonato y
 edetato marcado con tecnecio-99m = B
                     Radioactividad en la parte superior de la tira ITLC-SG SCSS (Rf 0.75-1,0)
 B = 100 x ------------------------------------------------------------------------------------------------
 Radioactividad Total en ambas partes de la tira ITLC-SG SCSS
-       Porcentaje de 99mTc-depreotida: 100 - (A + B). En una preparación satisfactoria deberá
+       Porcentaje de 99mTc-depreotida: 100 - (A + B). En una preparacin satisfactoria deber
 10.
 obtenerse un valor de al menos 90 %.
- La información detallada de este medicamento está disponible en la pagina web de la Agencia
+ La informacin detallada de este medicamento est disponible en la pagina web de la Agencia
 Europea de Medicamentos (EMEA) http://www.emea.europa.eu/
- A.   TITULAR DE LA AUTORIZACIÓN DE FABRICACIÓN
-RESPONSABLE DE LA LIBERACIÓN DE LOS LOTES
- B.   CONDICIONES DE AUTORIZACIÓN
- A.    TITULAR DE LA AUTORIZACIÓN DE FABRICACIÓN RESPONSABLE DE LA
-IMPORTACIÓN Y LIBERACIÓN DE LOS LOTES
- Nombre y dirección del fabricante responsable de la liberación de los lotes
+ A.   TITULAR DE LA AUTORIZACIN DE FABRICACIN
+RESPONSABLE DE LA LIBERACIN DE LOS LOTES
+ B.   CONDICIONES DE AUTORIZACIN
+ A.    TITULAR DE LA AUTORIZACIN DE FABRICACIN RESPONSABLE DE LA
+IMPORTACIN Y LIBERACIN DE LOS LOTES
+ Nombre y direccin del fabricante responsable de la liberacin de los lotes
 CIS bio international
 B.P. 32
 91192 GIF sur YVETTE cedex
 FRANCIA
- B.    CONDICIONES DE AUTORIZACIÓN
- ·     CONDICIONES O RESTRICCIONES DE DISPENSACIÓN Y USO IMPUESTAS AL
-TITULAR DE AUTORIZACIÓN DE COMERCIALIZACIÓN
- Medicamento sujeto a prescripción médica restringida (Véase anexo I: resumen de las características
+ B.    CONDICIONES DE AUTORIZACIN
+      CONDICIONES O RESTRICCIONES DE DISPENSACIN Y USO IMPUESTAS AL
+TITULAR DE AUTORIZACIN DE COMERCIALIZACIN
+ Medicamento sujeto a prescripcin mdica restringida (Vase anexo I: resumen de las caractersticas
 del producto, 4.2).
- ·     CONDICIONES O RESTRICCIONES EN RELACIÓN CON LA UTILIZACIÓN
+      CONDICIONES O RESTRICCIONES EN RELACIN CON LA UTILIZACIN
 SEGURA Y EFICAZ DEL MEDICAMENTO
  No procede.
  ANEXO III
@@ -407,76 +407,76 @@ SEGURA Y EFICAZ DEL MEDICAMENTO
  13
 A. ETIQUETADO
  14
-INFORMACIÓN QUE DEBE FIGURAR EN EL EMBALAJE EXTERIOR
+INFORMACIN QUE DEBE FIGURAR EN EL EMBALAJE EXTERIOR
  
-1.    DENOMINACIÓN DEL MEDICAMENTO
-	NeoSpect 47 microgramos, equipo de reactivos para preparación radiofarmacéutica.
+1.    DENOMINACIN DEL MEDICAMENTO
+	NeoSpect 47 microgramos, equipo de reactivos para preparacin radiofarmacutica.
 Depreotida.
  2.    PRINCIPIO(S) ACTIVO(S)
  Cada vial contiene: Depreotida 47 microgramos como trifluoroacetato de depreotida.
  
 3.    LISTA DE EXCIPIENTES
-	-D-glucoheptonato sódico dihidrato, cloruro estannoso dihidrato, edetato disódico, ácido clorhídrico
-y/o hidróxido sódico c.s.
+	-D-glucoheptonato sdico dihidrato, cloruro estannoso dihidrato, edetato disdico, cido clorhdrico
+y/o hidrxido sdico c.s.
  
-4.    FORMA FARMACÉUTICA Y CONTENIDO DEL ENVASE
+4.    FORMA FARMACUTICA Y CONTENIDO DEL ENVASE
 	1 vial
 5 viales
- 5.    FORMA Y VÍA(S) DE ADMINISTRACIÓN
- Agente de diagnóstico para imágenes gammagráficas.
-Reconstituir y marcar con solución inyectable de pertecnetato (99mTc) de sodio.
-Vía intravenosa.
+ 5.    FORMA Y VA(S) DE ADMINISTRACIN
+ Agente de diagnstico para imgenes gammagrficas.
+Reconstituir y marcar con solucin inyectable de pertecnetato (99mTc) de sodio.
+Va intravenosa.
 Leer el prospecto antes de utilizar.
  
 6.    ADVERTENCIA ESPECIAL DE QUE EL MEDICAMENTO DEBE MANTENERSE
-	Mantener fuera del alcance y de la vista de los niños.
+	Mantener fuera del alcance y de la vista de los nios.
  7.    OTRAS ADVERTENCIAS ESPECIALES, SI ES NECESARIO
  
 8.    FECHA DE CADUCIDAD
 	CAD
  
-9.    CONDICIONES ESPECIALES DE CONSERVACIÓN
-	Conservar en un congelador a -10ºC o por debajo.
-Después de su reconstitución y marcaje, conservar a 15ºC - 25ºC y utilizar en las 5 horas siguientes.
- 10.     PRECAUCIONES ESPECIALES DE ELIMINACIÓN DEL PRODUCTO NO
-UTILIZADO O DE LOS MATERIALES QUE ESTÉN EN CONTACTO DIRECTO CON
+9.    CONDICIONES ESPECIALES DE CONSERVACIN
+	Conservar en un congelador a -10C o por debajo.
+Despus de su reconstitucin y marcaje, conservar a 15C - 25C y utilizar en las 5 horas siguientes.
+ 10.     PRECAUCIONES ESPECIALES DE ELIMINACIN DEL PRODUCTO NO
+UTILIZADO O DE LOS MATERIALES QUE ESTN EN CONTACTO DIRECTO CON
 EL PRODUCTO (CUANDO CORRESPONDA)
- Después de su uso, desechar como residuo radiactivo.
- 11.     NOMBRE Y DIRECCIÓN DEL TITULAR DE LA AUTORIZACIÓN DE
-COMERCIALIZACIÓN
+ Despus de su uso, desechar como residuo radiactivo.
+ 11.     NOMBRE Y DIRECCIN DEL TITULAR DE LA AUTORIZACIN DE
+COMERCIALIZACIN
  CIS bio international
 B.P. 32
 91192 GIF sur YVETTE cedex
 FRANCIA
- 12.     NÚMEROS DE AUTORIZACIÓN DE COMERCIALIZACIÓN
+ 12.     NMEROS DE AUTORIZACIN DE COMERCIALIZACIN
  EU/1/00/154/001 1 vial
 EU/1/00/154/002 5 viales
- 13.     NÚMERO DE LOTE DEL FABRICANTE
+ 13.     NMERO DE LOTE DEL FABRICANTE
  Lote:
- 14.     CONDICIONES GENERALES DE DISPENSACIÓN
- Medicamento sujeto a prescripción médica.
+ 14.     CONDICIONES GENERALES DE DISPENSACIN
+ Medicamento sujeto a prescripcin mdica.
  15.     INSTRUCCIONES DE USO
- 16.     INFORMACIÓN EN BRAILLE
- INFORMACIÓN MÍNIMA QUE DEBE INCLUIRSE EN PEQUEÑOS
+ 16.     INFORMACIN EN BRAILLE
+ INFORMACIN MNIMA QUE DEBE INCLUIRSE EN PEQUEOS
 ACONDICIONAMIENTOS PRIMARIOS
- 1.       DENOMINACIÓN DEL MEDICAMENTO Y VÍA(S) DE
-ADMINISTRACIÓN
- NeoSpect 47 microgramos, equipo de reactivos para preparación radiofarmacéutica.
+ 1.       DENOMINACIN DEL MEDICAMENTO Y VA(S) DE
+ADMINISTRACIN
+ NeoSpect 47 microgramos, equipo de reactivos para preparacin radiofarmacutica.
 Depreotida
-Vía intravenosa.
+Va intravenosa.
  
-2.      FORMA DE ADMINISTRACIÓN
-	Reconstituir y marcar con solución inyectable de pertecnetato (99mTc) de sodio.
+2.      FORMA DE ADMINISTRACIN
+	Reconstituir y marcar con solucin inyectable de pertecnetato (99mTc) de sodio.
  
 3.      FECHA DE CADUCIDAD
 	CAD
  
-4.      NÚMERO DE LOTE DEL FABRICANTE
+4.      NMERO DE LOTE DEL FABRICANTE
 	Lote
  5.      CONTENIDO EN PESO, VOLUMEN O EN UNIDADES
  
 6.      OTROS
-	Etiqueta adhesiva para adherir tras la reconstitución:
+	Etiqueta adhesiva para adherir tras la reconstitucin:
 99m
 Tc NeoSpect
          MBq
@@ -484,123 +484,123 @@ ml
 hora/fecha           Tc
  B. PROSPECTO
  18
-       NeoSpect 47 micrograms. Equipo de reactivos para preparación radiofarmacéutica.
- Por favor, lea detenidamente este prospecto. Le da información sobre el medicamento.
-·     Conserve este prospecto. Puede tener que volver a leerlo.
-·     Si tiene alguna duda, consulte a su médico.
-·     Si aprecia cualquier efecto adverso no mencionado en este prospecto o si sufre uno de los
-efectos adversos descritos de forma grave, informe a su médico.
+       NeoSpect 47 micrograms. Equipo de reactivos para preparacin radiofarmacutica.
+ Por favor, lea detenidamente este prospecto. Le da informacin sobre el medicamento.
+     Conserve este prospecto. Puede tener que volver a leerlo.
+     Si tiene alguna duda, consulte a su mdico.
+     Si aprecia cualquier efecto adverso no mencionado en este prospecto o si sufre uno de los
+efectos adversos descritos de forma grave, informe a su mdico.
  En este prospecto:
-1.    Qué es NeoSpect y para qué se utiliza.
+1.    Qu es NeoSpect y para qu se utiliza.
 2.    Antes de usar NeoSpect.
 3.    Como usar NeoSpect.
 4.    Posibles efectos adversos.
-5.    Conservación de NeoSpect.
-6.    Información adicional
- 1.    QUÉ ES NeoSpect Y PARA QUÉ SE UTILIZA
+5.    Conservacin de NeoSpect.
+6.    Informacin adicional
+ 1.    QU ES NeoSpect Y PARA QU SE UTILIZA
  Tipo de producto
- NeoSpect es un producto radiofarmacéutico usado para pruebas de diagnóstico.
-Un radiofármaco de diagnóstico es un producto, que al ser inyectado, se almacena temporalmente en
+ NeoSpect es un producto radiofarmacutico usado para pruebas de diagnstico.
+Un radiofrmaco de diagnstico es un producto, que al ser inyectado, se almacena temporalmente en
 una zona particular del cuerpo (por ejemplo un tumor). Debido a que la sustancia contiene una
-pequeña cantidad de radiactividad, ésta puede detectarse desde el exterior utilizando cámaras
-especiales, y puede tomarse una foto, conocida como un scan. Este scan mostrará exactamente la
-distribución de la radiactividad en el cuerpo. Esto puede dar al médico información valiosa como la
-localización de tejido tumoral.
- Para qué se utiliza NeoSpect
- NeoSpect es únicamente para uso diagnóstico. NeoSpect es utilizado para proporcionar imágenes que
-muestren la localización de un supuesto tejido tumoral en el pulmón. Cuando se inyecta, el compuesto
-radiomarcado se une a tejido cancerígeno maligno. Su médico tomará entonces una foto (scan) de sus
-pulmones utilizando una cámara especial. El área donde se acumula el compuesto radiactivo, se
-iluminará en la foto y dará información sobre la localización del tumor. La evaluación también incluye
-exámenes por scanner de tomografía computarizada (TC) o rayos X de tórax.
+pequea cantidad de radiactividad, sta puede detectarse desde el exterior utilizando cmaras
+especiales, y puede tomarse una foto, conocida como un scan. Este scan mostrar exactamente la
+distribucin de la radiactividad en el cuerpo. Esto puede dar al mdico informacin valiosa como la
+localizacin de tejido tumoral.
+ Para qu se utiliza NeoSpect
+ NeoSpect es nicamente para uso diagnstico. NeoSpect es utilizado para proporcionar imgenes que
+muestren la localizacin de un supuesto tejido tumoral en el pulmn. Cuando se inyecta, el compuesto
+radiomarcado se une a tejido cancergeno maligno. Su mdico tomar entonces una foto (scan) de sus
+pulmones utilizando una cmara especial. El rea donde se acumula el compuesto radiactivo, se
+iluminar en la foto y dar informacin sobre la localizacin del tumor. La evaluacin tambin incluye
+exmenes por scanner de tomografa computarizada (TC) o rayos X de trax.
  2.    ANTES DE USAR NeoSpect
  No use NeoSpect
-·    Si es alérgico (hipersensible) a depreotida o a cualquiera de los demás componentes de
+    Si es alrgico (hipersensible) a depreotida o a cualquiera de los dems componentes de
 NeoSpect o al tecnecio radiactivo.
-·    Si es posible que esté embarazada.
-·    Si usted está amamantando a su hijo.
+    Si es posible que est embarazada.
+    Si usted est amamantando a su hijo.
  Tenga especial cuidado con NeoSpect
-·    Si usted sufre de diabetes o de otras condiciones relacionadas.
-·    Si usted padece una enfermedad renal.
-·    Si usted padece una enfermedad hepática.
- Si padece alguna de las condiciones arriba mencionadas, debería informarlo a su médico.
- No se recomienda el uso de NeoSpect en niños menores de 18 años de edad, puesto que no se dispone
-de datos para este grupo de población.
- El uso de NeoSpect implica la exposición a pequeñas cantidades de radiactividad, sin embargo su
-médico siempre tendrá en cuenta los riegos y beneficios posibles cuando considere el uso de este
+    Si usted sufre de diabetes o de otras condiciones relacionadas.
+    Si usted padece una enfermedad renal.
+    Si usted padece una enfermedad heptica.
+ Si padece alguna de las condiciones arriba mencionadas, debera informarlo a su mdico.
+ No se recomienda el uso de NeoSpect en nios menores de 18 aos de edad, puesto que no se dispone
+de datos para este grupo de poblacin.
+ El uso de NeoSpect implica la exposicin a pequeas cantidades de radiactividad, sin embargo su
+mdico siempre tendr en cuenta los riegos y beneficios posibles cuando considere el uso de este
 producto.
- Para minimizar la dosis de radiación absorbida por la vejiga, deberá incrementarse la ingestión de
-líquidos durante las primeras horas tras la inyección para permitir una rápida eliminación.
+ Para minimizar la dosis de radiacin absorbida por la vejiga, deber incrementarse la ingestin de
+lquidos durante las primeras horas tras la inyeccin para permitir una rpida eliminacin.
  Toma de con otros medicamentos
-Los datos disponibles en relación a interacciones con otros productos son limitados. Por favor, informe
-a su médico o farmacéutico si está tomando o ha tomado recientemente con otros medicamentos, incluso
+Los datos disponibles en relacin a interacciones con otros productos son limitados. Por favor, informe
+a su mdico o farmacutico si est tomando o ha tomado recientemente con otros medicamentos, incluso
 los adquiridos sin receta.
  Embarazo y lactancia
-Deberá informar a su doctor si existe alguna posibilidad de que esté usted embarazada, o si está
+Deber informar a su doctor si existe alguna posibilidad de que est usted embarazada, o si est
 amamantando a su hijo.
- Conducción y uso de máquinas
-No se han realizado estudios sobre la capacidad para conducir y utilizar máquinas.
+ Conduccin y uso de mquinas
+No se han realizado estudios sobre la capacidad para conducir y utilizar mquinas.
 Sin embargo, no se considera probable que NeoSpect afecte su capacidad de conducir o de utilizar
 maquinaria.
- 3.    CÓMO USAR NeoSpect
- Posología y método de administración
- NeoSpect está destinado a pacientes mayores de 18 años.
+ 3.    CMO USAR NeoSpect
+ Posologa y mtodo de administracin
+ NeoSpect est destinado a pacientes mayores de 18 aos.
  La dosis recomendada es de un vial (aproximadamente 47 microgramos de depreotida) marcado con
-555 ­ 740 MBq de tecnecio-99m.
- NeoSpect radiomarcado se administra en una inyección única en vena. Tras el marcaje con la solución
-inyectable de pertecnetato (99mTc) de sodio, NeoSpect radiomarcado será inyectado antes de que se
+555  740 MBq de tecnecio-99m.
+ NeoSpect radiomarcado se administra en una inyeccin nica en vena. Tras el marcaje con la solucin
+inyectable de pertecnetato (99mTc) de sodio, NeoSpect radiomarcado ser inyectado antes de que se
 realice el scan.
- La exploración puede realizarse 2 ­ 4 horas después de la inyección de NeoSpect.
- Cualquier resto de 99mTc­depreotida que permanezca en su cuerpo, perderá naturalmente su
-radiactividad a los 2-3 días.
- Debido a las normas estrictas que protegen el uso, manipulación y eliminación de radiactividad,
-NeoSpect siempre será utilizado en un hospital o en algún establecimiento similar. Sólo será
-manipulado y administrado por personal entrenado y cualificado para la manipulación segura del
+ La exploracin puede realizarse 2  4 horas despus de la inyeccin de NeoSpect.
+ Cualquier resto de 99mTcdepreotida que permanezca en su cuerpo, perder naturalmente su
+radiactividad a los 2-3 das.
+ Debido a las normas estrictas que protegen el uso, manipulacin y eliminacin de radiactividad,
+NeoSpect siempre ser utilizado en un hospital o en algn establecimiento similar. Slo ser
+manipulado y administrado por personal entrenado y cualificado para la manipulacin segura del
 material radiactivo.
  Sobredosis
- Si se sospecha una sobredosis, le será administrado un tratamiento sintomático. Su doctor puede
-recomendarle que beba muchos líquidos para eliminar rápidamente las trazas de radiofármaco de su
+ Si se sospecha una sobredosis, le ser administrado un tratamiento sintomtico. Su doctor puede
+recomendarle que beba muchos lquidos para eliminar rpidamente las trazas de radiofrmaco de su
 cuerpo.
  
 4.    POSIBLES EFECTOS ADVERSOS
 	Al igual que todos los medicamentos, NeoSpect puede tener efectos adversos, aunque no todas las
 personas los sufran.
- La mayoría de las reacciones adversas comunicadas fueron transitorias y de intensidad leve.
+ La mayora de las reacciones adversas comunicadas fueron transitorias y de intensidad leve.
 Las notificadas con mayor frecuencia son
- * dolor de cabeza           * náuseas
-* vómitos                   * diarrea
+ * dolor de cabeza           * nuseas
+* vmitos                   * diarrea
 * dolor abdominal           * mareo
 * enrojecimiento            * fatiga
  Si nota efectos adversos no mencionados en este prospecto o si sufre uno de los efectos adversos
-descritos de forma grave, comuníqueselo a su médico.
- 5.    CONSERVACIÓN DE NeoSpect
- Mantener fuera del alcance y de la vista de los niños.
+descritos de forma grave, comunqueselo a su mdico.
+ 5.    CONSERVACIN DE NeoSpect
+ Mantener fuera del alcance y de la vista de los nios.
  La etiqueta del producto incluye las condiciones de almacenamiento apropiadas y la fecha de
 caducidad del producto.
-No use NeoSpect después de la fecha de caducidad que aparece en la etiqueta.
- Personal cualificado del hospital asegurará la conservación correcta de NeoSpect.
+No use NeoSpect despus de la fecha de caducidad que aparece en la etiqueta.
+ Personal cualificado del hospital asegurar la conservacin correcta de NeoSpect.
  
-6.    INFORMACIÓN ADICIONAL
-	¿Qué contiene NeoSpect?
- ·     El principio activo es 47 microgramos depreotida como trifluoroacetato de depreotida.
-·     Los demás componentes son glucoheptonato sódico dihidrato, cloruro estannoso dihidrato,
-edetato disódico, y ácido clorhídrico y/o hidróxido sódico para ajuste de pH.
- Aspecto NeoSpect y tamaño del envase
- El producto es un equipo de reactivos para preparación radiofarmacéutica.
-NeoSpect es un polvo para solución inyectable que ha de ser disuelto y marcado con tecnecio
-radiactivo antes de su uso. Cuando se añade al vial una solución de la sustancia radiactiva pertecnetato
-(99mTc) de sodio, se forma 99mTc-depreotida. Esta solución está preparada para su inyección en vena.
- Tamaño del envase
+6.    INFORMACIN ADICIONAL
+	Qu contiene NeoSpect?
+      El principio activo es 47 microgramos depreotida como trifluoroacetato de depreotida.
+     Los dems componentes son glucoheptonato sdico dihidrato, cloruro estannoso dihidrato,
+edetato disdico, y cido clorhdrico y/o hidrxido sdico para ajuste de pH.
+ Aspecto NeoSpect y tamao del envase
+ El producto es un equipo de reactivos para preparacin radiofarmacutica.
+NeoSpect es un polvo para solucin inyectable que ha de ser disuelto y marcado con tecnecio
+radiactivo antes de su uso. Cuando se aade al vial una solucin de la sustancia radiactiva pertecnetato
+(99mTc) de sodio, se forma 99mTc-depreotida. Esta solucin est preparada para su inyeccin en vena.
+ Tamao del envase
  1 vial contiene 47 microgramos de depreotida.
 5 viales, cada vial contiene 47 microgramos de depreotida.
-Posible comercialización solamente de algunos tamaños de envases.
- Titular de la autorización de comercialización:
+Posible comercializacin solamente de algunos tamaos de envases.
+ Titular de la autorizacin de comercializacin:
  CIS bio international
 B.P. 32
 91192 GIF sur YVETTE cedex
 FRANCIA
                                                     21
-Fabricante responsable de la liberación de lote:
+Fabricante responsable de la liberacin de lote:
  CIS bio international
 B.P. 32
 91192 GIF sur YVETTE cedex

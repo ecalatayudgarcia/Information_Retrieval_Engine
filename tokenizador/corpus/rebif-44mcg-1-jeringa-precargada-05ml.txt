@@ -1,179 +1,179 @@
 REBIF 44MCG 1 JERINGA PRECARGADA 0,5ML
-	Información Basica del medicamento Toda la información del medicamento FICHA TÉCNICA O RESUMEN DE LAS CARACTERÍSTICAS DEL PRODUCTO
+	Informacin Basica del medicamento Toda la informacin del medicamento FICHA TCNICA O RESUMEN DE LAS CARACTERSTICAS DEL PRODUCTO
                               1
 
 1.    NOMBRE DEL MEDICAMENTO
-	Rebif 22 microgramos solución inyectable
+	Rebif 22 microgramos solucin inyectable
  
-2.    COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
-	Cada jeringa precargada (0,5 ml) contiene 22 microgramos (6 millones de UI*) de Interferón beta-
+2.    COMPOSICIN CUALITATIVA Y CUANTITATIVA
+	Cada jeringa precargada (0,5 ml) contiene 22 microgramos (6 millones de UI*) de Interfern beta-
 1a**.
-* La potencia (UI) se determina utilizando el bioensayo citopático (CPE) frente a un estándar interno
-de IFN beta-1a, que se referencia frente al estándar internacional del NIH (GB-23-902-531).
-**producido por tecnología del ADN recombinante en células de ovario de hámster chino (CHO-K1).
-Excipientes: 2,5 mg de alcohol bencílico y tampón acetato sódico 0,01M.
- Para consultar la lista completa de excipientes, ver sección 6.1.
+* La potencia (UI) se determina utilizando el bioensayo citoptico (CPE) frente a un estndar interno
+de IFN beta-1a, que se referencia frente al estndar internacional del NIH (GB-23-902-531).
+**producido por tecnologa del ADN recombinante en clulas de ovario de hmster chino (CHO-K1).
+Excipientes: 2,5 mg de alcohol benclico y tampn acetato sdico 0,01M.
+ Para consultar la lista completa de excipientes, ver seccin 6.1.
  
-3.    FORMA FARMACÉUTICA
-	Solución inyectable.
-Solución clara a opalescente, con un pH de 3,5 a 4,5 y una osmolaridad de 250 mOsm/l a 450 mOsm/l.
+3.    FORMA FARMACUTICA
+	Solucin inyectable.
+Solucin clara a opalescente, con un pH de 3,5 a 4,5 y una osmolaridad de 250 mOsm/l a 450 mOsm/l.
  
 
 
-4.    DATOS CLÍNICOS
-	"4.1   Indicaciones terapéuticas
- Rebif está indicado para el tratamiento de los pacientes que presentan esclerosis múltiple en brotes.
-En los ensayos clínicos, esto se caracterizó por la aparición de dos o más brotes en los dos años
+4.    DATOS CLNICOS
+	"4.1   Indicaciones teraputicas
+ Rebif est indicado para el tratamiento de los pacientes que presentan esclerosis mltiple en brotes.
+En los ensayos clnicos, esto se caracteriz por la aparicin de dos o ms brotes en los dos aos
 previos (ver apartado 5.1).
-No se ha demostrado su eficacia en aquellos pacientes que presentan esclerosis múltiple secundaria
+No se ha demostrado su eficacia en aquellos pacientes que presentan esclerosis mltiple secundaria
 progresiva que dejen de presentar actividad de brotes (ver apartado 5.1).
- 4.2   Posología y forma de administración
- El tratamiento debe instaurarse bajo la supervisión de un médico con experiencia en el tratamiento de
+ 4.2   Posologa y forma de administracin
+ El tratamiento debe instaurarse bajo la supervisin de un mdico con experiencia en el tratamiento de
 la enfermedad.
-Rebif está disponible en tres concentraciones: 8,8 microgramos, 22 microgramos y 44 microgramos.
-Para pacientes que inician el tratamiento con Rebif, está disponible un envase que contiene Rebif 8,8
+Rebif est disponible en tres concentraciones: 8,8 microgramos, 22 microgramos y 44 microgramos.
+Para pacientes que inician el tratamiento con Rebif, est disponible un envase que contiene Rebif 8,8
 microgramos y Rebif 22 microgramos, que cubre las necesidades del paciente durante el primer mes
 de tratamiento.
- La posología recomendada de Rebif es de 44 microgramos, administrados tres veces por semana por
-inyección subcutánea. Rebif 22 microgramos, administrado también tres veces por semana por
-inyección subcutánea, se recomienda para los pacientes que no toleran la dosis más alta, según
+ La posologa recomendada de Rebif es de 44 microgramos, administrados tres veces por semana por
+inyeccin subcutnea. Rebif 22 microgramos, administrado tambin tres veces por semana por
+inyeccin subcutnea, se recomienda para los pacientes que no toleran la dosis ms alta, segn
 considere el especialista que los trate.
- Niños y adolescentes
- No se han llevado a cabo ensayos clínicos formales ni estudios farmacocinéticos en niños ni
+ Nios y adolescentes
+ No se han llevado a cabo ensayos clnicos formales ni estudios farmacocinticos en nios ni
 adolescentes. Sin embargo, los datos publicados limitados sugieren que el perfil de seguridad en
-adolescentes de 12 a 16 años tratados con Rebif 22 microgramos, por vía subcutánea, tres veces por
-semana, es similar al observado en adultos. Se dispone de una información limitada sobre el uso de
-Rebif en niños menores de 12 años y, por lo tanto, Rebif no debe utilizarse en esta población.
- Antes de la inyección y durante 24 horas después de cada inyección, se recomienda la administración
-de un analgésico antipirético para reducir los síntomas pseudogripales asociados con la administración
+adolescentes de 12 a 16 aos tratados con Rebif 22 microgramos, por va subcutnea, tres veces por
+semana, es similar al observado en adultos. Se dispone de una informacin limitada sobre el uso de
+Rebif en nios menores de 12 aos y, por lo tanto, Rebif no debe utilizarse en esta poblacin.
+ Antes de la inyeccin y durante 24 horas despus de cada inyeccin, se recomienda la administracin
+de un analgsico antipirtico para reducir los sntomas pseudogripales asociados con la administracin
 de Rebif.
 Actualmente, se desconoce el tiempo durante el cual se debe tratar a los pacientes. La seguridad y
-eficacia de Rebif no se han demostrado durante el período posterior a 4 años de tratamiento. Se
-recomienda evaluar a los pacientes al menos cada dos años en el periodo de los 4 años siguientes al
-comienzo del tratamiento con Rebif y que el médico decida entonces de forma individualizada si
-conviene prolongar el tratamiento durante más tiempo.
+eficacia de Rebif no se han demostrado durante el perodo posterior a 4 aos de tratamiento. Se
+recomienda evaluar a los pacientes al menos cada dos aos en el periodo de los 4 aos siguientes al
+comienzo del tratamiento con Rebif y que el mdico decida entonces de forma individualizada si
+conviene prolongar el tratamiento durante ms tiempo.
  4.3   Contraindicaciones
- ·     Inicio del tratamiento en el embarazo (ver apartado 4.6).
-·     Pacientes que presentan hipersensibilidad conocida al interferón beta natural o recombinante o a
+      Inicio del tratamiento en el embarazo (ver apartado 4.6).
+     Pacientes que presentan hipersensibilidad conocida al interfern beta natural o recombinante o a
 alguno de los excipientes.
-·     Pacientes que presentan depresión grave activa y/o ideación suicida (ver apartado 4.4 y 4.8).
+     Pacientes que presentan depresin grave activa y/o ideacin suicida (ver apartado 4.4 y 4.8).
  4.4   Advertencias y precauciones especiales de empleo
- Se debe informar a los pacientes de las reacciones adversas más frecuentes asociadas a la
-administración de interferón beta, incluyendo los síntomas del síndrome pseudogripal (ver apartado
-4.8). Estos síntomas tienden a ser más intensos al comenzar el tratamiento, y disminuyen en frecuencia
+ Se debe informar a los pacientes de las reacciones adversas ms frecuentes asociadas a la
+administracin de interfern beta, incluyendo los sntomas del sndrome pseudogripal (ver apartado
+4.8). Estos sntomas tienden a ser ms intensos al comenzar el tratamiento, y disminuyen en frecuencia
 y gravedad con el tratamiento continuado.
- Rebif debe administrarse con precaución en pacientes que presentan trastornos depresivos previos o
-activos, en particular en aquellos con antecedentes de ideación suicida (ver apartado 4.3). Se sabe que
-existe una mayor frecuencia de depresión e ideación suicida en la población con esclerosis múltiple y
-en asociación con el uso de interferón. Se debe aconsejar a los pacientes tratados con Rebif que
-notifiquen inmediatamente a su médico cualquier síntoma de depresión y/o ideación suicida. Los
-pacientes que presenten depresión deben controlarse estrechamente durante el tratamiento con Rebif y
+ Rebif debe administrarse con precaucin en pacientes que presentan trastornos depresivos previos o
+activos, en particular en aquellos con antecedentes de ideacin suicida (ver apartado 4.3). Se sabe que
+existe una mayor frecuencia de depresin e ideacin suicida en la poblacin con esclerosis mltiple y
+en asociacin con el uso de interfern. Se debe aconsejar a los pacientes tratados con Rebif que
+notifiquen inmediatamente a su mdico cualquier sntoma de depresin y/o ideacin suicida. Los
+pacientes que presenten depresin deben controlarse estrechamente durante el tratamiento con Rebif y
 tratarse de forma adecuada. Debe considerarse la posibilidad de interrumpir el tratamiento con Rebif
 (ver secciones 4.3 y 4.8).
- Rebif debe administrarse con precaución enpacientes con historia previa de crisis epilépticas, en
-aquellos que reciben tratamiento con antiepilépticos, en especial si su epilepsia no está
-convenientemente controlada con antiepilépticos (ver secciones 4.5 y 4.8).
-Los pacientes que presentan cardiopatías, tales como angina, insuficiencia cardíaca congestiva o
-arritmias, deben vigilarse estrechamente para descartar un empeoramiento de su situación clínica al
-inicio del tratamiento con Interferón beta-1a. Los síntomas del síndrome pseudogripal asociados al
-tratamiento con Interferón beta-1a pueden alterar a los pacientes que presentan cardiopatías.
- En algunos pacientes que utilizan Rebif se ha notificado necrosis en la zona de inyección (ver apartado
-4.8). Para minimizar el riesgo de necrosis en la zona de inyección se debe recomendar a los pacientes
+ Rebif debe administrarse con precaucin enpacientes con historia previa de crisis epilpticas, en
+aquellos que reciben tratamiento con antiepilpticos, en especial si su epilepsia no est
+convenientemente controlada con antiepilpticos (ver secciones 4.5 y 4.8).
+Los pacientes que presentan cardiopatas, tales como angina, insuficiencia cardaca congestiva o
+arritmias, deben vigilarse estrechamente para descartar un empeoramiento de su situacin clnica al
+inicio del tratamiento con Interfern beta-1a. Los sntomas del sndrome pseudogripal asociados al
+tratamiento con Interfern beta-1a pueden alterar a los pacientes que presentan cardiopatas.
+ En algunos pacientes que utilizan Rebif se ha notificado necrosis en la zona de inyeccin (ver apartado
+4.8). Para minimizar el riesgo de necrosis en la zona de inyeccin se debe recomendar a los pacientes
 que:
-·      utilicen una técnica de inyección aséptica,
-·      alternen las zonas de inyección cada vez que se inyecten.
- Se debe revisar periódicamente el procedimiento de auto-administración por el propio paciente,
-especialmente si se han producido reacciones en el lugar de inyección.
-Si el paciente presenta cualquier rotura de la piel, que pueda estar asociada a hinchazón o drenaje de
-líquido desde la zona de inyección, se le debe recomendar que consulte a su médico antes de continuar
-con las inyecciones de Rebif. Si los pacientes presentan múltiples lesiones, se debe suspender el
-tratamiento con Rebif hasta que se hayan curado. Los pacientes con una única lesión pueden continuar
+      utilicen una tcnica de inyeccin asptica,
+      alternen las zonas de inyeccin cada vez que se inyecten.
+ Se debe revisar peridicamente el procedimiento de auto-administracin por el propio paciente,
+especialmente si se han producido reacciones en el lugar de inyeccin.
+Si el paciente presenta cualquier rotura de la piel, que pueda estar asociada a hinchazn o drenaje de
+lquido desde la zona de inyeccin, se le debe recomendar que consulte a su mdico antes de continuar
+con las inyecciones de Rebif. Si los pacientes presentan mltiples lesiones, se debe suspender el
+tratamiento con Rebif hasta que se hayan curado. Los pacientes con una nica lesin pueden continuar
 el tratamiento, siempre que la necrosis no sea demasiado extensa.
- En los ensayos clínicos con Rebif, fue frecuente el aumento asintomático de las transaminasas
-hepáticas (especialmente la alanina aminotransferasa (ALT)) y el 1-3 % de los pacientes presentaron
-elevacion de dichas transaminasas por encima de 5 veces el límite superior de la normalidad (ULN).
+ En los ensayos clnicos con Rebif, fue frecuente el aumento asintomtico de las transaminasas
+hepticas (especialmente la alanina aminotransferasa (ALT)) y el 1-3 % de los pacientes presentaron
+elevacion de dichas transaminasas por encima de 5 veces el lmite superior de la normalidad (ULN).
                                                     3
-En ausencia de síntomas clínicos, deben controlarse los niveles de ALT antes de iniciar el tratamiento,
-al cabo de 1, 3 y 6 meses de tratamiento y luego periódicamente. Si la ALT aumenta más de 5 veces el
-ULN, debe considerarse una reducción de la dosis de Rebif, para volver a aumentarla gradualmente
-cuando se hayan normalizado los niveles enzimáticos. El tratamiento con Rebif debe iniciarse con
-precaución en pacientes con historia de hepatopatía significativa, evidencia clínica de hepatopatía
-activa, abuso de alcohol o ALT sérica elevada (>2,5 veces el ULN). El tratamiento con Rebif debe
-interrumpirse si aparece ictericia u otros síntomas clínicos de disfunción hepática (ver apartado 4.8).
- Rebif, como los otros interferones beta, tiene cierto potencial para causar daño hepático grave (ver apartado 4.8), incluyendo insuficiencia hepática aguda. El mecanismo de los casos raros de disfunción
-hepática sintomática no se conoce. No se han identificado factores de riesgo específicos.
- El empleode interferones puede acompañarse de alteraciones analíticas. Por tanto, además de las
-pruebas de laboratorio requeridas normalmente para controlar a los pacientes con esclerosis múltiple,
-tras el inicio del tratamiento con Rebif y en ausencia de síntomas clínicos, se recomienda realizar un
-control de las enzimas hepáticas y un recuento celular, fórmula leucocitaria y determinación de
-plaquetas a intervalos regulares (1, 3 y 6 meses) y luego periódicamente.
- Los pacientes tratados con Rebif pueden presentar ocasionalmente alteraciones en la función tiroidea
-de nuevo diagnóstico o un empeoramiento de las ya existentes. Se recomienda practicar pruebas de
-función tiroidea en situación basal y, si son anormales, cada 6-12 meses tras el comienzo del
-tratamiento. Si las pruebas basales son normales, no es necesario repetirlas de forma sistemática, pero
-deben realizarse si aparecen signos clínicos de disfunción tiroidea (ver apartado 4.8).
- Se deberá tener precaución y considerar una estrecha monitorización cuando se administre Interferón
-beta-1a en pacientes con insuficiencia renal o hepática graves y en pacientes con mielosupresión
+En ausencia de sntomas clnicos, deben controlarse los niveles de ALT antes de iniciar el tratamiento,
+al cabo de 1, 3 y 6 meses de tratamiento y luego peridicamente. Si la ALT aumenta ms de 5 veces el
+ULN, debe considerarse una reduccin de la dosis de Rebif, para volver a aumentarla gradualmente
+cuando se hayan normalizado los niveles enzimticos. El tratamiento con Rebif debe iniciarse con
+precaucin en pacientes con historia de hepatopata significativa, evidencia clnica de hepatopata
+activa, abuso de alcohol o ALT srica elevada (>2,5 veces el ULN). El tratamiento con Rebif debe
+interrumpirse si aparece ictericia u otros sntomas clnicos de disfuncin heptica (ver apartado 4.8).
+ Rebif, como los otros interferones beta, tiene cierto potencial para causar dao heptico grave (ver apartado 4.8), incluyendo insuficiencia heptica aguda. El mecanismo de los casos raros de disfuncin
+heptica sintomtica no se conoce. No se han identificado factores de riesgo especficos.
+ El empleode interferones puede acompaarse de alteraciones analticas. Por tanto, adems de las
+pruebas de laboratorio requeridas normalmente para controlar a los pacientes con esclerosis mltiple,
+tras el inicio del tratamiento con Rebif y en ausencia de sntomas clnicos, se recomienda realizar un
+control de las enzimas hepticas y un recuento celular, frmula leucocitaria y determinacin de
+plaquetas a intervalos regulares (1, 3 y 6 meses) y luego peridicamente.
+ Los pacientes tratados con Rebif pueden presentar ocasionalmente alteraciones en la funcin tiroidea
+de nuevo diagnstico o un empeoramiento de las ya existentes. Se recomienda practicar pruebas de
+funcin tiroidea en situacin basal y, si son anormales, cada 6-12 meses tras el comienzo del
+tratamiento. Si las pruebas basales son normales, no es necesario repetirlas de forma sistemtica, pero
+deben realizarse si aparecen signos clnicos de disfuncin tiroidea (ver apartado 4.8).
+ Se deber tener precaucin y considerar una estrecha monitorizacin cuando se administre Interfern
+beta-1a en pacientes con insuficiencia renal o heptica graves y en pacientes con mielosupresin
 grave.
- Pueden aparecer en el suero anticuerpos neutralizantes frente al Interferón beta-1a. La incidencia
-exacta de la formación de anticuerpos todavía no está clara. Los datos clínicos sugieren que, después
+ Pueden aparecer en el suero anticuerpos neutralizantes frente al Interfern beta-1a. La incidencia
+exacta de la formacin de anticuerpos todava no est clara. Los datos clnicos sugieren que, despus
 de 24 a 48 meses de tratatamiento con Rebif 22 microgramos, aproximadamente el 24% de los
-pacientes presentan anticuerpos en suero frente al Interferón beta-1a, de forma persistente. La
-presencia de anticuerpos atenúa la respuesta farmacodinámica al Interferón beta-1a (beta-2
-microglobulina y neopterina). Aunque el significado clínico de la inducción de anticuerpos no se ha
-dilucidado totalmente, el desarrollo de anticuerpos neutralizantes se asocia a una reducción de la
-eficacia sobre los parámetros clínicos y de resonancia magnética. Si un paciente responde escasamente
-al tratamiento con Rebif, y tiene anticuerpos neutralizantes, el médico debe reevaluar el cociente
+pacientes presentan anticuerpos en suero frente al Interfern beta-1a, de forma persistente. La
+presencia de anticuerpos atena la respuesta farmacodinmica al Interfern beta-1a (beta-2
+microglobulina y neopterina). Aunque el significado clnico de la induccin de anticuerpos no se ha
+dilucidado totalmente, el desarrollo de anticuerpos neutralizantes se asocia a una reduccin de la
+eficacia sobre los parmetros clnicos y de resonancia magntica. Si un paciente responde escasamente
+al tratamiento con Rebif, y tiene anticuerpos neutralizantes, el mdico debe reevaluar el cociente
 beneficio/riesgo del tratamiento continuado con Rebif.
- El empleo de diversos análisis para detectar los anticuerpos en suero y las diferentes definiciones de
+ El empleo de diversos anlisis para detectar los anticuerpos en suero y las diferentes definiciones de
 ""anticuerpos positivos"", limitan la capacidad para comparar la antigenicidad entre distintos productos.
- Se dispone de escasos datos de eficacia y seguridad en pacientes con esclerosis múltiple sin capacidad
+ Se dispone de escasos datos de eficacia y seguridad en pacientes con esclerosis mltiple sin capacidad
 ambulatoria.
  Este medicamento contiene menos de 1 mmol (23 mg) de sodio por dosis, por lo que se considera
 esencialmente ""exento de sodio"".
- 4.5   Interacción con con otros medicamentos y otras formas de interacción
- No se han realizado estudios de interacción farmacológica con Rebif (Interferón beta-1a) en seres
+ 4.5   Interaccin con con otros medicamentos y otras formas de interaccin
+ No se han realizado estudios de interaccin farmacolgica con Rebif (Interfern beta-1a) en seres
 humanos.
- Se ha notificado que los interferones disminuyen la actividad de las enzimas hepáticas dependientes
-del citocromo P-450, en seres humanos y en animales. Debe tenerse precaución cuando se administre
-Rebif asociado a medicamentos con un estrecho índice terapéutico y cuyo aclaramiento dependa en
- gran manera del sistema hepático del citocromo P-450, por ejemplo los antiepilépticos y algunas clases
+ Se ha notificado que los interferones disminuyen la actividad de las enzimas hepticas dependientes
+del citocromo P-450, en seres humanos y en animales. Debe tenerse precaucin cuando se administre
+Rebif asociado a medicamentos con un estrecho ndice teraputico y cuyo aclaramiento dependa en
+ gran manera del sistema heptico del citocromo P-450, por ejemplo los antiepilpticos y algunas clases
 de antidepresivos.
- No se ha estudiado sistemáticamente la interacción de Rebif con los corticoides o la hormona
-adrenocorticotropa o corticotropina (ACTH). Los ensayos clínicos indican que los pacientes con
-esclerosis múltiple pueden recibir Rebif y corticoides o ACTH durante los brotes.
+ No se ha estudiado sistemticamente la interaccin de Rebif con los corticoides o la hormona
+adrenocorticotropa o corticotropina (ACTH). Los ensayos clnicos indican que los pacientes con
+esclerosis mltiple pueden recibir Rebif y corticoides o ACTH durante los brotes.
  4.6   Embarazo y lactancia
- Existe una información limitada sobre el uso de Rebif en el embarazo. Los datos disponibles indican
-que puede haber un incremento del riesgo de aborto espontáneo. Por tanto, durante el embarazo está
+ Existe una informacin limitada sobre el uso de Rebif en el embarazo. Los datos disponibles indican
+que puede haber un incremento del riesgo de aborto espontneo. Por tanto, durante el embarazo est
 contraindicado el inicio del tratamiento (ver apartado 4.3)
- Las mujeres en edad fértil deben utilizar medidas anticonceptivas apropiadas. Se debe informar a la
-paciente que se quede embarazada o que esté planificando un embarazo mientras está en tratamiento
+ Las mujeres en edad frtil deben utilizar medidas anticonceptivas apropiadas. Se debe informar a la
+paciente que se quede embarazada o que est planificando un embarazo mientras est en tratamiento
 con Rebif de los riesgos potenciales y debe considerarse la posibilidad de interrumpir el tratamiento
 (ver apartado 5.3). En pacientes embarazadas que presentan una alta tasa de brotes antes de iniciar el
-tratamiento, el riesgo de la aparición de un brote grave tras la interrupción del tratamiento con Rebif
-debe tenerse en cuenta frente al posible riesgo de un aborto espontáneo.
- Se desconoce si Rebif se excreta en la leche humana, pero por la posibilidad de aparición de
+tratamiento, el riesgo de la aparicin de un brote grave tras la interrupcin del tratamiento con Rebif
+debe tenerse en cuenta frente al posible riesgo de un aborto espontneo.
+ Se desconoce si Rebif se excreta en la leche humana, pero por la posibilidad de aparicin de
 reacciones adversas graves en los lactantes, se debe decidir si interrumpir la lactancia o el tratamiento
 con Rebif.
- 4.7   Efectos sobre la capacidadpara conducir y utilizar máquinas
- Las reacciones adversas que afectan al sistema nervioso central, relacionadas con uso de interferón
-beta (p. ej. mareos), podrían influir sobre la capacidad del paciente para conducir u operar maquinaria
+ 4.7   Efectos sobre la capacidadpara conducir y utilizar mquinas
+ Las reacciones adversas que afectan al sistema nervioso central, relacionadas con uso de interfern
+beta (p. ej. mareos), podran influir sobre la capacidad del paciente para conducir u operar maquinaria
 (ver apartado 4.8).
  4.8   Reacciones adversas
- a)    Descripción general
- La incidencia más alta de reacciones adversas asociadas a la terapia con Rebif está relacionada con el
-síndrome pseudogripal. Los síntomas pseudogripales tienden a ser más acusados al inicio de la terapia
+ a)    Descripcin general
+ La incidencia ms alta de reacciones adversas asociadas a la terapia con Rebif est relacionada con el
+sndrome pseudogripal. Los sntomas pseudogripales tienden a ser ms acusados al inicio de la terapia
 y disminuyen en frecuencia con el tratamiento continuado. Aproximadamente el 70% de los pacientes
-tratados con Rebif pueden presentar el típico síndrome pseudogripal durante los primeros seis meses
-tras iniciar el tratamiento. Aproximadamente el 30% de los pacientes también presentarán reacciones
-en la zona de inyección, principalmente inflamación leve o eritema. También son frecuentes los
-incrementos asintomáticos de los parámetros analíticos de función hepática y los descensos de los
+tratados con Rebif pueden presentar el tpico sndrome pseudogripal durante los primeros seis meses
+tras iniciar el tratamiento. Aproximadamente el 30% de los pacientes tambin presentarn reacciones
+en la zona de inyeccin, principalmente inflamacin leve o eritema. Tambin son frecuentes los
+incrementos asintomticos de los parmetros analticos de funcin heptica y los descensos de los
 leucocitos.
-La mayoría de las reacciones adversas observadas con IFN-beta-1a suelen ser leves y reversibles, y
+La mayora de las reacciones adversas observadas con IFN-beta-1a suelen ser leves y reversibles, y
 responden bien a la disminucion de la dosis. En caso de presentar efectos adversos graves o
 persistentes, la dosis de Rebif puede disminuir o interrumpirse temporalmente, a juicio del facultativo.
- b)    Reacciones adversas según su frecuencia
- Las reacciones adversas descritas a continuación se clasifican según su frecuencia de aparición del
+ b)    Reacciones adversas segn su frecuencia
+ Las reacciones adversas descritas a continuacin se clasifican segn su frecuencia de aparicin del
 siguiente modo:
             Muy frecuentes               > 1/10
 Frecuentes                   > 1/100 ,< 1/10
@@ -183,341 +183,341 @@ Muy raras                    <1/10.000
                                                      5
 Las reacciones adversas se enumeran en orden decreciente de gravedad dentro de cada intervalo de
 frecuencia.
- Reacciones adversas identificadas en los ensayos clínicos:
- Los datos presentados se obtuvieron tras combinar los datos de varios ensayos clínicos en esclerosis
-múltiple (placebo=824 pacientes; Rebif 22 microgramos 3 veces por semana = 398 pacientes; Rebif 44
+ Reacciones adversas identificadas en los ensayos clnicos:
+ Los datos presentados se obtuvieron tras combinar los datos de varios ensayos clnicos en esclerosis
+mltiple (placebo=824 pacientes; Rebif 22 microgramos 3 veces por semana = 398 pacientes; Rebif 44
 microgramos tres veces por semana=727 pacientes) y muestran la frecuencia de reacciones adversas
 observadas a los seis meses (con valores superiores a las observadas con placebo). Las reacciones
-adversas se enumeran a continuación por frecuencia de aparición y según la clasificación MedDRA
-por órganos y sistemas..
-  Clasificación por       Muy frecuentes        Frecuentes     Poco frecuentes    Frecuencia
-Órganos y Sistemas      (1/10)                (1/100,        (1/1,000,          Desconocida*
+adversas se enumeran a continuacin por frecuencia de aparicin y segn la clasificacin MedDRA
+por rganos y sistemas..
+  Clasificacin por       Muy frecuentes        Frecuentes     Poco frecuentes    Frecuencia
+rganos y Sistemas      (1/10)                (1/100,        (1/1,000,          Desconocida*
 Infecciones e                                                Absceso en el      Infecciones en el
-infestaciones                                                punto de           lugar de inyección
+infestaciones                                                punto de           lugar de inyeccin
 Trastornos de la        Neutropenia,
 sangre y del sistema    linfopenia,
-linfático               leucopenia,
-Trastornos                                                   Disfunción
+linftico               leucopenia,
+Trastornos                                                   Disfuncin
 endocrinos                                                   tiroidea que a
-Trastornos                                    Depresión,                        Intento de suicidio
-psiquiátricos                                 insomnio
+Trastornos                                    Depresin,                        Intento de suicidio
+psiquitricos                                 insomnio
 Trastornos del          Cefalea                                                 Convulsiones
 sistema nervioso
 Trastornos                                    Diarrea,
-gastrointestinales                            vómitos,
+gastrointestinales                            vmitos,
 Trastornos de la piel                         Prurito,                          Angioedema,
-y del tejido                                  erupción,                         urticaria, eritema
-subcutáneo                                    erupción                          multiforme,
+y del tejido                                  erupcin,                         urticaria, eritema
+subcutneo                                    erupcin                          multiforme,
 Trastornos                                    Mialgias,
-musculoesqueléticos                           artralgias
+musculoesquelticos                           artralgias
 y del tejido
 conjuntivo
- Trastornos generales    Inflamación en la      Dolor en la     Necrosis en la
-y alteraciones en el    zona de inyección,     zona de         zona de
-lugar de                reacción en el punto   inyección,      inyección, masa
-administración          de inyección,          fatiga,         en la zona de
-Exploraciones           Elevación
-complementarias         asintómatica de las
- *Reacciones adversas identificadas mediante farmacovigilancia después de la comercialización
+ Trastornos generales    Inflamacin en la      Dolor en la     Necrosis en la
+y alteraciones en el    zona de inyeccin,     zona de         zona de
+lugar de                reaccin en el punto   inyeccin,      inyeccin, masa
+administracin          de inyeccin,          fatiga,         en la zona de
+Exploraciones           Elevacin
+complementarias         asintmatica de las
+ *Reacciones adversas identificadas mediante farmacovigilancia despus de la comercializacin
 (frecuencia desconocida):
- c)    Información sobre reacciones adversas individuales graves y/o frecuentes
- Rebif, como los otros interferones beta, presenta cierto potencial para causar daño hepático grave. El
-mecanismo de los casos raros de insuficiencia hepática sintomática no se conoce. La mayoría de los
-casos de daño hepático grave se produjeron en los primeros seis meses de tratamiento. No se han
-identificado factores de riesgo específicos. El tratamiento con Rebif debe interrumpirse si aparece
-ictericia u otros síntomas clínicos de insuficiencia hepática (ver apartado 4.4).
- d)    Reacciones adversas aplicables a la clase farmacológica
- La administración de interferones se ha asociado a anorexia, vértigo, ansiedad, arritmias,
-vasodilatación y palpitaciones, menorragia y metrorragia.
-Puede producirse un aumento de la formación de autoanticuerpos durante el tratamiento con interferón
+ c)    Informacin sobre reacciones adversas individuales graves y/o frecuentes
+ Rebif, como los otros interferones beta, presenta cierto potencial para causar dao heptico grave. El
+mecanismo de los casos raros de insuficiencia heptica sintomtica no se conoce. La mayora de los
+casos de dao heptico grave se produjeron en los primeros seis meses de tratamiento. No se han
+identificado factores de riesgo especficos. El tratamiento con Rebif debe interrumpirse si aparece
+ictericia u otros sntomas clnicos de insuficiencia heptica (ver apartado 4.4).
+ d)    Reacciones adversas aplicables a la clase farmacolgica
+ La administracin de interferones se ha asociado a anorexia, vrtigo, ansiedad, arritmias,
+vasodilatacin y palpitaciones, menorragia y metrorragia.
+Puede producirse un aumento de la formacin de autoanticuerpos durante el tratamiento con interfern
 beta.
  4.9   Sobredosis
- En caso de sobredosis, se debe hospitalizar a los pacientes para observación e instaurar el tratamiento
+ En caso de sobredosis, se debe hospitalizar a los pacientes para observacin e instaurar el tratamiento
 de soporte adecuado.
  "
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	5.1   Propiedades farmacodinámicas
- Grupo farmacoterapéutico: Interferon beta-1a, código ATC: L03 AB07
- Los interferones (IFNs) son un grupo de glicoproteínas endógenas, dotadas de propiedades
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	5.1   Propiedades farmacodinmicas
+ Grupo farmacoteraputico: Interferon beta-1a, cdigo ATC: L03 AB07
+ Los interferones (IFNs) son un grupo de glicoprotenas endgenas, dotadas de propiedades
 inmunomoduladoras, antivirales y antiproliferativas.
- Rebif (Interferón beta-1a) está constituido por la secuencia original de aminoácidos del interferón beta
-humano natural. Se produce en células de mamífero (Ovario de Hámster Chino), por lo que está
-glicosilado, como la proteína natural.
- El mecanismo de acción preciso de Rebif en la esclerosis múltiple todavía se está investigando.
+ Rebif (Interfern beta-1a) est constituido por la secuencia original de aminocidos del interfern beta
+humano natural. Se produce en clulas de mamfero (Ovario de Hmster Chino), por lo que est
+glicosilado, como la protena natural.
+ El mecanismo de accin preciso de Rebif en la esclerosis mltiple todava se est investigando.
                                                     7
-Se ha evaluado la seguridad y eficacia de Rebif en pacientes con esclerosis múltiple recidivante-
+Se ha evaluado la seguridad y eficacia de Rebif en pacientes con esclerosis mltiple recidivante-
 remitente, a dosis comprendidas entre 11 y 44 microgramos (3-12 millones de UI), administradas por
-vía subcutánea, tres veces por semana. Se ha demostrado que, a la dosis autorizada, Rebif
-22microgramos disminuye la incidencia (aproximadamente un 30% en 2 años) y la gravedad de los
-brotes clínicos en pacientes con al menos 2 brotes en los dos años previos y con una escala de
-discapacidad ampliada de Kurtzke (EDSS) de 0 ­ 5,0 al inicio. La proporción de pacientes con
-progresión de la incapacidad, definida por un incremento de al menos un punto en la EDSS,
-confirmado tres meses más tarde, se redujo desde el 39% (placebo) hasta el 30% (Rebif 22
-microgramos). A lo largo de 4 años, la reducción en la tasa media de brotes fue del 22% en los
+va subcutnea, tres veces por semana. Se ha demostrado que, a la dosis autorizada, Rebif
+22microgramos disminuye la incidencia (aproximadamente un 30% en 2 aos) y la gravedad de los
+brotes clnicos en pacientes con al menos 2 brotes en los dos aos previos y con una escala de
+discapacidad ampliada de Kurtzke (EDSS) de 0  5,0 al inicio. La proporcin de pacientes con
+progresin de la incapacidad, definida por un incremento de al menos un punto en la EDSS,
+confirmado tres meses ms tarde, se redujo desde el 39% (placebo) hasta el 30% (Rebif 22
+microgramos). A lo largo de 4 aos, la reduccin en la tasa media de brotes fue del 22% en los
 pacientes tratados con Rebif 22 microgramos y del 29% en los pacientes tratados con Rebif 44
-microgramos, por comparación con un grupo de pacientes tratados con placebo durante 2 años y
-posteriormente con Rebif 22 ó Rebif 44 microgramos durante otros 2 años.
- En un estudio a 3 años en pacientes con esclerosis múltiple secundaria progresiva (EDSS 3 ­ 6,5) con
-evidencia de progresión clínica en los dos años previos y sin brotes en las 8 semanas anteriores, Rebif
-no tuvo efecto significativo sobre la progresión de la incapacidad, pero redujo la tasa de brotes un 30%
-aproximadamente. Al dividir la población de pacientes en 2 subgrupos (según hubieran presentado
-brotes o no en los 2 años previos a la entrada en el estudio), no se observó efecto sobre la incapacidad
-en los pacientes sin brotes; sin embargo, en aquéllos que habían tenido brotes, la proporción de
-pacientes con progresión de la incapacidad al final del estudio se redujo desde un 70% (placebo) hasta
+microgramos, por comparacin con un grupo de pacientes tratados con placebo durante 2 aos y
+posteriormente con Rebif 22  Rebif 44 microgramos durante otros 2 aos.
+ En un estudio a 3 aos en pacientes con esclerosis mltiple secundaria progresiva (EDSS 3  6,5) con
+evidencia de progresin clnica en los dos aos previos y sin brotes en las 8 semanas anteriores, Rebif
+no tuvo efecto significativo sobre la progresin de la incapacidad, pero redujo la tasa de brotes un 30%
+aproximadamente. Al dividir la poblacin de pacientes en 2 subgrupos (segn hubieran presentado
+brotes o no en los 2 aos previos a la entrada en el estudio), no se observ efecto sobre la incapacidad
+en los pacientes sin brotes; sin embargo, en aqullos que haban tenido brotes, la proporcin de
+pacientes con progresin de la incapacidad al final del estudio se redujo desde un 70% (placebo) hasta
 un 57% (datos combinados para Rebif 22 microgramos y 44 microgramos). Estos resultados obtenidos
 en un subgrupo de pacientes a posteriori deben interpretarse con cautela.
-Rebif no se ha investigado todavía en pacientes con esclerosis múltiple primaria progresiva y no debe
+Rebif no se ha investigado todava en pacientes con esclerosis mltiple primaria progresiva y no debe
 utilizarse en dichos pacientes.
- 5.2   Propiedades farmacocinéticas
- Tras la administración intravenosa en voluntarios sanos, el Interferón beta-1a muestra un pronunciado
-descenso multi-exponencial, y los niveles séricos son proporcionales a la dosis. La semivida de
-distribución es del orden de minutos y la semivida de eliminación es de varias horas, con la posible
-existencia de un compartimento profundo. Cuando se administra por vía subcutánea o intramuscular,
-los niveles séricos de interferón beta permanecen bajos, pero siguen siendo detectables hasta 12-24
-horas post-inyección. La administración subcutánea o intramuscular de Rebif produce una exposición
-equivalente al interferón beta. Tras una dosis única de 60 microgramos, la concentración máxima,
+ 5.2   Propiedades farmacocinticas
+ Tras la administracin intravenosa en voluntarios sanos, el Interfern beta-1a muestra un pronunciado
+descenso multi-exponencial, y los niveles sricos son proporcionales a la dosis. La semivida de
+distribucin es del orden de minutos y la semivida de eliminacin es de varias horas, con la posible
+existencia de un compartimento profundo. Cuando se administra por va subcutnea o intramuscular,
+los niveles sricos de interfern beta permanecen bajos, pero siguen siendo detectables hasta 12-24
+horas post-inyeccin. La administracin subcutnea o intramuscular de Rebif produce una exposicin
+equivalente al interfern beta. Tras una dosis nica de 60 microgramos, la concentracin mxima,
 determinada por inmunoensayo, es de alrededor de 6-10 UI/ml, y se alcanza, como promedio, unas 3
-horas después de la inyección. Tras la administración subcutánea de la misma dosis, repetida cada 48
-horas hasta un total de 4 dosis, se produce una acumulación moderada (aproximadamente 2,5 veces
+horas despus de la inyeccin. Tras la administracin subcutnea de la misma dosis, repetida cada 48
+horas hasta un total de 4 dosis, se produce una acumulacin moderada (aproximadamente 2,5 veces
 para el AUC).
- La administración de Rebif se asocia a cambios farmacodinámicos pronunciados, independientemente
-de la vía utilizada. Tras una dosis única, la actividad intracelular y sérica de la 2-5A sintetasa y las
-concentraciones séricas de beta-2 microglobulina y neopterina aumentan en las primeras 24 horas, y
-comienzan a descender a los 2 días. La administración intramuscular y subcutánea da lugar a una
-respuesta totalmente superponible. Tras la administración subcutánea repetida cada 48 horas, hasta un
-total de 4 dosis, estas respuestas biológicas permanecen elevadas, sin signos de tolerancia.
- El Interferón beta-1a se metaboliza y excreta principalmente por el hígado y los riñones.
- 5.3   Datos preclínicos sobre seguridad
- Los datos de los estudios no clínicos no muestran riesgos especiales para los seres humanos según los
-estudios convencionales de farmacología de seguridad, toxicidad a dosis repetidas y genotoxicidad.
- No se han realizado estudios de carcinogénesis con Rebif.
- Un estudio de toxicidad embrio-fetal en monos no mostró ninguna evidencia de trastornos de la
-reproducción. Según las observaciones realizadas con otros interferones alfa y beta, no puede
+ La administracin de Rebif se asocia a cambios farmacodinmicos pronunciados, independientemente
+de la va utilizada. Tras una dosis nica, la actividad intracelular y srica de la 2-5A sintetasa y las
+concentraciones sricas de beta-2 microglobulina y neopterina aumentan en las primeras 24 horas, y
+comienzan a descender a los 2 das. La administracin intramuscular y subcutnea da lugar a una
+respuesta totalmente superponible. Tras la administracin subcutnea repetida cada 48 horas, hasta un
+total de 4 dosis, estas respuestas biolgicas permanecen elevadas, sin signos de tolerancia.
+ El Interfern beta-1a se metaboliza y excreta principalmente por el hgado y los riones.
+ 5.3   Datos preclnicos sobre seguridad
+ Los datos de los estudios no clnicos no muestran riesgos especiales para los seres humanos segn los
+estudios convencionales de farmacologa de seguridad, toxicidad a dosis repetidas y genotoxicidad.
+ No se han realizado estudios de carcinognesis con Rebif.
+ Un estudio de toxicidad embrio-fetal en monos no mostr ninguna evidencia de trastornos de la
+reproduccin. Segn las observaciones realizadas con otros interferones alfa y beta, no puede
                                                      8
-descartarse un aumento del riesgo de aborto. No se dispone de información sobre los efectos del
-Interferón beta-1a sobre la fertilidad masculina.
+descartarse un aumento del riesgo de aborto. No se dispone de informacin sobre los efectos del
+Interfern beta-1a sobre la fertilidad masculina.
  
-6.    DATOS FARMACÉUTICOS
+6.    DATOS FARMACUTICOS
 	6.1   Lista de excipientes
  Manitol
-Poloxámero 188
+Poloxmero 188
 L-metionina
-Alcohol bencílico
-Acetato sódico
-Ácido acético
-Hidróxido sódico
+Alcohol benclico
+Acetato sdico
+cido actico
+Hidrxido sdico
 Agua para preparaciones inyectables.
  6.2   Incompatibilidades
  No procede.
- 6.3   Período de validez
+ 6.3   Perodo de validez
  18 meses.
- 6.4   Precauciones especiales de conservación
- Conservar en nevera (entre 2ºC y 8ºC). No congelar. Conservar en el embalaje original para protegerlo
+ 6.4   Precauciones especiales de conservacin
+ Conservar en nevera (entre 2C y 8C). No congelar. Conservar en el embalaje original para protegerlo
 de la luz.
  6.5   Naturaleza y contenido del envase
  Jeringa de vidrio tipo 1, de 1 ml de capacidad, con aguja de acero inoxidable que contiene 0,5 ml de
-solución.
-Rebif 22 microgramos se presenta en un envase con 1, 3 ó 12 jeringas.
-Puede que solamente estén comercializados algunos tamaños de envases.
- 6.6   Precauciones especiales de eliminación y otras manipulaciones
- La solución inyectable en jeringas precargadas está lista para su uso. También puede administrarse con
+solucin.
+Rebif 22 microgramos se presenta en un envase con 1, 3  12 jeringas.
+Puede que solamente estn comercializados algunos tamaos de envases.
+ 6.6   Precauciones especiales de eliminacin y otras manipulaciones
+ La solucin inyectable en jeringas precargadas est lista para su uso. Tambin puede administrarse con
 un autoinyector adecuado.
- Para un solo uso. Sólo deben utilizarse soluciones de transparentes a opalescentes, sin partículas y sin
+ Para un solo uso. Slo deben utilizarse soluciones de transparentes a opalescentes, sin partculas y sin
 signos visibles de deterioro.
- La eliminación del medicamento no utilizado y de todos los materiales que hayan estado en contacto
-con él, se realizará de acuerdo con la normativa local.
+ La eliminacin del medicamento no utilizado y de todos los materiales que hayan estado en contacto
+con l, se realizar de acuerdo con la normativa local.
  
-7.    TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
+7.    TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
 	Serono Europe Limited
 56, Marsh Wall
 Londres E14 9TP
 Reino Unido
                                                      9
 
-8.    NÚMEROS DE AUTORIZACIÓN DE COMERCIALIZACIÓN
+8.    NMEROS DE AUTORIZACIN DE COMERCIALIZACIN
 	EU/1/98/063/001
 EU/1/98/063/002
 EU/1/98/063/003
- 9.    FECHA DE LA PRIMERA AUTORIZACIÓN/RENOVACIÓN DE LA
-AUTORIZACIÓN
- Fecha de la primera autorización: 4 de Mayo de 1998
-Fecha de la primera revalidación: 4 Mayo 2003
-Fecha de la última revalidación:
- 10. FECHA DE LA REVISIÓN DEL TEXTO
+ 9.    FECHA DE LA PRIMERA AUTORIZACIN/RENOVACIN DE LA
+AUTORIZACIN
+ Fecha de la primera autorizacin: 4 de Mayo de 1998
+Fecha de la primera revalidacin: 4 Mayo 2003
+Fecha de la ltima revalidacin:
+ 10. FECHA DE LA REVISIN DEL TEXTO
  
 1.    NOMBRE DEL MEDICAMENTO
-	Rebif 44 microgramos solución inyectable
+	Rebif 44 microgramos solucin inyectable
  
-2.    COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
-	Cada jeringa precargada (0,5 ml) contiene 44 microgramos (12 millones de UI*) de Interferón beta-
+2.    COMPOSICIN CUALITATIVA Y CUANTITATIVA
+	Cada jeringa precargada (0,5 ml) contiene 44 microgramos (12 millones de UI*) de Interfern beta-
 1a**.
-* La potencia (UI) se determina utilizando el bioensayo citopático (CPE) frente a un estándar interno
-de IFN beta-1a, que se referencia frente al estándar internacional del NIH (GB-23-902-531).
-** producido por tecnología del ADN recombinante en células de ovario de hámster chino (CHO-K1).
- Excipientes: 2,5 mg de alcohol bencílico y tampón acetato sódico 0,01M.
- Para consultar la lista completa de excipientes, ver sección 6.1.
+* La potencia (UI) se determina utilizando el bioensayo citoptico (CPE) frente a un estndar interno
+de IFN beta-1a, que se referencia frente al estndar internacional del NIH (GB-23-902-531).
+** producido por tecnologa del ADN recombinante en clulas de ovario de hmster chino (CHO-K1).
+ Excipientes: 2,5 mg de alcohol benclico y tampn acetato sdico 0,01M.
+ Para consultar la lista completa de excipientes, ver seccin 6.1.
  
-3.    FORMA FARMACÉUTICA
-	Solución inyectable
-Solución clara a opalescente, con un pH de 3,5 a 4,5 y una osmolaridad de 250 mOsm/l a 450 mOsm/l.
+3.    FORMA FARMACUTICA
+	Solucin inyectable
+Solucin clara a opalescente, con un pH de 3,5 a 4,5 y una osmolaridad de 250 mOsm/l a 450 mOsm/l.
  
-4.    DATOS CLÍNICOS
-	"4.1   Indicaciones terapéuticas
- Rebif está indicado para el tratamiento de los pacientes que presentan esclerosis múltiple en brotes.
-En los ensayos clínicos, esto se caracterizó por la aparición de dos o más brotes en los dos años
+4.    DATOS CLNICOS
+	"4.1   Indicaciones teraputicas
+ Rebif est indicado para el tratamiento de los pacientes que presentan esclerosis mltiple en brotes.
+En los ensayos clnicos, esto se caracteriz por la aparicin de dos o ms brotes en los dos aos
 previos (ver apartado 5.1).
-No se ha demostrado su eficacia en aquellos pacientes que presentan esclerosis múltiple secundaria
+No se ha demostrado su eficacia en aquellos pacientes que presentan esclerosis mltiple secundaria
 progresiva que dejen de presentar actividad de brotes (ver apartado 5.1).
- 4.2   Posología y forma de administración
- El tratamiento debe instaurarse bajo la supervisión de un médico con experiencia en el tratamiento de
-la enfermedad.Rebif está disponible en tres concentraciones: 8,8 microgramos, 22 microgramos y 44
-microgramos. Para pacientes que inician el tratamiento con Rebif, está disponible un envase que
+ 4.2   Posologa y forma de administracin
+ El tratamiento debe instaurarse bajo la supervisin de un mdico con experiencia en el tratamiento de
+la enfermedad.Rebif est disponible en tres concentraciones: 8,8 microgramos, 22 microgramos y 44
+microgramos. Para pacientes que inician el tratamiento con Rebif, est disponible un envase que
 contiene Rebif 8,8 microgramos y Rebif 22 microgramos, que cubre las necesidades del paciente
 durante el primer mes de tratamiento.
- La posología recomendada de Rebif es de 44 microgramos, administrados tres veces por semana por
-inyección subcutánea. Rebif 22 microgramos, administrado también tres veces por semana por
-inyección subcutánea, se recomienda para los pacientes que no toleran la dosis más alta, según
+ La posologa recomendada de Rebif es de 44 microgramos, administrados tres veces por semana por
+inyeccin subcutnea. Rebif 22 microgramos, administrado tambin tres veces por semana por
+inyeccin subcutnea, se recomienda para los pacientes que no toleran la dosis ms alta, segn
 considere el especialista que los trate.
- Niños y adolescentes
- No se han llevado a cabo ensayos clínicos formales ni estudios farmacocinéticos en niños ni
+ Nios y adolescentes
+ No se han llevado a cabo ensayos clnicos formales ni estudios farmacocinticos en nios ni
 adolescentes. Sin embargo, los datos publicados limitados sugieren que el perfil de seguridad en
-adolescentes de 12 a 16 años tratados con Rebif 22 microgramos, por vía subcutánea, tres veces por
-semana, es similar al observado en adultos. Se dispone de una información limitada sobre el uso de
-Rebif en niños menores de 12 años y, por lo tanto, Rebif no debe utilizarse en esta población.
- Antes de la inyección y durante 24 horas después de cada inyección, se recomienda la administración
-de un analgésico antipirético para reducir los síntomas pseudogripales asociados con la administración
+adolescentes de 12 a 16 aos tratados con Rebif 22 microgramos, por va subcutnea, tres veces por
+semana, es similar al observado en adultos. Se dispone de una informacin limitada sobre el uso de
+Rebif en nios menores de 12 aos y, por lo tanto, Rebif no debe utilizarse en esta poblacin.
+ Antes de la inyeccin y durante 24 horas despus de cada inyeccin, se recomienda la administracin
+de un analgsico antipirtico para reducir los sntomas pseudogripales asociados con la administracin
 de Rebif.
  Actualmente, se desconoce el tiempo durante el cualse debe tratar a los pacientes. La seguridad y
-eficacia de Rebif no se han demostrado durante el período posterior a 4 años de tratamiento. Se
-recomienda evaluar a los pacientes al menos cada dos años en el periodo de los 4 años siguientes al
-comienzo del tratamiento con Rebif y que el médico decida entonces de forma individualizada si
-conviene prolongar el tratamiento durante más tiempo.
+eficacia de Rebif no se han demostrado durante el perodo posterior a 4 aos de tratamiento. Se
+recomienda evaluar a los pacientes al menos cada dos aos en el periodo de los 4 aos siguientes al
+comienzo del tratamiento con Rebif y que el mdico decida entonces de forma individualizada si
+conviene prolongar el tratamiento durante ms tiempo.
  4.3   Contraindicaciones
- ·     Inicio del tratamiento en el embarazo (ver apartado 4.6).
-·     Pacientes que presentan hipersensibilidad conocida al interferón beta natural o recombinante o a
+      Inicio del tratamiento en el embarazo (ver apartado 4.6).
+     Pacientes que presentan hipersensibilidad conocida al interfern beta natural o recombinante o a
 alguno de los excipientes.
-·     Pacientes que presentan depresión grave activa y/o ideación suicida (ver apartado 4.4 y 4.8).
+     Pacientes que presentan depresin grave activa y/o ideacin suicida (ver apartado 4.4 y 4.8).
  4.4   Advertencias y precauciones especiales de empleo
- Se debe informar a los pacientes de las reacciones adversas más frecuentes asociadas a la
-administración de interferón beta, incluyendo los síntomas del síndrome pseudogripal (ver apartado
-4.8). Estos síntomas tienden a ser más intensos al comenzar el tratamiento, y disminuyen en frecuencia
+ Se debe informar a los pacientes de las reacciones adversas ms frecuentes asociadas a la
+administracin de interfern beta, incluyendo los sntomas del sndrome pseudogripal (ver apartado
+4.8). Estos sntomas tienden a ser ms intensos al comenzar el tratamiento, y disminuyen en frecuencia
 y gravedad con el tratamiento continuado.
- Rebif debe administrase con precaución en pacientes que presentan trastornos depresivos previos o
-activos, en particular en aquellos con antecedentes de ideación suicida (ver apartado 4.3). Se sabe que
-existe una mayor frecuencia de depresión e ideación suicida en la población con esclerosis múltiple y
-en asociación con el uso de interferón. Se debe aconsejar a los pacientes tratados con Rebif que
-notifiquen inmediatamente a su médico cualquier síntoma de depresión y/o ideación suicida. Los
-pacientes que presenten depresión deben controlarse estrechamente durante el tratamiento con Rebif y
+ Rebif debe administrase con precaucin en pacientes que presentan trastornos depresivos previos o
+activos, en particular en aquellos con antecedentes de ideacin suicida (ver apartado 4.3). Se sabe que
+existe una mayor frecuencia de depresin e ideacin suicida en la poblacin con esclerosis mltiple y
+en asociacin con el uso de interfern. Se debe aconsejar a los pacientes tratados con Rebif que
+notifiquen inmediatamente a su mdico cualquier sntoma de depresin y/o ideacin suicida. Los
+pacientes que presenten depresin deben controlarse estrechamente durante el tratamiento con Rebif y
 tratarse de forma adecuada. Debe considerarse la posibilidad de interrumpir el tratamiento con Rebif
 (ver secciones 4.3 y 4.8).
- Rebif debe administrarse con precaución en pacientes con historia previa de crisis epilépticas, en
-aquellos que reciben tratamiento con antiepilépticos, en especial si su epilepsia no está
-convenientemente controlada con antiepilépticos (ver secciones 4.5 y 4.8).
-Los pacientes que presentan cardiopatías, tales como angina, insuficiencia cardíaca congestiva o
-arritmias, deben vigilarse estrechamente para descartar un empeoramiento de su situación clínica al
-inicio del tratamiento con Interferón beta-1a. Los síntomas del síndrome pseudogripal asociados al
-tratamiento con Interferón beta-1a pueden alterar a los pacientes que presenten cardiopatías.
- En algunos pacientes que utilizan Rebif se ha notificado necrosis en la zona de inyección (ver apartado
-4.8). Para minimizar el riesgo de necrosis en la zona de inyección se debe recomendar a los pacientes
+ Rebif debe administrarse con precaucin en pacientes con historia previa de crisis epilpticas, en
+aquellos que reciben tratamiento con antiepilpticos, en especial si su epilepsia no est
+convenientemente controlada con antiepilpticos (ver secciones 4.5 y 4.8).
+Los pacientes que presentan cardiopatas, tales como angina, insuficiencia cardaca congestiva o
+arritmias, deben vigilarse estrechamente para descartar un empeoramiento de su situacin clnica al
+inicio del tratamiento con Interfern beta-1a. Los sntomas del sndrome pseudogripal asociados al
+tratamiento con Interfern beta-1a pueden alterar a los pacientes que presenten cardiopatas.
+ En algunos pacientes que utilizan Rebif se ha notificado necrosis en la zona de inyeccin (ver apartado
+4.8). Para minimizar el riesgo de necrosis en la zona de inyeccin se debe recomendar a los pacientes
 que:
-·      utilicen una técnica de inyección aséptica.
-·      alternen las zonas de inyección cada vez que se inyecten.
- Se debe revisar periódicamente el procedimiento de auto-administración por el propio paciente,
-especialmente si se han producido reacciones en el lugar de inyección.
-Si el paciente presenta cualquier rotura de la piel, que pueda estar asociada a hinchazón o drenaje de
-líquido desde la zona de inyección, se le debe recomendar que consulte a su médico antes de continuar
-con las inyecciones de Rebif. Si los pacientes presentan múltiples lesiones, se debe suspender el
-tratamiento con Rebif hasta que se hayan curado. Los pacientes con una única lesión pueden continuar
+      utilicen una tcnica de inyeccin asptica.
+      alternen las zonas de inyeccin cada vez que se inyecten.
+ Se debe revisar peridicamente el procedimiento de auto-administracin por el propio paciente,
+especialmente si se han producido reacciones en el lugar de inyeccin.
+Si el paciente presenta cualquier rotura de la piel, que pueda estar asociada a hinchazn o drenaje de
+lquido desde la zona de inyeccin, se le debe recomendar que consulte a su mdico antes de continuar
+con las inyecciones de Rebif. Si los pacientes presentan mltiples lesiones, se debe suspender el
+tratamiento con Rebif hasta que se hayan curado. Los pacientes con una nica lesin pueden continuar
 el tratamiento, siempre que la necrosis no sea demasiado extensa.
- En los ensayos clínicos con Rebif, fue frecuente el aumento asintomático de las transaminasas
-hepáticas (especialmente la alanina aminotransferasa (ALT)) y el 1-3 % de los pacientes presentaron
+ En los ensayos clnicos con Rebif, fue frecuente el aumento asintomtico de las transaminasas
+hepticas (especialmente la alanina aminotransferasa (ALT)) y el 1-3 % de los pacientes presentaron
                                                    12
-elevación de dichas transaminasas por encima de 5 veces el límite superior de la normalidad (ULN).
-En ausencia de síntomas clínicos, deben controlarse los niveles de ALT antes de iniciar el tratamiento,
-al cabo de 1, 3 y 6 meses de tratamiento y luego periódicamente. Si la ALT aumenta más de 5 veces el
-ULN, debe considerarse una reducción de la dosis de Rebif, para volver a aumentarla gradualmente
-cuando se hayan normalizado los niveles enzimáticos. El tratamiento con Rebif debe iniciarse con
-precaución en pacientes con historia de hepatopatía significativa, evidencia clínica de hepatopatía
-activa, abuso de alcohol o ALT sérica elevada (>2,5 veces el ULN). El tratamiento con Rebif debe
-interrumpirse si aparece ictericia u otros síntomas clínicos de disfunción hepática (ver apartado 4.8).
- Rebif, como los otros interferones beta, tiene cierto potencial para causar daño hepático grave (ver apartado 4.8), incluyendo insuficiencia hepática aguda. El mecanismo de los casos raros de disfunción
-hepática sintomática no se conoce. No se han identificado factores de riesgo específicos.
- El empleo de interferones puede acompañarse de alteraciones analíticas. La incidencia global de las
-mismas es ligeramente superior con Rebif 44 que con Rebif 22 microgramos. Por tanto, además de las
-pruebas de laboratorio requeridas normalmente para controlar a los pacientes con esclerosis múltiple,
-tras el inicio del tratamiento con Rebif y en ausencia de síntomas clínicos, se recomienda realizar un
-control de las enzimas hepáticas y un recuento celular, fórmula leucocitaria y determinación de
-plaquetas a intervalos regulares (1, 3 y 6 meses) y luego periódicamente. Estas determinaciones deben
-ser más frecuentes cuando se inicie el tratamiento con Rebif 44 microgramos.
- Los pacientes tratados con Rebif pueden presentar ocasionalmente alteraciones en la función tiroidea
-de nuevo diagnóstico o un empeoramiento de las ya existentes. Se recomienda practicar pruebas de
-función tiroidea en situación basal y, si son anormales, cada 6-12 meses tras el comienzo del
-tratamiento. Si las pruebas basales son normales, no es necesario repetirlas de forma sistemática, pero
-deben realizarse si aparecen signos clínicos de disfunción tiroidea (ver apartado 4.8).
- Se deberá tener precaución y considerar una estrecha monitorización cuando se administre Interferón
-beta-1a en pacientes con insuficiencia renal o hepática graves y en pacientes con mielosupresión
+elevacin de dichas transaminasas por encima de 5 veces el lmite superior de la normalidad (ULN).
+En ausencia de sntomas clnicos, deben controlarse los niveles de ALT antes de iniciar el tratamiento,
+al cabo de 1, 3 y 6 meses de tratamiento y luego peridicamente. Si la ALT aumenta ms de 5 veces el
+ULN, debe considerarse una reduccin de la dosis de Rebif, para volver a aumentarla gradualmente
+cuando se hayan normalizado los niveles enzimticos. El tratamiento con Rebif debe iniciarse con
+precaucin en pacientes con historia de hepatopata significativa, evidencia clnica de hepatopata
+activa, abuso de alcohol o ALT srica elevada (>2,5 veces el ULN). El tratamiento con Rebif debe
+interrumpirse si aparece ictericia u otros sntomas clnicos de disfuncin heptica (ver apartado 4.8).
+ Rebif, como los otros interferones beta, tiene cierto potencial para causar dao heptico grave (ver apartado 4.8), incluyendo insuficiencia heptica aguda. El mecanismo de los casos raros de disfuncin
+heptica sintomtica no se conoce. No se han identificado factores de riesgo especficos.
+ El empleo de interferones puede acompaarse de alteraciones analticas. La incidencia global de las
+mismas es ligeramente superior con Rebif 44 que con Rebif 22 microgramos. Por tanto, adems de las
+pruebas de laboratorio requeridas normalmente para controlar a los pacientes con esclerosis mltiple,
+tras el inicio del tratamiento con Rebif y en ausencia de sntomas clnicos, se recomienda realizar un
+control de las enzimas hepticas y un recuento celular, frmula leucocitaria y determinacin de
+plaquetas a intervalos regulares (1, 3 y 6 meses) y luego peridicamente. Estas determinaciones deben
+ser ms frecuentes cuando se inicie el tratamiento con Rebif 44 microgramos.
+ Los pacientes tratados con Rebif pueden presentar ocasionalmente alteraciones en la funcin tiroidea
+de nuevo diagnstico o un empeoramiento de las ya existentes. Se recomienda practicar pruebas de
+funcin tiroidea en situacin basal y, si son anormales, cada 6-12 meses tras el comienzo del
+tratamiento. Si las pruebas basales son normales, no es necesario repetirlas de forma sistemtica, pero
+deben realizarse si aparecen signos clnicos de disfuncin tiroidea (ver apartado 4.8).
+ Se deber tener precaucin y considerar una estrecha monitorizacin cuando se administre Interfern
+beta-1a en pacientes con insuficiencia renal o heptica graves y en pacientes con mielosupresin
 grave.
-Pueden aparecer en el suero anticuerpos neutralizantes frente al Interferón beta-1a. La incidencia
-exacta de la formación de anticuerpos todavía no está clara. Los datos clínicos sugieren que, después
+Pueden aparecer en el suero anticuerpos neutralizantes frente al Interfern beta-1a. La incidencia
+exacta de la formacin de anticuerpos todava no est clara. Los datos clnicos sugieren que, despus
 de 24 a 48 meses de tratamiento con Rebif 44 microgramos, aproximadamente el 13-14 % de los
-pacientes presentan anticuerpos en suero frente al Interferón beta-1a, de forma persistente. La
-presencia de anticuerpos atenúa la respuesta farmacodinámica al Interferón beta-1a (beta-2
-microglobulina y neopterina). Aunque el significado clínico de la inducción de anticuerpos no se ha
-dilucidado totalmente, el desarrollo de anticuerpos neutralizantes se asocia a una reducción de la
-eficacia sobre los parámetros clínicos y de resonancia magnética. Si un paciente responde escasamente
-al tratamiento con Rebif, y tiene anticuerpos neutralizantes, el médico debe reevaluar el cociente
+pacientes presentan anticuerpos en suero frente al Interfern beta-1a, de forma persistente. La
+presencia de anticuerpos atena la respuesta farmacodinmica al Interfern beta-1a (beta-2
+microglobulina y neopterina). Aunque el significado clnico de la induccin de anticuerpos no se ha
+dilucidado totalmente, el desarrollo de anticuerpos neutralizantes se asocia a una reduccin de la
+eficacia sobre los parmetros clnicos y de resonancia magntica. Si un paciente responde escasamente
+al tratamiento con Rebif, y tiene anticuerpos neutralizantes, el mdico debe reevaluar el cociente
 beneficio/riesgo del tratamiento continuado con Rebif.
- El empleo de diversos análisis para detectar los anticuerpos en suero y las diferentes definiciones de
+ El empleo de diversos anlisis para detectar los anticuerpos en suero y las diferentes definiciones de
 ""anticuerpos positivos"", limitan la capacidad para comparar la antigenicidad entre distintos productos.
- Se dispone de escasos datos de eficacia y seguridad en pacientes con esclerosis múltiple sin capacidad
+ Se dispone de escasos datos de eficacia y seguridad en pacientes con esclerosis mltiple sin capacidad
 ambulatoria.
  Este medicamento contiene menos de 1 mmol (23 mg) de sodio por dosis, por lo que se considera
 esencialmente ""exento de sodio"".
- 4.5   Interacción con con otros medicamentos y otras formas de interacción
- No se han realizado estudios de interacción farmacológica con Rebif (Interferón beta-1a) en seres
+ 4.5   Interaccin con con otros medicamentos y otras formas de interaccin
+ No se han realizado estudios de interaccin farmacolgica con Rebif (Interfern beta-1a) en seres
 humanos.
- Se ha notificado que los interferones disminuyen la actividad de las enzimas hepáticas dependientes
-del citocromo P-450, en seres humanos y en animales. Debe tenerse precaución cuando se administre
+ Se ha notificado que los interferones disminuyen la actividad de las enzimas hepticas dependientes
+del citocromo P-450, en seres humanos y en animales. Debe tenerse precaucin cuando se administre
                                                     13
-Rebif asociado a medicamentos con un estrecho índice terapéutico y cuyo aclaramiento dependa en
-gran manera del sistema hepático del citocromo P-450, por ejemplo los antiepilépticos y algunas clases
+Rebif asociado a medicamentos con un estrecho ndice teraputico y cuyo aclaramiento dependa en
+gran manera del sistema heptico del citocromo P-450, por ejemplo los antiepilpticos y algunas clases
 de antidepresivos.
- No se ha estudiado sistemáticamente la interacción de Rebif con los corticoides o la hormona
-adrenocorticotropa o corticotropina (ACTH). Los ensayos clínicos indican que los pacientes con
-esclerosis múltiple pueden recibir Rebif y corticoides o ACTH durante los brotes.
+ No se ha estudiado sistemticamente la interaccin de Rebif con los corticoides o la hormona
+adrenocorticotropa o corticotropina (ACTH). Los ensayos clnicos indican que los pacientes con
+esclerosis mltiple pueden recibir Rebif y corticoides o ACTH durante los brotes.
  4.6   Embarazo y lactancia
  Embarazo
-Existe una información limitada sobre el uso de Rebif en el embarazo. Los datos disponibles indican
-que puede haber un incremento del riesgo de aborto espontáneo. Por tanto, durante el embarazo está
+Existe una informacin limitada sobre el uso de Rebif en el embarazo. Los datos disponibles indican
+que puede haber un incremento del riesgo de aborto espontneo. Por tanto, durante el embarazo est
 contraindicado el inicio del tratamiento (ver apartado 4.3)
- Las mujeres en edad fértil deben utilizar medidas anticonceptivas apropiadas. Se debe informar a la
-paciente que se quede embarazada o que esté planificando un embarazo mientras está en tratamiento
+ Las mujeres en edad frtil deben utilizar medidas anticonceptivas apropiadas. Se debe informar a la
+paciente que se quede embarazada o que est planificando un embarazo mientras est en tratamiento
 con Rebif de los riesgos potenciales y debe considerarse la posibilidad de interrumpir el tratamiento
 (ver apartado 5.3). En pacientes embarazadas que presentan una alta tasa de brotes antes de iniciar el
-tratamiento, el riesgo de la aparición de un brote grave tras la interrupción del tratamiento con Rebif
-debe tenerse en cuenta frente al posible riesgo de un aborto espontáneo.
- Se desconoce si Rebif se excreta en la leche humana, pero por la posibilidad de aparición de
+tratamiento, el riesgo de la aparicin de un brote grave tras la interrupcin del tratamiento con Rebif
+debe tenerse en cuenta frente al posible riesgo de un aborto espontneo.
+ Se desconoce si Rebif se excreta en la leche humana, pero por la posibilidad de aparicin de
 reacciones adversas graves en los lactantes se debe decidir si interrumpir la lactancia o el tratamiento
 con Rebif.
- 4.7   Efectos sobre la capacidad para conducir y utilizar máquinas
- Las reacciones adversas que afectan al sistema nervioso central, relacionadas con uso de interferón
-beta (p. ej. mareos), podrían influir sobre la capacidad del paciente para conducir u operar maquinaria
+ 4.7   Efectos sobre la capacidad para conducir y utilizar mquinas
+ Las reacciones adversas que afectan al sistema nervioso central, relacionadas con uso de interfern
+beta (p. ej. mareos), podran influir sobre la capacidad del paciente para conducir u operar maquinaria
 (ver apartado 4.8).
  4.8   Reacciones adversas
- a)    Descripción general
- La incidencia más alta de reacciones adversas asociadas a la terapia con Rebif está relacionada con el
-síndrome pseudogripal. Los síntomas pseudogripales tienden a ser más acusados al inicio de la terapia
+ a)    Descripcin general
+ La incidencia ms alta de reacciones adversas asociadas a la terapia con Rebif est relacionada con el
+sndrome pseudogripal. Los sntomas pseudogripales tienden a ser ms acusados al inicio de la terapia
 y disminuyen en frecuencia con el tratamiento continuado. Aproximadamente el 70% de los pacientes
-tratados con Rebif pueden presentar el típico síndrome pseudogripal durante los primeros seis meses
-tras iniciar el tratamiento. Aproximadamente el 30% de los pacientes también presentarán reacciones
-en la zona de inyección, principalmente inflamación leve o eritema. También son frecuentes los
-incrementos asintomáticos de los parámetros analíticos de función hepática y los descensos de los
+tratados con Rebif pueden presentar el tpico sndrome pseudogripal durante los primeros seis meses
+tras iniciar el tratamiento. Aproximadamente el 30% de los pacientes tambin presentarn reacciones
+en la zona de inyeccin, principalmente inflamacin leve o eritema. Tambin son frecuentes los
+incrementos asintomticos de los parmetros analticos de funcin heptica y los descensos de los
 leucocitos.
-La mayoría de las reacciones adversas observadas con IFN-beta-1a suelen ser leves y reversibles, y
-responden bien a la disminución de la dosis. En caso de presentar efectos adversos graves o
+La mayora de las reacciones adversas observadas con IFN-beta-1a suelen ser leves y reversibles, y
+responden bien a la disminucin de la dosis. En caso de presentar efectos adversos graves o
 persistentes, la dosis de Rebif puede disminuir o interrumpirse temporalmente, a juicio del facultativo.
- b)    Reacciones adversas según su frecuencia
- Las reacciones adversas descritas a continuación se clasifican según su frecuencia de aparición del
+ b)    Reacciones adversas segn su frecuencia
+ Las reacciones adversas descritas a continuacin se clasifican segn su frecuencia de aparicin del
 siguiente modo:
            Muy frecuentes               > 1/10
 Frecuentes                   > 1/100 , < 1/10
@@ -526,347 +526,347 @@ Raras                       > 1/10.000 , < 1/ 1.000
 Muy raras                   <1/10.000
  Las reacciones adversas se enumeran en orden decreciente de gravedad dentro de cada intervalo de
 frecuencia.
- Reacciones adversas identificadas en los ensayos clínicos:
- Los datos presentados se obtuvieron tras combinar los datos de varios ensayos clínicos en esclerosis
-múltiple (placebo=824 pacientes; Rebif 22 microgramos 3 veces por semana = 398 pacientes; Rebif 44
+ Reacciones adversas identificadas en los ensayos clnicos:
+ Los datos presentados se obtuvieron tras combinar los datos de varios ensayos clnicos en esclerosis
+mltiple (placebo=824 pacientes; Rebif 22 microgramos 3 veces por semana = 398 pacientes; Rebif 44
 microgramos tres veces por semana=727 pacientes) y muestran la frecuencia de reacciones adversas
 observadas a los seis meses (con valores superiores a las observadas con placebo).
-Las reacciones adversas se enumeran a continuación por frecuencia de aparición y según la
-clasificación MedDRA por órganos y sistemas.
-  Clasificación por     Muy frecuentes     Frecuentes          Poco frecuentes       Frecuencia
-Órganos y Sistemas    (1/10)             (1/100,             (1/1,000, <1/100)     Desconocida*
+Las reacciones adversas se enumeran a continuacin por frecuencia de aparicin y segn la
+clasificacin MedDRA por rganos y sistemas.
+  Clasificacin por     Muy frecuentes     Frecuentes          Poco frecuentes       Frecuencia
+rganos y Sistemas    (1/10)             (1/100,             (1/1,000, <1/100)     Desconocida*
 Infecciones e                                                Absceso en el         Infecciones en el
-infestaciones                                                punto de inyección    lugar de inyección
+infestaciones                                                punto de inyeccin    lugar de inyeccin
 Trastornos de la      Neutropenia,
 sangre y del          linfopenia,
-sistema linfático     leucopenia,
-Trastornos                                                   Disfunción tiroidea
+sistema linftico     leucopenia,
+Trastornos                                                   Disfuncin tiroidea
 endocrinos                                                   que a menudo se
-Trastornos                               Depresión,                                Intento de suicidio
-psiquiátricos                            insomnio
+Trastornos                               Depresin,                                Intento de suicidio
+psiquitricos                            insomnio
 Trastornos del        Cefalea                                                      Convulsiones
 sistema nervioso
 Trastornos                               Diarrea,
-gastrointestinales                       vómitos,
+gastrointestinales                       vmitos,
  Trastornos de la                           Prurito,                               Angioedema,
-piel y del tejido                          erupción,                              urticaria, eritema
-subcutáneo                                 erupción                               multiforme,
+piel y del tejido                          erupcin,                              urticaria, eritema
+subcutneo                                 erupcin                               multiforme,
 Trastornos                                 Mialgias,
-musculoesquelético                         artralgias
+musculoesqueltico                         artralgias
 s y del tejido
 conjuntivo
-Trastornos generales   Inflamación en      Dolor en la     Necrosis en la zona
-y alteraciones en el   la zona de          zona de         de inyección, masa
-lugar de               inyección,          inyección,      en la zona de
-administración         reacción en el      fatiga,         inyección
-Exploraciones          Elevación
-complementarias        asintómatica de
- *Reacciones adversas identificadas mediante farmacovigilancia después de la comercialización
+Trastornos generales   Inflamacin en      Dolor en la     Necrosis en la zona
+y alteraciones en el   la zona de          zona de         de inyeccin, masa
+lugar de               inyeccin,          inyeccin,      en la zona de
+administracin         reaccin en el      fatiga,         inyeccin
+Exploraciones          Elevacin
+complementarias        asintmatica de
+ *Reacciones adversas identificadas mediante farmacovigilancia despus de la comercializacin
 (frecuencia desconocida):
- c)    Información sobre reacciones adversas individuales graves y/o frecuentes
- Rebif, como los otros interferones beta, presenta cierto potencial para causar daño hepático grave. El
-mecanismo de los casos raros de disfunción hepática sintomática no se conoce. La mayoría de los
-casos de daño hepático grave se produjeron en los primeros seis meses de tratamiento. No se han
-identificado factores de riesgo específicos. El tratamiento con Rebif debe interrumpirse si aparece
-ictericia u otros síntomas clínicos de disfunción hepática (ver apartado 4.4).
- d)    Reacciones adversas aplicables a la clase farmacológica
- La administración de interferones se ha asociado a anorexia, vértigo, ansiedad, arritmias,
-vasodilatación y palpitaciones, menorragia y metrorragia.
-Puede producirse un aumento de la formación de autoanticuerpos durante el tratamiento con interferón
+ c)    Informacin sobre reacciones adversas individuales graves y/o frecuentes
+ Rebif, como los otros interferones beta, presenta cierto potencial para causar dao heptico grave. El
+mecanismo de los casos raros de disfuncin heptica sintomtica no se conoce. La mayora de los
+casos de dao heptico grave se produjeron en los primeros seis meses de tratamiento. No se han
+identificado factores de riesgo especficos. El tratamiento con Rebif debe interrumpirse si aparece
+ictericia u otros sntomas clnicos de disfuncin heptica (ver apartado 4.4).
+ d)    Reacciones adversas aplicables a la clase farmacolgica
+ La administracin de interferones se ha asociado a anorexia, vrtigo, ansiedad, arritmias,
+vasodilatacin y palpitaciones, menorragia y metrorragia.
+Puede producirse un aumento de la formacin de autoanticuerpos durante el tratamiento con interfern
 beta.
  4.9   Sobredosis
- En caso de sobredosis, se debe hospitalizar a los pacientes para observación e instaurar el tratamiento
+ En caso de sobredosis, se debe hospitalizar a los pacientes para observacin e instaurar el tratamiento
 de soporte adecuado.
                                                      16
 "
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	5.1   Propiedades farmacodinámicas
- Grupo farmacoterapéutico: Interferon beta-1a, código ATC: L03 AB07
- Los interferones (IFNs) son un grupo de glicoproteínas endógenas, dotadas de propiedades
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	5.1   Propiedades farmacodinmicas
+ Grupo farmacoteraputico: Interferon beta-1a, cdigo ATC: L03 AB07
+ Los interferones (IFNs) son un grupo de glicoprotenas endgenas, dotadas de propiedades
 inmunomoduladoras, antivirales y antiproliferativas.
- Rebif (Interferón beta-1a) está constituido por la secuencia original de aminoácidos del interferón beta
-humano natural. Se produce en células de mamífero (Ovario de Hámster Chino), por lo que está
-glicosilado, como la proteína natural.
- El mecanismo de acción preciso de Rebif en la esclerosis múltiple todavía se está investigando.
- Se ha evaluado la seguridad y eficacia de Rebif en pacientes con esclerosis múltiple recidivante-
+ Rebif (Interfern beta-1a) est constituido por la secuencia original de aminocidos del interfern beta
+humano natural. Se produce en clulas de mamfero (Ovario de Hmster Chino), por lo que est
+glicosilado, como la protena natural.
+ El mecanismo de accin preciso de Rebif en la esclerosis mltiple todava se est investigando.
+ Se ha evaluado la seguridad y eficacia de Rebif en pacientes con esclerosis mltiple recidivante-
 remitente, a dosis comprendidas entre 11 y 44 microgramos (3-12 millones de UI), administradas por
-vía subcutánea, tres veces por emana. Se ha demostrado que, a la dosis autorizada, Rebif 44
-microgramos disminuye la incidencia (aproximadamente un 30% en 2 años) y la gravedad de los
-brotes clínicos en pacientes con al menos 2 brotes en los dos años previos y con una escala de
-discapacidad ampliada de Kurtzke (EDSS) de 0 ­ 5,0 al inicio. La proporción de pacientes con
-progresión de la incapacidad, definida por un incremento de al menos un punto en la EDSS,
-confirmado tres meses más tarde, se redujo desde el 39% (placebo) hasta el 27% (Rebif 44
-microgramos). A lo largo de 4 años, la reducción en la tasa media de brotes fue del 22% en los
+va subcutnea, tres veces por emana. Se ha demostrado que, a la dosis autorizada, Rebif 44
+microgramos disminuye la incidencia (aproximadamente un 30% en 2 aos) y la gravedad de los
+brotes clnicos en pacientes con al menos 2 brotes en los dos aos previos y con una escala de
+discapacidad ampliada de Kurtzke (EDSS) de 0  5,0 al inicio. La proporcin de pacientes con
+progresin de la incapacidad, definida por un incremento de al menos un punto en la EDSS,
+confirmado tres meses ms tarde, se redujo desde el 39% (placebo) hasta el 27% (Rebif 44
+microgramos). A lo largo de 4 aos, la reduccin en la tasa media de brotes fue del 22% en los
 pacientes tratados con Rebif 22 microgramos y del 29% en los pacientes tratados con Rebif 44
-microgramos, por comparación con un grupo de pacientes tratados con placebo durante 2 años y
-posteriormente con Rebif 22 ó Rebif 44 microgramos durante otros 2 años.
- En un estudio a 3 años en pacientes con esclerosis múltiple secundaria progresiva (EDSS 3 ­ 6,5) con
-evidencia de progresión clínica en los dos años previos y sin brotes en las 8 semanas anteriores, Rebif
-no tuvo efecto significativo sobre la progresión de la incapacidad, pero redujo la tasa de brotes un 30%
-aproximadamente. Al dividir la población de pacientes en 2 subgrupos (según hubieran presentado
-brotes o no en los 2 años previos a la entrada en el estudio), no se observó efecto sobre la incapacidad
-en los pacientes sin brotes; sin embargo, en aquéllos que habían tenido brotes, la proporción de
-pacientes con progresión de la incapacidad al final del estudio se redujo desde un 70% (placebo) hasta
+microgramos, por comparacin con un grupo de pacientes tratados con placebo durante 2 aos y
+posteriormente con Rebif 22  Rebif 44 microgramos durante otros 2 aos.
+ En un estudio a 3 aos en pacientes con esclerosis mltiple secundaria progresiva (EDSS 3  6,5) con
+evidencia de progresin clnica en los dos aos previos y sin brotes en las 8 semanas anteriores, Rebif
+no tuvo efecto significativo sobre la progresin de la incapacidad, pero redujo la tasa de brotes un 30%
+aproximadamente. Al dividir la poblacin de pacientes en 2 subgrupos (segn hubieran presentado
+brotes o no en los 2 aos previos a la entrada en el estudio), no se observ efecto sobre la incapacidad
+en los pacientes sin brotes; sin embargo, en aqullos que haban tenido brotes, la proporcin de
+pacientes con progresin de la incapacidad al final del estudio se redujo desde un 70% (placebo) hasta
 un 57% (datos combinados para Rebif 22 microgramos y 44 microgramos). Estos resultados obtenidos
 en un subgrupo de pacientes a posteriori deben interpretarse con cautela.
- Rebif no se ha investigado todavía en pacientes con esclerosis múltiple primaria progresiva y no debe
+ Rebif no se ha investigado todava en pacientes con esclerosis mltiple primaria progresiva y no debe
 utilizarse en dichos pacientes.
- 5.2   Propiedades farmacocinéticas
- Tras la administración intravenosa en voluntarios sanos, el Interferón beta-1a muestra un pronunciado
-descenso multi-exponencial, y los niveles séricos son proporcionales a la dosis. La semivida de
-distribución es del orden de minutos y la semivida de eliminación es de varias horas, con la posible
-existencia de un compartimento profundo. Cuando se administra por vía subcutánea o intramuscular,
-los niveles séricos de interferón beta permanecen bajos, pero siguen siendo detectables hasta 12 -24
-horas post-inyección. La administración subcutánea o intramuscular de Rebif produce una exposición
-equivalente al interferón beta. Tras una dosis única de 60 microgramos, la concentración máxima,
+ 5.2   Propiedades farmacocinticas
+ Tras la administracin intravenosa en voluntarios sanos, el Interfern beta-1a muestra un pronunciado
+descenso multi-exponencial, y los niveles sricos son proporcionales a la dosis. La semivida de
+distribucin es del orden de minutos y la semivida de eliminacin es de varias horas, con la posible
+existencia de un compartimento profundo. Cuando se administra por va subcutnea o intramuscular,
+los niveles sricos de interfern beta permanecen bajos, pero siguen siendo detectables hasta 12 -24
+horas post-inyeccin. La administracin subcutnea o intramuscular de Rebif produce una exposicin
+equivalente al interfern beta. Tras una dosis nica de 60 microgramos, la concentracin mxima,
 determinada por inmunoensayo, es de alrededor de 6-10 UI/ml, y se alcanza, como promedio, unas 3
-horas después de la inyección. Tras la administración subcutánea de la misma dosis, repetida cada 48
-horas hasta un total de 4 dosis, se produce una acumulación moderada (aproximadamente 2,5 veces
+horas despus de la inyeccin. Tras la administracin subcutnea de la misma dosis, repetida cada 48
+horas hasta un total de 4 dosis, se produce una acumulacin moderada (aproximadamente 2,5 veces
 para el AUC).
- La administración de Rebif se asocia a cambios farmacodinámicos pronunciados, independientemente
-de la vía utilizada. Tras una dosis única, la actividad intracelular y sérica de la 2-5A sintetasa y las
+ La administracin de Rebif se asocia a cambios farmacodinmicos pronunciados, independientemente
+de la va utilizada. Tras una dosis nica, la actividad intracelular y srica de la 2-5A sintetasa y las
                                                     17
-concentraciones séricas de beta-2 microglobulina y neopterina aumentan en las primeras 24 horas, y
-comienzan a descender a los 2 días. La administración intramuscular y subcutánea da lugar a una
-respuesta totalmente superponible. Tras la administración subcutánea repetida cada 48 horas, hasta un
-total de 4 dosis, estas respuestas biológicas permanecen elevadas, sin signos de tolerancia.
- El Interferón beta-1a se metaboliza y excreta principalmente por el hígado y los riñones.
- 5.3   Datos preclínicos sobre seguridad
- Los datos de los estudios no clínicos no muestran riesgos especiales para los seres humanos según los
-estudios convencionales de farmacología de seguridad, toxicidad a dosis repetidas y genotoxicidad.
- No se han realizado estudios de carcinogénesis con Rebif.
- Un estudio de toxicidad embrio-fetal en monos no mostró ninguna evidencia de trastornos de la
-reproducción. Según las observaciones realizadas con otros interferones alfa y beta, no puede
-descartarse un aumento del riesgo de aborto. No se dispone de información sobre los efectos del
-Interferón beta-1a sobre la fertilidad masculina.
+concentraciones sricas de beta-2 microglobulina y neopterina aumentan en las primeras 24 horas, y
+comienzan a descender a los 2 das. La administracin intramuscular y subcutnea da lugar a una
+respuesta totalmente superponible. Tras la administracin subcutnea repetida cada 48 horas, hasta un
+total de 4 dosis, estas respuestas biolgicas permanecen elevadas, sin signos de tolerancia.
+ El Interfern beta-1a se metaboliza y excreta principalmente por el hgado y los riones.
+ 5.3   Datos preclnicos sobre seguridad
+ Los datos de los estudios no clnicos no muestran riesgos especiales para los seres humanos segn los
+estudios convencionales de farmacologa de seguridad, toxicidad a dosis repetidas y genotoxicidad.
+ No se han realizado estudios de carcinognesis con Rebif.
+ Un estudio de toxicidad embrio-fetal en monos no mostr ninguna evidencia de trastornos de la
+reproduccin. Segn las observaciones realizadas con otros interferones alfa y beta, no puede
+descartarse un aumento del riesgo de aborto. No se dispone de informacin sobre los efectos del
+Interfern beta-1a sobre la fertilidad masculina.
  
-6.    DATOS FARMACÉUTICOS
+6.    DATOS FARMACUTICOS
 	6.1   Lista de excipientes
  Manitol
-Poloxámero 188
+Poloxmero 188
 L-metionina
-Alcohol bencílico
-Acetato sódico
-Ácido acético
-Hidróxido sódico
+Alcohol benclico
+Acetato sdico
+cido actico
+Hidrxido sdico
 Agua para preparaciones inyectables.
  6.2   Incompatibilidades
  No procede.
- 6.3   Período de validez
+ 6.3   Perodo de validez
  18 meses.
- 6.4   Precauciones especiales de conservación
- Conservar en nevera (entre 2ºC y 8ºC).. No congelar. Conservar en el embalaje original para
+ 6.4   Precauciones especiales de conservacin
+ Conservar en nevera (entre 2C y 8C).. No congelar. Conservar en el embalaje original para
 protegerlo de la luz.
  6.5   Naturaleza y contenido del envase
  Jeringa de vidrio tipo 1, de 1 ml de capacidad con aguja de acero inoxidable que contiene 0,5 ml de
-solución.
-Rebif 44 microgramos se presenta en envases con 1, 3 ó 12 jeringas Puede que solamente estén
-comercializados algunos tamaños de envases.
- 6.6   Precauciones especiales de eliminación y otras manipulaciones
- La solución inyectable en jeringas precargadas está lista para su uso. También puede administrarse con
+solucin.
+Rebif 44 microgramos se presenta en envases con 1, 3  12 jeringas Puede que solamente estn
+comercializados algunos tamaos de envases.
+ 6.6   Precauciones especiales de eliminacin y otras manipulaciones
+ La solucin inyectable en jeringas precargadas est lista para su uso. Tambin puede administrarse con
 un autoinyector adecuado.
                                                    18
-Para un solo uso. Sólo deben utilizarse soluciones de transparentes a opalescentes, sin partículas y sin
+Para un solo uso. Slo deben utilizarse soluciones de transparentes a opalescentes, sin partculas y sin
 signos visibles de deterioro.
- La eliminación del medicamento no utilizado y de todos los materiales que hayan estado en contacto
-con él, se realizará de acuerdo con la normativa local.
+ La eliminacin del medicamento no utilizado y de todos los materiales que hayan estado en contacto
+con l, se realizar de acuerdo con la normativa local.
  
-7.    TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
+7.    TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
 	Serono Europe Limited
 56, Marsh Wall
 Londres E14 9TP
 Reino Unido
  
-8.    NÚMEROS DE AUTORIZACIÓN DE COMERCIALIZACIÓN
+8.    NMEROS DE AUTORIZACIN DE COMERCIALIZACIN
 	EU/1/98/063/004
 EU/1/98/063/005
 EU/1/98/063/006
- 9.    FECHA DE LA PRIMERA AUTORIZACIÓN/ RENOVACIÓN DE LA
-AUTORIZACIÓN
- Fecha de la primera autorización: 4 de Mayo de 1998
-Fecha de la primera revalidación: 4 Mayo 2003
-Fecha de la última revalidación:
- 10. FECHA DE LA REVISIÓN DEL TEXTO
+ 9.    FECHA DE LA PRIMERA AUTORIZACIN/ RENOVACIN DE LA
+AUTORIZACIN
+ Fecha de la primera autorizacin: 4 de Mayo de 1998
+Fecha de la primera revalidacin: 4 Mayo 2003
+Fecha de la ltima revalidacin:
+ 10. FECHA DE LA REVISIN DEL TEXTO
  
 1.    NOMBRE DEL MEDICAMENTO
-	Rebif 8,8 microgramos solución inyectable
-Rebif 22 microgramos solución inyectable
+	Rebif 8,8 microgramos solucin inyectable
+Rebif 22 microgramos solucin inyectable
  
-2.    COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
-	Cada jeringa precargada (0,2 ml) contiene 8,8 microgramos (2,4 millones de UI*) de Interferón beta-
+2.    COMPOSICIN CUALITATIVA Y CUANTITATIVA
+	Cada jeringa precargada (0,2 ml) contiene 8,8 microgramos (2,4 millones de UI*) de Interfern beta-
 1a **.
- * La potencia (UI) se determina utilizando el bioensayo citopático (CPE) frente a un estándar interno
-de IFN beta-1a, que se referencia frente al estándar internacional del NIH (GB-23-902-531).
-**producido por tecnología del ADN recombinante en células de ovario de hámster chino (CHO-K1).
- Excipientes: 1,0 mg de alcohol bencílico y tampón acetato sódico 0,01M.
- Para consultar la lista completa de excipientes, ver sección 6.1.
- Cada jeringa precargada (0,5 ml) contiene 22 microgramos (6 millones de UI*) de Interferón beta-
+ * La potencia (UI) se determina utilizando el bioensayo citoptico (CPE) frente a un estndar interno
+de IFN beta-1a, que se referencia frente al estndar internacional del NIH (GB-23-902-531).
+**producido por tecnologa del ADN recombinante en clulas de ovario de hmster chino (CHO-K1).
+ Excipientes: 1,0 mg de alcohol benclico y tampn acetato sdico 0,01M.
+ Para consultar la lista completa de excipientes, ver seccin 6.1.
+ Cada jeringa precargada (0,5 ml) contiene 22 microgramos (6 millones de UI*) de Interfern beta-
 1a**.
- * valorado mediante el bioensayo del efecto citopático (CPE) frente al patrón interno de IFN beta-1a,
-que está calibrado frente al patrón internacional del NIH (GB-23-902-531).
-**producido por tecnología del ADN recombinante en células de ovario de hámster chino (CHO-K1).
- Excipientes: 2,5 mg de alcohol bencílico y tampón acetato sódico 0,01M.
- Para consultar la lista completa de excipientes, ver sección 6.1.
+ * valorado mediante el bioensayo del efecto citoptico (CPE) frente al patrn interno de IFN beta-1a,
+que est calibrado frente al patrn internacional del NIH (GB-23-902-531).
+**producido por tecnologa del ADN recombinante en clulas de ovario de hmster chino (CHO-K1).
+ Excipientes: 2,5 mg de alcohol benclico y tampn acetato sdico 0,01M.
+ Para consultar la lista completa de excipientes, ver seccin 6.1.
  
-3.    FORMA FARMACÉUTICA
-	Solución inyectable.
-Solución clara a opalescente, con un pH de 3,5 a 4,5 y una osmolaridad de 250 mOsm/l a 450 mOsm/l.
+3.    FORMA FARMACUTICA
+	Solucin inyectable.
+Solucin clara a opalescente, con un pH de 3,5 a 4,5 y una osmolaridad de 250 mOsm/l a 450 mOsm/l.
  
-4.    DATOS CLÍNICOS
-	"4.1   Indicaciones terapéuticas
- Rebif está indicado para el tratamiento de los pacientes que presentan esclerosis múltiple en brotes.
-En los ensayos clínicos, esto se caracterizó por la aparición de dos o más brotes en los dos años
+4.    DATOS CLNICOS
+	"4.1   Indicaciones teraputicas
+ Rebif est indicado para el tratamiento de los pacientes que presentan esclerosis mltiple en brotes.
+En los ensayos clnicos, esto se caracteriz por la aparicin de dos o ms brotes en los dos aos
 previos (ver apartado 5.1).
- No se ha demostrado su eficacia en aquellos pacientes que presentan esclerosis múltiple secundaria
+ No se ha demostrado su eficacia en aquellos pacientes que presentan esclerosis mltiple secundaria
 progresiva que dejen de presentar actividad de brotes (ver apartado 5.1).
- 4.2   Posología y forma de administración
- El tratamiento debe instaurarse bajo la supervisión de un médico con experiencia en el tratamiento de
+ 4.2   Posologa y forma de administracin
+ El tratamiento debe instaurarse bajo la supervisin de un mdico con experiencia en el tratamiento de
 la enfermedad.
- Rebif está disponible en tres concentraciones: 8,8 microgramos, 22 microgramos y 44 microgramos.
+ Rebif est disponible en tres concentraciones: 8,8 microgramos, 22 microgramos y 44 microgramos.
  Cuando se inicia por primera vez el tratamiento con Rebif, para lograr que aparezca la taquifilaxia y
-que así disminuyan las reacciones adversas, se recomienda administrar 8,8 microgramos por inyección
+que as disminuyan las reacciones adversas, se recomienda administrar 8,8 microgramos por inyeccin
                                                      20
-subcutánea tres veces por semana durante las primeras 2 semanas de tratamiento. A partir de entonces,
-administrar 22 microgramos por inyección subcutánea tres veces por semana en las semanas 3 y 4, y
-administrar el total de la concentración de 44 microgramos desde la quinta semana en adelante.
- Niños y adolescentes
-No se han llevado a cabo ensayos clínicos formales ni estudios farmacocinéticos en niños ni
+subcutnea tres veces por semana durante las primeras 2 semanas de tratamiento. A partir de entonces,
+administrar 22 microgramos por inyeccin subcutnea tres veces por semana en las semanas 3 y 4, y
+administrar el total de la concentracin de 44 microgramos desde la quinta semana en adelante.
+ Nios y adolescentes
+No se han llevado a cabo ensayos clnicos formales ni estudios farmacocinticos en nios ni
 adolescentes. Sin embargo, los datos publicados limitados sugieren que el perfil de seguridad en
-adolescentes de 12 a 16 años tratados con Rebif 22 microgramos, por vía subcutánea, tres veces por
-semana, es similar al observado en adultos. Se dispone de una información limitada sobre el uso de
-Rebif en niños menores de 12 años y, por lo tanto, Rebif no debe utilizarse en esta población.
- Antes de la inyección y durante 24 horas después de cada inyección, se recomienda la administración
-de un analgésico antipirético para reducir los síntomas pseudogripales asociados con la administración
+adolescentes de 12 a 16 aos tratados con Rebif 22 microgramos, por va subcutnea, tres veces por
+semana, es similar al observado en adultos. Se dispone de una informacin limitada sobre el uso de
+Rebif en nios menores de 12 aos y, por lo tanto, Rebif no debe utilizarse en esta poblacin.
+ Antes de la inyeccin y durante 24 horas despus de cada inyeccin, se recomienda la administracin
+de un analgsico antipirtico para reducir los sntomas pseudogripales asociados con la administracin
 de Rebif.
  Actualmente, se desconoce el tiempo durante el cual se debe tratar a los pacientes. La seguridad y
-eficacia de Rebif no se han demostrado durante el período posterior a 4 años de tratamiento. Se
-recomienda evaluar a los pacientes al menos cada 2 años en el periodo de los 4 años siguientes al
-comienzo del tratamiento con Rebif y que el médico decida entonces de forma individualizada si
-conviene prolongar el tratamiento durante más tiempo.
+eficacia de Rebif no se han demostrado durante el perodo posterior a 4 aos de tratamiento. Se
+recomienda evaluar a los pacientes al menos cada 2 aos en el periodo de los 4 aos siguientes al
+comienzo del tratamiento con Rebif y que el mdico decida entonces de forma individualizada si
+conviene prolongar el tratamiento durante ms tiempo.
  4.3   Contraindicaciones
- ·     Inicio del tratamiento en el embarazo (ver apartado 4.6).
-·     Pacientes que presentan hipersensibilidad conocida al interferón beta natural o recombinante o a
+      Inicio del tratamiento en el embarazo (ver apartado 4.6).
+     Pacientes que presentan hipersensibilidad conocida al interfern beta natural o recombinante o a
 alguno de los excipientes.
-·     Pacientes que presentan depresión grave activa y/o ideación suicida (ver apartado 4.5 y 4.8).
+     Pacientes que presentan depresin grave activa y/o ideacin suicida (ver apartado 4.5 y 4.8).
  4.4   Advertencias y precauciones especiales de empleo
- Se debe informar a los pacientes de las reacciones adversas más frecuentes asociadas a la
-administración de interferón beta, incluyendo los síntomas del síndrome pseudogripal (ver apartado
-4.8). Estos síntomas tienden a ser más intensos al comenzar el tratamiento, y disminuyen en frecuencia
+ Se debe informar a los pacientes de las reacciones adversas ms frecuentes asociadas a la
+administracin de interfern beta, incluyendo los sntomas del sndrome pseudogripal (ver apartado
+4.8). Estos sntomas tienden a ser ms intensos al comenzar el tratamiento, y disminuyen en frecuencia
 y gravedad con el tratamiento continuado.
- Rebif debe administrarse con precaución en pacientes que presentan trastornos depresivos previos o
-activos, en particular en quellos con antecedentes de ideación suicida (ver apartado 4.3). Se sabe que
-existe una mayor frecuencia de depresión e ideación suicida en la población con esclerosis múltiple y
-en asociación con el uso de interferón. Se debe aconsejar a los pacientes tratados con Rebif que
-notifiquen inmediatamente a su médico cualquier síntoma de depresión y/o ideación suicida. Los
-pacientes que presenten depresión deben controlarse estrechamente durante el tratamiento con Rebif y
+ Rebif debe administrarse con precaucin en pacientes que presentan trastornos depresivos previos o
+activos, en particular en quellos con antecedentes de ideacin suicida (ver apartado 4.3). Se sabe que
+existe una mayor frecuencia de depresin e ideacin suicida en la poblacin con esclerosis mltiple y
+en asociacin con el uso de interfern. Se debe aconsejar a los pacientes tratados con Rebif que
+notifiquen inmediatamente a su mdico cualquier sntoma de depresin y/o ideacin suicida. Los
+pacientes que presenten depresin deben controlarse estrechamente durante el tratamiento con Rebif y
 tratarse de forma adecuada. Debe considerarse la posibilidad de interrumpir el tratamiento con Rebif
 (ver secciones 4.3 y 4.8).
- Rebif debe administrarse con precaución en pacientes con historia previa de crisis epilépticas, en
-aquellos que reciben tratamiento con antiepilépticos, en especial si su epilepsia no está
-convenientemente controlada con antiepilépticos (ver secciones 4.5 y 4.8).
- Los pacientes que presentan cardiopatías, tales como angina, insuficiencia cardíaca congestiva o
-arritmias, deben vigilarse estrechamente para descartar un empeoramiento de su situación clínica al
-inicio del tratamiento con Interferón beta-1a. Los síntomas del síndrome pseudogripal asociados al
-tratamiento con Interferón beta-1a pueden alterar a los pacientes que presenan cardiopatías.
- En algunos pacientes que utilizan Rebif se ha notificado necrosis en la zona de inyección (ver apartado
-4.8). Para minimizar el riesgo de necrosis en la zona de inyección se debe recomendar a los pacientes
+ Rebif debe administrarse con precaucin en pacientes con historia previa de crisis epilpticas, en
+aquellos que reciben tratamiento con antiepilpticos, en especial si su epilepsia no est
+convenientemente controlada con antiepilpticos (ver secciones 4.5 y 4.8).
+ Los pacientes que presentan cardiopatas, tales como angina, insuficiencia cardaca congestiva o
+arritmias, deben vigilarse estrechamente para descartar un empeoramiento de su situacin clnica al
+inicio del tratamiento con Interfern beta-1a. Los sntomas del sndrome pseudogripal asociados al
+tratamiento con Interfern beta-1a pueden alterar a los pacientes que presenan cardiopatas.
+ En algunos pacientes que utilizan Rebif se ha notificado necrosis en la zona de inyeccin (ver apartado
+4.8). Para minimizar el riesgo de necrosis en la zona de inyeccin se debe recomendar a los pacientes
 que:
                                                     21
-·     utilicen una técnica de inyección aséptica.
-·     alternen las zonas de inyección cada vez que se inyecten.
- Se debe revisar periódicamente el procedimiento de auto-administración por el propio paciente,
-especialmente si se han producido reacciones en el lugar de inyección.
-Si el paciente presenta cualquier rotura de la piel, que pueda estar asociada a hinchazón o drenaje de
-líquido desde la zona de inyección, se le debe recomendar que consulte a su médico antes de continuar
-con las inyecciones de Rebif. Si los pacientes presentan múltiples lesiones, se debe suspender el
-tratamiento con Rebif hasta que se hayan curado. Los pacientes con una única lesión pueden continuar
+     utilicen una tcnica de inyeccin asptica.
+     alternen las zonas de inyeccin cada vez que se inyecten.
+ Se debe revisar peridicamente el procedimiento de auto-administracin por el propio paciente,
+especialmente si se han producido reacciones en el lugar de inyeccin.
+Si el paciente presenta cualquier rotura de la piel, que pueda estar asociada a hinchazn o drenaje de
+lquido desde la zona de inyeccin, se le debe recomendar que consulte a su mdico antes de continuar
+con las inyecciones de Rebif. Si los pacientes presentan mltiples lesiones, se debe suspender el
+tratamiento con Rebif hasta que se hayan curado. Los pacientes con una nica lesin pueden continuar
 el tratamiento, siempre que la necrosis no sea demasiado extensa.
- En los ensayos clínicos con Rebif, fue frecuente el aumento asintomático de las transaminasas
-hepáticas (especialmente la alanina aminotransferasa (ALT)) y el 1-3 % de los pacientes presentaron
-elevación de dichas transaminasas por encima de 5 veces el límite superior de la normalidad (ULN).
-En ausencia de síntomas clínicos, deben controlarse los niveles de ALT antes de iniciar el tratamiento,
-al cabo de 1, 3 y 6 meses de tratamiento y luego periódicamente. Si la ALT aumenta más de 5 veces el
-ULN, debe considerarse una reducción de la dosis de Rebif, para volver a aumentarla gradualmente
-cuando se hayan normalizado los niveles enzimáticos. El tratamiento con Rebif debe iniciarse con
-precaución en pacientes con historia de hepatopatía significativa, evidencia clínica de hepatopatía
-activa, abuso de alcohol o ALT sérica elevada (>2,5 veces el ULN). El tratamiento con Rebif debe
-interrumpirse si aparece ictericia u otros síntomas clínicos de disfunción hepática (ver apartado 4.8).
- Rebif, como los otros interferones beta, tiene cierto potencial para causar daño hepático grave (ver apartado 4.8), incluyendo insuficiencia hepática aguda. El mecanismo de los casos raros de disfunción
-hepática sintomática no se conoce. No se han identificado factores de riesgo específicos.
- El empleo de interferones puede acompañarse de alteraciones analíticas. Por tanto, además de las
-pruebas de laboratorio requeridas normalmente para controlar a los pacientes con esclerosis múltiple,
-tras el inicio del tratamiento con Rebif y en ausencia de síntomas clínicos, se recomienda realizar un
-control de las enzimas hepáticas y un recuento celular, fórmula leucocitaria y determinación de
-plaquetas a intervalos regulares (1, 3 y 6 meses) y luego periódicamente.
- Los pacientes tratados con Rebif pueden presentar ocasionalmente alteraciones en la función tiroidea
-de nuevo diagnóstico o un empeoramiento de las ya existentes. Se recomienda practicar pruebas de
-función tiroidea en situación basal y, si son anormales, cada 6-12 meses tras el comienzo del
-tratamiento. Si las pruebas basales son normales, no es necesario repetirlas de forma sistemática, pero
-deben realizarse si aparecen signos clínicos de disfunción tiroidea (ver apartado 4.8).
- Se deberá tener precaución y considerar una estrecha monitorización cuando se administre Interferón
-beta-1a en pacientes con insuficiencia renal o hepática graves y en pacientes con mielosupresión
+ En los ensayos clnicos con Rebif, fue frecuente el aumento asintomtico de las transaminasas
+hepticas (especialmente la alanina aminotransferasa (ALT)) y el 1-3 % de los pacientes presentaron
+elevacin de dichas transaminasas por encima de 5 veces el lmite superior de la normalidad (ULN).
+En ausencia de sntomas clnicos, deben controlarse los niveles de ALT antes de iniciar el tratamiento,
+al cabo de 1, 3 y 6 meses de tratamiento y luego peridicamente. Si la ALT aumenta ms de 5 veces el
+ULN, debe considerarse una reduccin de la dosis de Rebif, para volver a aumentarla gradualmente
+cuando se hayan normalizado los niveles enzimticos. El tratamiento con Rebif debe iniciarse con
+precaucin en pacientes con historia de hepatopata significativa, evidencia clnica de hepatopata
+activa, abuso de alcohol o ALT srica elevada (>2,5 veces el ULN). El tratamiento con Rebif debe
+interrumpirse si aparece ictericia u otros sntomas clnicos de disfuncin heptica (ver apartado 4.8).
+ Rebif, como los otros interferones beta, tiene cierto potencial para causar dao heptico grave (ver apartado 4.8), incluyendo insuficiencia heptica aguda. El mecanismo de los casos raros de disfuncin
+heptica sintomtica no se conoce. No se han identificado factores de riesgo especficos.
+ El empleo de interferones puede acompaarse de alteraciones analticas. Por tanto, adems de las
+pruebas de laboratorio requeridas normalmente para controlar a los pacientes con esclerosis mltiple,
+tras el inicio del tratamiento con Rebif y en ausencia de sntomas clnicos, se recomienda realizar un
+control de las enzimas hepticas y un recuento celular, frmula leucocitaria y determinacin de
+plaquetas a intervalos regulares (1, 3 y 6 meses) y luego peridicamente.
+ Los pacientes tratados con Rebif pueden presentar ocasionalmente alteraciones en la funcin tiroidea
+de nuevo diagnstico o un empeoramiento de las ya existentes. Se recomienda practicar pruebas de
+funcin tiroidea en situacin basal y, si son anormales, cada 6-12 meses tras el comienzo del
+tratamiento. Si las pruebas basales son normales, no es necesario repetirlas de forma sistemtica, pero
+deben realizarse si aparecen signos clnicos de disfuncin tiroidea (ver apartado 4.8).
+ Se deber tener precaucin y considerar una estrecha monitorizacin cuando se administre Interfern
+beta-1a en pacientes con insuficiencia renal o heptica graves y en pacientes con mielosupresin
 grave.
- Pueden aparecer en el suero anticuerpos neutralizantes frente al Interferón beta-1a. La incidencia
-exacta de la formación de anticuerpos todavía no está clara. Los datos clínicos sugieren que, después
+ Pueden aparecer en el suero anticuerpos neutralizantes frente al Interfern beta-1a. La incidencia
+exacta de la formacin de anticuerpos todava no est clara. Los datos clnicos sugieren que, despus
 de 24 a 48 meses de tratatamiento con Rebif 22 microgramos, aproximadamente el 24% de los
-pacientes presentan anticuerpos en suero frente al Interferón beta-1a, de forma persistente. La
-presencia de anticuerpos atenúa la respuesta farmacodinámica al Interferón beta-1a (beta-2
-microglobulina y neopterina). Aunque el significado clínico de la inducción de anticuerpos no se ha
-dilucidado totalmente, el desarrollo de anticuerpos neutralizantes se asocia a una reducción de la
-eficacia sobre los parámetros clínicos y de resonancia magnética. Si un paciente responde escasamente
-al tratamiento con Rebif, y tiene anticuerpos neutralizantes, el médico debe reevaluar el cociente
+pacientes presentan anticuerpos en suero frente al Interfern beta-1a, de forma persistente. La
+presencia de anticuerpos atena la respuesta farmacodinmica al Interfern beta-1a (beta-2
+microglobulina y neopterina). Aunque el significado clnico de la induccin de anticuerpos no se ha
+dilucidado totalmente, el desarrollo de anticuerpos neutralizantes se asocia a una reduccin de la
+eficacia sobre los parmetros clnicos y de resonancia magntica. Si un paciente responde escasamente
+al tratamiento con Rebif, y tiene anticuerpos neutralizantes, el mdico debe reevaluar el cociente
 beneficio/riesgo del tratamiento continuado con Rebif.
- El empleo de diversos análisis para detectar los anticuerpos en suero y las diferentes definiciones de
+ El empleo de diversos anlisis para detectar los anticuerpos en suero y las diferentes definiciones de
 ""anticuerpos positivos"", limitan la capacidad para comparar la antigenicidad entre distintos productos.
                                                     22
-Se dispone de escasos datos de eficacia y seguridad en pacientes con esclerosis múltiple sin capacidad
+Se dispone de escasos datos de eficacia y seguridad en pacientes con esclerosis mltiple sin capacidad
 ambulatoria.
  Este medicamento contiene menos de 1 mmol (23 mg) de sodio por dosis, por lo que se considera
 esencialmente ""exento de sodio"".
- 4.5   Interacción con con otros medicamentos y otras formas de interacción
- No se han realizado estudios de interacción farmacológica con Rebif (Interferón beta-1a) en seres
+ 4.5   Interaccin con con otros medicamentos y otras formas de interaccin
+ No se han realizado estudios de interaccin farmacolgica con Rebif (Interfern beta-1a) en seres
 humanos.
- Se ha notificado que los interferones disminuyen la actividad de las enzimas hepáticas dependientes
-del citocromo P-450, en seres humanos y en animales. Debe tenerse precaución cuando se administre
-Rebif asociado a medicamentos con un estrecho índice terapéutico y cuyo aclaramiento dependa en
-gran manera del sistema hepático del citocromo P-450, por ejemplo los antiepilépticos y algunas clases
+ Se ha notificado que los interferones disminuyen la actividad de las enzimas hepticas dependientes
+del citocromo P-450, en seres humanos y en animales. Debe tenerse precaucin cuando se administre
+Rebif asociado a medicamentos con un estrecho ndice teraputico y cuyo aclaramiento dependa en
+gran manera del sistema heptico del citocromo P-450, por ejemplo los antiepilpticos y algunas clases
 de antidepresivos.
- No se ha estudiado sistemáticamente la interacción de Rebif con los corticoides o la hormona
-adrenocorticotropa o corticotropina (ACTH). Los ensayos clínicos indican que los pacientes con
-esclerosis múltiple pueden recibir Rebif y corticoides o ACTH durante los brotes.
+ No se ha estudiado sistemticamente la interaccin de Rebif con los corticoides o la hormona
+adrenocorticotropa o corticotropina (ACTH). Los ensayos clnicos indican que los pacientes con
+esclerosis mltiple pueden recibir Rebif y corticoides o ACTH durante los brotes.
  4.6   Embarazo y lactancia
  Embarazo
- Existe una información limitada sobre el uso de Rebif en el embarazo. Los datos disponibles indican
-que puede haber un incremento del riesgo de aborto espontáneo. Por tanto, durante el embarazo está
+ Existe una informacin limitada sobre el uso de Rebif en el embarazo. Los datos disponibles indican
+que puede haber un incremento del riesgo de aborto espontneo. Por tanto, durante el embarazo est
 contraindicado el inicio del tratamiento (ver apartado 4.3)
- Las mujeres en edad fértil deben utilizar medidas anticonceptivas apropiadas. Se debe informar a la
-paciente que se quede embarazada o que esté planificando un embarazo mientras está en tratamiento
+ Las mujeres en edad frtil deben utilizar medidas anticonceptivas apropiadas. Se debe informar a la
+paciente que se quede embarazada o que est planificando un embarazo mientras est en tratamiento
 con Rebif de los riesgos potenciales y debe considerarse la posibilidad de interrumpir el tratamiento
 (ver apartado 5.3). En pacientes embarazadas que presentan una alta tasa de brotes antes de iniciar el
-tratamiento, el riesgo de la aparición de un brote grave tras la interrupción del tratamiento con Rebif
-deb tenerse en cuenta frente al posible riesgo de un aborto espontáneo.
- Se desconoce si Rebif se excreta en la leche humana, pero por la posibilidad de aparición de
+tratamiento, el riesgo de la aparicin de un brote grave tras la interrupcin del tratamiento con Rebif
+deb tenerse en cuenta frente al posible riesgo de un aborto espontneo.
+ Se desconoce si Rebif se excreta en la leche humana, pero por la posibilidad de aparicin de
 reacciones adversas graves en los lactantes se debe decidir si interrumpir la lactancia o el tratamiento
 con Rebif.
- 4.7   Efectos sobre la capacidad para conducir y utilizar máquinas
- Las reacciones adversas que afectan al sistema nervioso central, relacionadas con uso de interferón
-beta (p. ej. mareos), podrían influir sobre la capacidad del paciente para conducir u operar maquinaria
+ 4.7   Efectos sobre la capacidad para conducir y utilizar mquinas
+ Las reacciones adversas que afectan al sistema nervioso central, relacionadas con uso de interfern
+beta (p. ej. mareos), podran influir sobre la capacidad del paciente para conducir u operar maquinaria
 (ver apartado 4.8).
  4.8   Reacciones adversas
- a)    Descripción general
- La incidencia más alta de reacciones adversas asociadas a la terapia con Rebif está relacionada con el
-síndrome pseudogripal. Los síntomas pseudogripales tienden a ser más acusados al inicio de la terapia
+ a)    Descripcin general
+ La incidencia ms alta de reacciones adversas asociadas a la terapia con Rebif est relacionada con el
+sndrome pseudogripal. Los sntomas pseudogripales tienden a ser ms acusados al inicio de la terapia
 y disminuyen en frecuencia con el tratamiento continuado. Aproximadamente el 70% de los pacientes
-tratados con Rebif pueden presentar el típico síndrome pseudogripal durante los primeros seis meses
-tras iniciar el tratamiento. Aproximadamente el 30% de los pacientes también presentarán reacciones
-en la zona de inyección, principalmente inflamación leve o eritema. También son frecuentes los
- incrementos asintomáticos de los parámetros analíticos de función hepática y los descensos de los
+tratados con Rebif pueden presentar el tpico sndrome pseudogripal durante los primeros seis meses
+tras iniciar el tratamiento. Aproximadamente el 30% de los pacientes tambin presentarn reacciones
+en la zona de inyeccin, principalmente inflamacin leve o eritema. Tambin son frecuentes los
+ incrementos asintomticos de los parmetros analticos de funcin heptica y los descensos de los
 leucocitos.
-La mayoría de las reacciones adversas observadas con IFN-beta-1a suelen ser leves y reversibles, y
-responden bien a la disminución de la dosis. En caso de presentar efectos adversos graves o
+La mayora de las reacciones adversas observadas con IFN-beta-1a suelen ser leves y reversibles, y
+responden bien a la disminucin de la dosis. En caso de presentar efectos adversos graves o
 persistentes, la dosis de Rebif puede disminuir o interrumpirse temporalmente, a juicio del facultativo.
- b)    Reacciones adversas según su frecuencia
- Las reacciones adversas descritas a continuación se clasifican según su frecuencia de aparición del
+ b)    Reacciones adversas segn su frecuencia
+ Las reacciones adversas descritas a continuacin se clasifican segn su frecuencia de aparicin del
 siguiente modo:
             Muy frecuentes              > 1/10
 Frecuentes                  < 1/100 , < 1/10
@@ -875,12 +875,12 @@ Poco frecuentes             > 1/1.000 , < 1/100
 Muy raras                   <1/10.000
  Las reacciones adversas se enumeran en orden decreciente de gravedad dentro de cada intervalo de
 frecuencia.
- Reacciones adversas identificadas en los ensayos clínicos:
- Los datos presentados se obtuvieron tras combinar los datos de varios ensayos clínicos en esclerosis
-múltiple (placebo=824 pacientes; Rebif 22 microgramos 3 veces por semana = 398 pacientes; Rebif 44
+ Reacciones adversas identificadas en los ensayos clnicos:
+ Los datos presentados se obtuvieron tras combinar los datos de varios ensayos clnicos en esclerosis
+mltiple (placebo=824 pacientes; Rebif 22 microgramos 3 veces por semana = 398 pacientes; Rebif 44
 microgramos tres veces por semana=727 pacientes) y muestran la frecuencia de reacciones adversas
 observadas a los seis meses (con valores superiores a las observadas con placebo).
-Las reacciones adversas se enumeran a continuación por frecuencia de aparición y según la
-clasificación Me
+Las reacciones adversas se enumeran a continuacin por frecuencia de aparicin y segn la
+clasificacin Me
  "
 	Prospectos de medicamentos.

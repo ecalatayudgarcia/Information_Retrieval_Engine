@@ -1,5 +1,5 @@
 RAMIPRIL ALTER 2,5 mg comprimidos, 28 Comprimidos
-	Información Basica del medicamento Toda la información del medicamento 
+	Informacin Basica del medicamento Toda la informacin del medicamento 
 1. NOMBRE DEL MEDICAMENTO
 	
 2. COMPOSICION CUALITATIVA Y CUANTITATIVA
@@ -9,555 +9,555 @@ RAMIPRIL ALTER 2,5 mg comprimidos, 28 Comprimidos
 
 
 4. DATOS CLINICOS
-	"4.1 Indicaciones terapéuticas
-· Tratamiento de la hipertensión esencial en monoterapia o en combinación con
-otros antihipertensores como diuréticos o antagonistas del calcio.
-· Insuficiencia cardíaca posterior a infarto de miocardio.
-· Tratamiento de las complicaciones renales de la diabetes mellitus en pacientes
-insulin-dependientes ya sean normotensos o hipertensos y de la nefropatía
+	"4.1 Indicaciones teraputicas
+ Tratamiento de la hipertensin esencial en monoterapia o en combinacin con
+otros antihipertensores como diurticos o antagonistas del calcio.
+ Insuficiencia cardaca posterior a infarto de miocardio.
+ Tratamiento de las complicaciones renales de la diabetes mellitus en pacientes
+insulin-dependientes ya sean normotensos o hipertensos y de la nefropata
 incipiente en pacientes no insulin-dependientes hipertensos caracterizados por
 microalbuminuria
-· Ramipril no es adecuado para el tratamiento de la hipertensión debida a
+ Ramipril no es adecuado para el tratamiento de la hipertensin debida a
 hiperaldosteronismo primario.
-· Prevención del infarto de miocardio, ictus o muerte cardiovascular en pacientes
+ Prevencin del infarto de miocardio, ictus o muerte cardiovascular en pacientes
 con un elevado riesgo cardiovascular , tales como enfermedad cardiaca coronaria (
-con o sin historia clínica de infarto de miocardio), historia clínica de ictus o de
-enfermedad vascular periférica.
-· Prevención de la progresión a microalbuminuria (nefropatía incipiente) y hasta
-macroalbuminuria (nefropatía manifiesta) en pacientes con elevado riesgo
+con o sin historia clnica de infarto de miocardio), historia clnica de ictus o de
+enfermedad vascular perifrica.
+ Prevencin de la progresin a microalbuminuria (nefropata incipiente) y hasta
+macroalbuminuria (nefropata manifiesta) en pacientes con elevado riesgo
 cardiovascular
- 4.2. Posología y forma de administración
- La posología se establecerá en función del efecto antihipertensor buscado y de la
+ 4.2. Posologa y forma de administracin
+ La posologa se establecer en funcin del efecto antihipertensor buscado y de la
 tolerancia individual.
- - Posología para la indicación de la prevención
-La dosis inicial recomendada es de 2,5 mg de ramipril una vez al día. La dosis puede
-incrementarse de forma gradual, según la respuesta del paciente. El procedimiento
-recomendado para incrementar la dosis es doblarla después de una semana de tratamiento
-y después de otras tres semanas, hasta aumentarla a 10 mg.
- Dosis habitual de mantenimiento: 10 mg de ramipril al día.
+ - Posologa para la indicacin de la prevencin
+La dosis inicial recomendada es de 2,5 mg de ramipril una vez al da. La dosis puede
+incrementarse de forma gradual, segn la respuesta del paciente. El procedimiento
+recomendado para incrementar la dosis es doblarla despus de una semana de tratamiento
+y despus de otras tres semanas, hasta aumentarla a 10 mg.
+ Dosis habitual de mantenimiento: 10 mg de ramipril al da.
 En pacientes con insuficiencia renal con aclaramiento de creatinina de 50 a 20 ml/min.
 por 1,73 m2 de superficie corporal, la dosis diaria inicial es generalmente de 1,25 mg de
-ramipril. La dosis diaria máxima permitida en este caso es de 5 mg de ramipril.
-Cuando la depleción de volumen o salina no está completamente corregida, en casos de
-hipertensión grave, o en pacientes para los cuales una reacción de hipotensión pueda
-constituir un especial riesgo (p.e. con estenosis coronaria o cerebral importante) así como
-en pacientes pretratados con un diurético, deberá considerarse la administración de una
-dosis inicial reducida de 1,25 mg de ramipril. En pacientes pretratados con un diurético,
-antes de comenzar el tratamiento con ramipril, deberá considerarse la interrupción de la
-administración del diurético, como mínimo durante 2 ó 3 días o durante un período más
-largo (dependiendo de la duración de la acción) o bien la reducción de la dosis de
-diurético. La dosis diaria inicial en pacientes pretratados con un diurético es de 1,25 mg
+ramipril. La dosis diaria mxima permitida en este caso es de 5 mg de ramipril.
+Cuando la deplecin de volumen o salina no est completamente corregida, en casos de
+hipertensin grave, o en pacientes para los cuales una reaccin de hipotensin pueda
+constituir un especial riesgo (p.e. con estenosis coronaria o cerebral importante) as como
+en pacientes pretratados con un diurtico, deber considerarse la administracin de una
+dosis inicial reducida de 1,25 mg de ramipril. En pacientes pretratados con un diurtico,
+antes de comenzar el tratamiento con ramipril, deber considerarse la interrupcin de la
+administracin del diurtico, como mnimo durante 2  3 das o durante un perodo ms
+largo (dependiendo de la duracin de la accin) o bien la reduccin de la dosis de
+diurtico. La dosis diaria inicial en pacientes pretratados con un diurtico es de 1,25 mg
 de ramipril.
- En pacientes con insuficiencia hepática la respuesta al tratamiento con ramipril puede
-incrementarse o reducirse. Por lo tanto el tratamiento, en estos pacientes, sólo deberá
-iniciarse bajo un estricto control médico. La dosis diaria máxima permitida en este caso es
+ En pacientes con insuficiencia heptica la respuesta al tratamiento con ramipril puede
+incrementarse o reducirse. Por lo tanto el tratamiento, en estos pacientes, slo deber
+iniciarse bajo un estricto control mdico. La dosis diaria mxima permitida en este caso es
 de 2,5 mg de ramipril.
- - Posología para tratamiento de la hipertensión
-la dosis inicial recomendada es de 2,5 mg de ramipril una vez al día. La dosis puede
-incrementarse según la respuesta del paciente. El procedimiento recomendado para
+ - Posologa para tratamiento de la hipertensin
+la dosis inicial recomendada es de 2,5 mg de ramipril una vez al da. La dosis puede
+incrementarse segn la respuesta del paciente. El procedimiento recomendado para
 incrementar la dosis, consiste en doblarla a intervalos de 2 a 3 semanas. La dosis usual de
-mantenimiento es de 2,5 a 5 mg de ramipril al día. La dosis máxima diaria permitida es de
+mantenimiento es de 2,5 a 5 mg de ramipril al da. La dosis mxima diaria permitida es de
 10 mg de ramipril.
-- En lugar de incrementar la dosis de ramipril por encima de 5 mg al día, puede
-considerarse la administración adicional de un diurético o de un antagonista del calcio.
+- En lugar de incrementar la dosis de ramipril por encima de 5 mg al da, puede
+considerarse la administracin adicional de un diurtico o de un antagonista del calcio.
 - En pacientes con insuficiencia renal con aclaramiento de creatinina de 50 a 20
 ml/min. por 1,73 m2 de superficie corporal, la dosis inicial recomendada es de 1,25 mg de
-ramipril al día. La dosis diaria máxima permitida en estos pacientes es de 5 mg de
+ramipril al da. La dosis diaria mxima permitida en estos pacientes es de 5 mg de
 ramipril.
-Cuando la depleción del volumen o salina no está completamente corregida, en casos de
-hipertensión grave, o en pacientes para los cuales una reacción de hipotensión pueda
-constituir un especial riesgo (p.e: estenosis coronaria o cerebral importante) así como en
-pacientes pretratados con un diurético, deberá considerarse la administración de una dosis
+Cuando la deplecin del volumen o salina no est completamente corregida, en casos de
+hipertensin grave, o en pacientes para los cuales una reaccin de hipotensin pueda
+constituir un especial riesgo (p.e: estenosis coronaria o cerebral importante) as como en
+pacientes pretratados con un diurtico, deber considerarse la administracin de una dosis
 inicial reducida de 1,25 mg diarios de ramipril.
-En pacientes pretratados con un diurético, antes de comenzar el tratamiento con ramipril,
-deberá considerarse la interrupción de la administración del diurético, como mínimo
-durante 2 ó 3 días o durante un período más largo (dependiendo de la duración de la
-acción) o bien la reducción de la dosis de diurético. La dosis diaria inicial en pacientes
-pretratados con un diurético es de 1,25 mg de ramipril.
-En pacientes con insuficiencia hepática, la respuesta al tratamiento con ramipril puede
-incrementarse o reducirse. Por lo tanto el tratamiento en estos pacientes sólo deberá
-iniciarse bajo estricto control médico. La dosis máxima permitida en este caso es de 2,5
+En pacientes pretratados con un diurtico, antes de comenzar el tratamiento con ramipril,
+deber considerarse la interrupcin de la administracin del diurtico, como mnimo
+durante 2  3 das o durante un perodo ms largo (dependiendo de la duracin de la
+accin) o bien la reduccin de la dosis de diurtico. La dosis diaria inicial en pacientes
+pretratados con un diurtico es de 1,25 mg de ramipril.
+En pacientes con insuficiencia heptica, la respuesta al tratamiento con ramipril puede
+incrementarse o reducirse. Por lo tanto el tratamiento en estos pacientes slo deber
+iniciarse bajo estricto control mdico. La dosis mxima permitida en este caso es de 2,5
 mg de ramipril.
- -    Posología para el tratamiento de la insuficiencia cardíaca posterior a infarto de
+ -    Posologa para el tratamiento de la insuficiencia cardaca posterior a infarto de
 miocardio
-Dosis inicial recomendada: 5 mg diarios de ramipril divididos en 2 dosis únicas de 2,5
-mg, una por la mañana y otra por la noche. Si el paciente no tolera esta dosis inicial, se
-recomienda administrar 1,25 mg, dos veces al día, durante dos días. Después puede
-incrementarse la dosis en función de la respuesta individual del paciente.
-Cuando la dosis deba incrementarse, se recomienda doblarla a intervalos de 1 a 3 días.
+Dosis inicial recomendada: 5 mg diarios de ramipril divididos en 2 dosis nicas de 2,5
+mg, una por la maana y otra por la noche. Si el paciente no tolera esta dosis inicial, se
+recomienda administrar 1,25 mg, dos veces al da, durante dos das. Despus puede
+incrementarse la dosis en funcin de la respuesta individual del paciente.
+Cuando la dosis deba incrementarse, se recomienda doblarla a intervalos de 1 a 3 das.
 Posteriormente la dosis total diaria, dividida inicialmente, puede administrarse como
-dosis única.
-Dosis diaria máxima permitida: 10 mg de ramipril.
-Todavía no se dispone de suficiente experiencia en el tratamiento de pacientes con
-insuficiencia cardíaca grave (NYHA/IV) posterior a infarto de miocardio. Sin embargo,
-una vez tomada la decisión de tratar a estos pacientes, se recomienda iniciar el tratamiento
-con la dosis diaria más baja posible (1,25 mg de ramipril una vez al día) y aumentarla
-luego con especial precaución.
+dosis nica.
+Dosis diaria mxima permitida: 10 mg de ramipril.
+Todava no se dispone de suficiente experiencia en el tratamiento de pacientes con
+insuficiencia cardaca grave (NYHA/IV) posterior a infarto de miocardio. Sin embargo,
+una vez tomada la decisin de tratar a estos pacientes, se recomienda iniciar el tratamiento
+con la dosis diaria ms baja posible (1,25 mg de ramipril una vez al da) y aumentarla
+luego con especial precaucin.
 En pacientes con insuficiencia renal con aclaramiento de creatinina de 50 a 20 ml/min.
 por 1,73 m2 de superficie corporal, la dosis diaria inicial es generalmente de 1,25 mg de
-ramipril. La dosis diaria máxima permitida en este caso es de 5 mg de ramipril.
-Cuando la depleción de volumen o salina no está completamente corregida, en casos de
-hipertensión grave, o en pacientes para los cuales una reacción de hipotensión pueda
-constituir un especial riesgo (p.e. con estenosis coronaria o cerebral importante) así como
-en pacientes pretratados con un diurético, deberá considerarse la administración de una
+ramipril. La dosis diaria mxima permitida en este caso es de 5 mg de ramipril.
+Cuando la deplecin de volumen o salina no est completamente corregida, en casos de
+hipertensin grave, o en pacientes para los cuales una reaccin de hipotensin pueda
+constituir un especial riesgo (p.e. con estenosis coronaria o cerebral importante) as como
+en pacientes pretratados con un diurtico, deber considerarse la administracin de una
 dosis inicial reducida de 1,25 mg de ramipril.
-En pacientes con insuficiencia hepática la respuesta al tratamiento con ramipril puede
-incrementarse o reducirse. Por lo tanto el tratamiento, en estos pacientes, sólo deberá
-iniciarse bajo un estricto control médico. La dosis diaria máxima permitida en este caso es
+En pacientes con insuficiencia heptica la respuesta al tratamiento con ramipril puede
+incrementarse o reducirse. Por lo tanto el tratamiento, en estos pacientes, slo deber
+iniciarse bajo un estricto control mdico. La dosis diaria mxima permitida en este caso es
 de 2,5 mg de ramipril.
- - Posología para el tratamiento de la nefropatía diabética
-Dosis inicial recomendada: 1,25 mg una vez al día.
-La dosis debe incrementarse dependiendo de cómo el paciente tolere esta dosis inicial.
+ - Posologa para el tratamiento de la nefropata diabtica
+Dosis inicial recomendada: 1,25 mg una vez al da.
+La dosis debe incrementarse dependiendo de cmo el paciente tolere esta dosis inicial.
 Cuando la dosis deba incrementarse, se recomienda doblarla a intervalos de 2 a 3
 semanas.
-Dosis diaria máxima permitida. 5 mg
-En pacientes pretratados con un diurético, deberá considerarse la interrupción de la
-administración del diurético, como mínimo durante 2 ó 3 días o durante un período más
-largo (dependiendo de la duración de la acción) o bien la reducción de la dosis de
-diurético.
-En pacientes con insuficiencia hepática la respuesta al tratamiento con ramipril puede
-incrementarse o reducirse. Por lo tanto, el tratamiento en estos pacientes sólo deberá
-iniciarse bajo un estricto control médico. La dosis diaria máxima permitida en este caso es
+Dosis diaria mxima permitida. 5 mg
+En pacientes pretratados con un diurtico, deber considerarse la interrupcin de la
+administracin del diurtico, como mnimo durante 2  3 das o durante un perodo ms
+largo (dependiendo de la duracin de la accin) o bien la reduccin de la dosis de
+diurtico.
+En pacientes con insuficiencia heptica la respuesta al tratamiento con ramipril puede
+incrementarse o reducirse. Por lo tanto, el tratamiento en estos pacientes slo deber
+iniciarse bajo un estricto control mdico. La dosis diaria mxima permitida en este caso es
 de 2,5 mg de ramipril.
- Forma de administración
-Los comprimidos de ramipril deberán ingerirse sin masticar, con abundante líquido,
-durante o después de las comidas.
+ Forma de administracin
+Los comprimidos de ramipril debern ingerirse sin masticar, con abundante lquido,
+durante o despus de las comidas.
  4.3 Contraindicaciones
 - Hipersensibilidad a ramipril o a caulquiera de los excipientes de este medicamento.
-- Antecedentes de edema angioneurótico.
-- Estenosis de la arteria renal hemodinámicamente significativa, bilateral o unilateral en
-caso de riñón único.
-- Estenosis mitral o aórtica hemodinámicamente significativa.
-- Pacientes hipotensos o hemodinámicamente inestables.
+- Antecedentes de edema angioneurtico.
+- Estenosis de la arteria renal hemodinmicamente significativa, bilateral o unilateral en
+caso de rin nico.
+- Estenosis mitral o artica hemodinmicamente significativa.
+- Pacientes hipotensos o hemodinmicamente inestables.
 - Embarazo y lactancia.
 Se han descrito reacciones anafilactoides de hipersensibilidad, que pueden evolucionar a
-shock en el transcurso de la diálisis con determinadas membranas de flujo alto (p.e.
-poliacrilonitrilo) durante el tratamiento con inhibidores de la ECA. (Ver también
-instrucciones del fabricante). Deberá evitarse la administración concomitante de ramipril
-y el uso de este tipo de membrana (p.e. diálisis de urgencia o hemofiltración), utilizando
+shock en el transcurso de la dilisis con determinadas membranas de flujo alto (p.e.
+poliacrilonitrilo) durante el tratamiento con inhibidores de la ECA. (Ver tambin
+instrucciones del fabricante). Deber evitarse la administracin concomitante de ramipril
+y el uso de este tipo de membrana (p.e. dilisis de urgencia o hemofiltracin), utilizando
 otro tipo de membrana o cambiando a un tratamiento que no incluya inhibidores de la
 ECA.
-Se han observado reacciones similares durante la aféresis lipoproteínica de baja densidad
-con sulfato de dextrano. Este método no debe, por lo tanto, utlilizarse en pacientes
+Se han observado reacciones similares durante la afresis lipoprotenica de baja densidad
+con sulfato de dextrano. Este mtodo no debe, por lo tanto, utlilizarse en pacientes
 tratados con inhibidores de la ECA.
  4.4 Advertencias y precauciones especiales de empleo
-El tratamiento con ramipril requiere supervisión médica regular.
-Se recomienda corregir la deshidratación, la hipovolemia o la depleción salina antes de
-comenzar el tratamiento. (Sin embargo, en pacientes con insuficiencia cardíaca, estas
-medidas deberán sopesarse cuidadosamente frente al riesgo de sobrecarga de volumen).
-Cuando estos cuadros sean clínicamente relevantes, el tratamiento con ramipril sólo se
-comenzará o continuará si concomitantemente se toman las medidas adecuadas para
-impedir una caída excesiva de la presión arterial y el posible deterioro de la función renal.
-Los siguientes grupos de pacientes deben ser controlados con especial atención durante el
-tratamiento con ramipril dada la mayor probabilidad de una caída pronunciada de la
-presión arterial y el subsiguiente deterioro de la función renal:
-- pacientes con hipertensión grave, particularmente de tipo maligno
-- pacientes con insuficiencia cardíaca, particularmente si es grave, o si es tratada con
-otros fármacos potencialmente antihipertensores.
-- pacientes pretratados con diuréticos
-- pacientes que presenten o puedan desarrollar depleción de volumen o salina
-- pacientes con estenosis de la arteria renal hemodinámicamente significativa
-También es necesario controlar con especial atención a los pacientes que supongan un
-particular riesgo ante un descenso pronunciado de la presión arterial (p.e. pacientes con
-estenosis coronaria o cerebral hemodinámicamente relevante)
- A fin de valorar la magnitud de un descenso agudo de la presión arterial y, en caso
-necesario, tomar las medidas correctoras correspondientes, se controlará regularmente la
-presión arterial:
+El tratamiento con ramipril requiere supervisin mdica regular.
+Se recomienda corregir la deshidratacin, la hipovolemia o la deplecin salina antes de
+comenzar el tratamiento. (Sin embargo, en pacientes con insuficiencia cardaca, estas
+medidas debern sopesarse cuidadosamente frente al riesgo de sobrecarga de volumen).
+Cuando estos cuadros sean clnicamente relevantes, el tratamiento con ramipril slo se
+comenzar o continuar si concomitantemente se toman las medidas adecuadas para
+impedir una cada excesiva de la presin arterial y el posible deterioro de la funcin renal.
+Los siguientes grupos de pacientes deben ser controlados con especial atencin durante el
+tratamiento con ramipril dada la mayor probabilidad de una cada pronunciada de la
+presin arterial y el subsiguiente deterioro de la funcin renal:
+- pacientes con hipertensin grave, particularmente de tipo maligno
+- pacientes con insuficiencia cardaca, particularmente si es grave, o si es tratada con
+otros frmacos potencialmente antihipertensores.
+- pacientes pretratados con diurticos
+- pacientes que presenten o puedan desarrollar deplecin de volumen o salina
+- pacientes con estenosis de la arteria renal hemodinmicamente significativa
+Tambin es necesario controlar con especial atencin a los pacientes que supongan un
+particular riesgo ante un descenso pronunciado de la presin arterial (p.e. pacientes con
+estenosis coronaria o cerebral hemodinmicamente relevante)
+ A fin de valorar la magnitud de un descenso agudo de la presin arterial y, en caso
+necesario, tomar las medidas correctoras correspondientes, se controlar regularmente la
+presin arterial:
 - tras la primera dosis y tras cada aumento de dosis de ramipril y
-- tras la primera dosis y cuando se aumente la dosis de un diurético adicional hasta que
-pueda descartarse la posibilidad de un ulterior descenso agudo importante de la presión
+- tras la primera dosis y cuando se aumente la dosis de un diurtico adicional hasta que
+pueda descartarse la posibilidad de un ulterior descenso agudo importante de la presin
 arterial.
-En el caso de un descenso excesivo de la presión arterial, podrá ser necesario, entre otras
-medidas, la colocación del paciente en decúbito, con las piernas levantadas y la reposición
-de líquidos o de volumen.
-Se recomienda controlar la función renal particularmente durante las primeras semanas de
+En el caso de un descenso excesivo de la presin arterial, podr ser necesario, entre otras
+medidas, la colocacin del paciente en decbito, con las piernas levantadas y la reposicin
+de lquidos o de volumen.
+Se recomienda controlar la funcin renal particularmente durante las primeras semanas de
 tratamiento, especialmente en pacientes con enfermedad renovascular (p.e. estenosis de la
-arteria renal hemodinámicamente irrelevante, o estenosis de la arteria renal unilateral
-hemodinámicamente relevante), en pacientes con insuficiencia renal previa o en pacientes
+arteria renal hemodinmicamente irrelevante, o estenosis de la arteria renal unilateral
+hemodinmicamente relevante), en pacientes con insuficiencia renal previa o en pacientes
 con trasplante renal.
-Se debe controlar periódicamente el potasio sérico, y de forma frecuente en caso de
-insuficiencia renal o en caso de tratamiento concomitante con diuréticos ahorradores de
+Se debe controlar peridicamente el potasio srico, y de forma frecuente en caso de
+insuficiencia renal o en caso de tratamiento concomitante con diurticos ahorradores de
 potasio (p.e. espironolactona), o con sales de potasio.
-En pacientes tratados al mismo tiempo con diuréticos, es necesario controlar
-periódicamente el nivel de sodio.
-Se recomienda controlar periódicamente la fórmula leucocitaria, a fin de detectar una
+En pacientes tratados al mismo tiempo con diurticos, es necesario controlar
+peridicamente el nivel de sodio.
+Se recomienda controlar peridicamente la frmula leucocitaria, a fin de detectar una
 posible leucopenia. Este control debe ser frecuente en la fase inicial del tratamiento, y en
 los grupos de riesgo indicados en el apartado ""Reacciones adversas"".
  Este medicamento por contener glicerol como excipiente puede ser perjudicial a dosis
-elevadas. Puede provocar dolor de cabeza, molestias de estómago y diarrea.
- 4.5 Interacción con con otros medicamentos y otras formas de interacción
-Deberán considerarse las siguientes interacciones con otras sustancias, cuando ramipril se
-esté utilizando concomitantemente.
-- Alopurinol, inmunosupresores, corticosteroides, procainamida, citostáticos y otras
-sustancias que pueden alterar el cuadro hemático: aumento de la probabilidad de
+elevadas. Puede provocar dolor de cabeza, molestias de estmago y diarrea.
+ 4.5 Interaccin con con otros medicamentos y otras formas de interaccin
+Debern considerarse las siguientes interacciones con otras sustancias, cuando ramipril se
+est utilizando concomitantemente.
+- Alopurinol, inmunosupresores, corticosteroides, procainamida, citostticos y otras
+sustancias que pueden alterar el cuadro hemtico: aumento de la probabilidad de
 alteraciones en el hemograma.
-- Antidiabéticos (p.e. insulina y derivados de la sulfonilurea): posibilidad de una
-intensificación en la reducción de la glucemia. Se sospecha que los inhibidores de la
+- Antidiabticos (p.e. insulina y derivados de la sulfonilurea): posibilidad de una
+intensificacin en la reduccin de la glucemia. Se sospecha que los inhibidores de la
 ECA potencian la sensibilidad tisular a la insulina.
-- Antihipertensores (p.e.: diuréticos y otras sustancias con potencial antihipertensor,
-(p.e.: nitratos, antidepresivos tricíclicos, anestésicos): hay que prever una potenciación
-del efecto antihipertensor (en lo relativo a diuréticos, consultar los apartados
+- Antihipertensores (p.e.: diurticos y otras sustancias con potencial antihipertensor,
+(p.e.: nitratos, antidepresivos tricclicos, anestsicos): hay que prever una potenciacin
+del efecto antihipertensor (en lo relativo a diurticos, consultar los apartados
 ""Advertencias y precauciones especiales de empleo"", ""Reacciones adversas"" y
-""Posología y forma de administración"")
-- Sales de potasio, diuréticos ahorradores de potasio, heparina: deberá preverse un
-aumento de las concentraciones séricas de potasio. No es recomendable la
-administración concomitante de ramipril y sales de potasio (ver ""Advertencias y
+""Posologa y forma de administracin"")
+- Sales de potasio, diurticos ahorradores de potasio, heparina: deber preverse un
+aumento de las concentraciones sricas de potasio. No es recomendable la
+administracin concomitante de ramipril y sales de potasio (ver ""Advertencias y
 precauciones de empleo"")
                                                                                                  MINISTERIO
 - Sales de litio: otros inhibidores de la ECA y por lo tanto posiblemente ramipril reducen
-la excreción de sales de litio. Esto puede producir un incremento en los niveles séricos
-de litio y aumentar el riesgo de efectos cardiotóxicos y neurotóxicos por litio.
-- Antiinflamatorios no estiroideos (ácido acetilsalicílico o indometacina): En caso de
-administración concomitante de estas sustancias con inhibidores de la ECA y por lo
-tanto presumiblemente con ramipril, debe preverse una atenuación del efecto de
+la excrecin de sales de litio. Esto puede producir un incremento en los niveles sricos
+de litio y aumentar el riesgo de efectos cardiotxicos y neurotxicos por litio.
+- Antiinflamatorios no estiroideos (cido acetilsaliclico o indometacina): En caso de
+administracin concomitante de estas sustancias con inhibidores de la ECA y por lo
+tanto presumiblemente con ramipril, debe preverse una atenuacin del efecto de
 ramipril.
-- Membranas para diálisis de flujo alto, sulfato de dextrano: Se han descrito reacciones
+- Membranas para dilisis de flujo alto, sulfato de dextrano: Se han descrito reacciones
 de hipersensibilidad anafilactoide que a veces progresan a shock, en el transcurso de la
-diálisis con ciertas membranas de flujo alto (p.e. de poliacrilonitrilo) durante el
+dilisis con ciertas membranas de flujo alto (p.e. de poliacrilonitrilo) durante el
 tratamiento con inhibidores de la ECA.
-- Se han detectado reacciones similares en la aféresis lipoproteínica de baja densidad
+- Se han detectado reacciones similares en la afresis lipoprotenica de baja densidad
 con sulfato de dextrano (Ver ""Contraindicaciones"").
 - Alcohol: Ramipril puede potenciar el efecto del alcohol.
 - Sal: El incremento en la toma de sal con la dieta puede atenuar el efecto
 antihipertensivo de ramipril.
  4.6 Embarazo y lactancia
-Ramipril no debe administrarse durante el embarazo. Por lo tanto, el embarazo deberá
-excluirse antes del tratamiento con ramipril. Deberá evitarse la gestación en aquellos
+Ramipril no debe administrarse durante el embarazo. Por lo tanto, el embarazo deber
+excluirse antes del tratamiento con ramipril. Deber evitarse la gestacin en aquellos
 casos en los que el tratamiento con inhibidores de la ECA sea indispensable.
-Si la paciente tuviera la intención de quedarse embarazada, deberá interrumpirse el
+Si la paciente tuviera la intencin de quedarse embarazada, deber interrumpirse el
 tratamiento con inhibidores de la ECA y reemplazarse por otras formas de tratamiento.
-Si la paciente quedase embarazada en el transcurso del tratamiento, la sustitución de la
-medicación con ramipril deberá realizarse lo antes posible y en cualquier caso durante el
-primer trimestre de la gestación, por un tratamiento sin inhibidores de la ECA, o sea sin
-ramipril. De lo contrario existe el riesgo de producir daños en el feto.
-Si el tratamiento con ramipril se hace indispensable durante el período de lactancia de la
-paciente, ésta deberá dejar de alimentar a su hijo con leche materna para evitar que éste
-pueda ingerir pequeñas cantidades del producto.
- 4.7 Efectos sobre la capacidad para conducir vehículos y utilizar maquinaria
-La disminución de la presión arterial puede afectar la capacidad del paciente para
-concentrarse y para reaccionar y por lo tanto influir sobre la conducción de vehículos y
+Si la paciente quedase embarazada en el transcurso del tratamiento, la sustitucin de la
+medicacin con ramipril deber realizarse lo antes posible y en cualquier caso durante el
+primer trimestre de la gestacin, por un tratamiento sin inhibidores de la ECA, o sea sin
+ramipril. De lo contrario existe el riesgo de producir daos en el feto.
+Si el tratamiento con ramipril se hace indispensable durante el perodo de lactancia de la
+paciente, sta deber dejar de alimentar a su hijo con leche materna para evitar que ste
+pueda ingerir pequeas cantidades del producto.
+ 4.7 Efectos sobre la capacidad para conducir vehculos y utilizar maquinaria
+La disminucin de la presin arterial puede afectar la capacidad del paciente para
+concentrarse y para reaccionar y por lo tanto influir sobre la conduccin de vehculos y
 manejo de maquinaria. Ello puede ocurrir especialmente al inicio del tratamiento, y con la
 ingesta de alcohol.
  4.8 Reacciones adversas
-Presión arterial
-Sobre todo al comienzo del tratamiento e incluso como consecuencia de la reducción de
-la presión arterial al nivel deseado, pueden aparecer síntomas como mareos (a veces
-acompañados de dificultades para concentrarse), disminución de la capacidad de reacción,
+Presin arterial
+Sobre todo al comienzo del tratamiento e incluso como consecuencia de la reduccin de
+la presin arterial al nivel deseado, pueden aparecer sntomas como mareos (a veces
+acompaados de dificultades para concentrarse), disminucin de la capacidad de reaccin,
 fatiga, debilidad e inestabilidad.
-Si la reducción de la presión arterial es excesiva, pueden aparecer taquicardia,
-palpitaciones, trastornos de la adaptación al ortostatismo, arritmias cardíacas, náuseas,
-sudoración, acúfenos, trastornos auditivos, trastornos visuales, cefalea, ansiedad,
-entorpecimiento y somnolencia, pudiendo ocurrir pérdida del conocimiento.
-En casos aislados, se han observado arritmias cardíacas que pueden, por ejemplo, ser
-causadas por un descenso excesivo de la presión arterial.
-Puede tener lugar un descenso exagerado de la presión arterial tras la primera dosis de
-ramipril y tras cada aumento de dosis, así como tras la primera dosis o tras cada aumento
-de dosis de un diurético administrado simultáneamente.
-Un descenso marcado de la presión arterial, que puede evolucionar a shock, es más
+Si la reduccin de la presin arterial es excesiva, pueden aparecer taquicardia,
+palpitaciones, trastornos de la adaptacin al ortostatismo, arritmias cardacas, nuseas,
+sudoracin, acfenos, trastornos auditivos, trastornos visuales, cefalea, ansiedad,
+entorpecimiento y somnolencia, pudiendo ocurrir prdida del conocimiento.
+En casos aislados, se han observado arritmias cardacas que pueden, por ejemplo, ser
+causadas por un descenso excesivo de la presin arterial.
+Puede tener lugar un descenso exagerado de la presin arterial tras la primera dosis de
+ramipril y tras cada aumento de dosis, as como tras la primera dosis o tras cada aumento
+de dosis de un diurtico administrado simultneamente.
+Un descenso marcado de la presin arterial, que puede evolucionar a shock, es ms
 probable en pacientes con:
-- Hipertensión severa, especialmente maligna
-- Insuficiencia cardíaca, en especial si reviste gravedad o si se trata con otros fármacos
+- Hipertensin severa, especialmente maligna
+- Insuficiencia cardaca, en especial si reviste gravedad o si se trata con otros frmacos
 con potencial antihipertensivo.
-- Tratamiento previo con diuréticos
-- Depleción de líquidos o sales, como consecuencia de una ingesta insuficiente, o de
-diarreas, vómitos o sudoración excesiva sin una reposición adecuada de líquidos.
-- Estenosis de la arteria renal, hemodinámicamente significativa.
+- Tratamiento previo con diurticos
+- Deplecin de lquidos o sales, como consecuencia de una ingesta insuficiente, o de
+diarreas, vmitos o sudoracin excesiva sin una reposicin adecuada de lquidos.
+- Estenosis de la arteria renal, hemodinmicamente significativa.
 Los trastornos circulatorios debidos a estenosis vasculares pueden verse exacerbados
 durante el tratamiento con ramipril. Principalmente en pacientes con enfermedad
-coronaria o con estenosis hemodinámicamente significativa, de las arterias cerebrales,
-sobre todo, puede aparecer isquemia miocárdica (con angina de pecho o infarto de
-miocardio subsiguientes) o isquemia cerebral (con ataque isquémico transitorio o
-accidente vascular cerebral subsiguiente) como consecuencia de una caída excesiva de la
-presión arterial.
+coronaria o con estenosis hemodinmicamente significativa, de las arterias cerebrales,
+sobre todo, puede aparecer isquemia miocrdica (con angina de pecho o infarto de
+miocardio subsiguientes) o isquemia cerebral (con ataque isqumico transitorio o
+accidente vascular cerebral subsiguiente) como consecuencia de una cada excesiva de la
+presin arterial.
 El tratamiento con ramipril puede continuarse generalmente, una vez normalizada la
-presión arterial.
- Riñón y balance electrolítico
-Durante el tratamiento con ramipril, puede tener lugar un deterioro de la función renal,
+presin arterial.
+ Rin y balance electroltico
+Durante el tratamiento con ramipril, puede tener lugar un deterioro de la funcin renal,
 que puede evolucionar a insuficiencia renal aguda, con riesgo para la vida particularmente
 en los casos siguientes:
 - pacientes con enfermedad renovascular (p.e. estenosis de la arteria renal
-hemodinámicamente significativa)
-- pacientes con trasplante de riñón
-- pacientes con insuficiencia cardíaca, en asociación con un descenso pronunciado de la
-presión sanguínea.
-Como manifestación de la insuficiencia renal, pueden aumentar la creatinina y la urea
-séricas, en especial si concomitantemente se administran diuréticos.
+hemodinmicamente significativa)
+- pacientes con trasplante de rin
+- pacientes con insuficiencia cardaca, en asociacin con un descenso pronunciado de la
+presin sangunea.
+Como manifestacin de la insuficiencia renal, pueden aumentar la creatinina y la urea
+sricas, en especial si concomitantemente se administran diurticos.
 El tratamiento con ramipril puede empeorar una proteinuria preexistente. Sin embargo, en
-pacientes con nefropatía diabética, la excreción de proteínas puede disminuir.
-La reducción de la formación de angiotensina II y la secreción de aldosterona puede dar
-lugar, a un descenso del sodio y a un aumento del potasio plasmáticos, siendo esto último
-más frecuente en pacientes con insuficiencia renal (p.e.: debido a nefropatía diabética) o
-que están siendo tratados con diuréticos ahorradores de potasio.
+pacientes con nefropata diabtica, la excrecin de protenas puede disminuir.
+La reduccin de la formacin de angiotensina II y la secrecin de aldosterona puede dar
+lugar, a un descenso del sodio y a un aumento del potasio plasmticos, siendo esto ltimo
+ms frecuente en pacientes con insuficiencia renal (p.e.: debido a nefropata diabtica) o
+que estn siendo tratados con diurticos ahorradores de potasio.
 Al principio del tratamiento puede obtenerse un aumento del volumen total de orina que
-puede atribuirse a la mejora del rendimiento cardíaco.
- Piel, vasos sanguíneos, reacciones anafilácticas y anafilactoides
+puede atribuirse a la mejora del rendimiento cardaco.
+ Piel, vasos sanguneos, reacciones anafilcticas y anafilactoides
 En raras ocasiones durante el tratamiento con ramipril, han aparecido edemas
-angioneuróticos. Son debidos a la inhibición de la ECA y requieren la interrupción
-inmediata del tratamiento con ramipril, no debiéndose administrar otros inhibidores de la
+angioneurticos. Son debidos a la inhibicin de la ECA y requieren la interrupcin
+inmediata del tratamiento con ramipril, no debindose administrar otros inhibidores de la
 ECA como tratamiento alternativo.
-El edema angioneurótico de lengua, garganta o laringe puede evolucionar a una situación
+El edema angioneurtico de lengua, garganta o laringe puede evolucionar a una situacin
 de riesgo vital y requiere medidas de urgencia.
-También puede aparecer edema angioneurótico, de intensidad leve p.e. de afectación
+Tambin puede aparecer edema angioneurtico, de intensidad leve p.e. de afectacin
 maleolar.
-Pueden presentarse además las siguientes reacciones cutáneas y mucosas: enrojecimiento
-de zonas cutáneas acompañado de sensación de calor, conjuntivitis, prurito y reacciones
-tales como urticaria, exantema y enantema máculopapular o liquenoide; eritema
-multiforme; alopecia y manifestación o intensificación del fenómeno de Raynaud. Con
-otros inhibidores de la ECA se han observado, además exantema psoriasiforme o
-pengifoide y enantema, hipersensibilidad cutánea a la luz y onicolisis.
-En caso de prurito con urticaria, el paciente deberá informar al médico lo antes posible.
-La probabilidad y gravedad de reacciones anafilácticas y anafilactoides puede
-incrementarse bajo la influencia de los inhibidores de la ECA lo que deberá tenerse en
-cuenta cuando se realice una desensibilización.
+Pueden presentarse adems las siguientes reacciones cutneas y mucosas: enrojecimiento
+de zonas cutneas acompaado de sensacin de calor, conjuntivitis, prurito y reacciones
+tales como urticaria, exantema y enantema mculopapular o liquenoide; eritema
+multiforme; alopecia y manifestacin o intensificacin del fenmeno de Raynaud. Con
+otros inhibidores de la ECA se han observado, adems exantema psoriasiforme o
+pengifoide y enantema, hipersensibilidad cutnea a la luz y onicolisis.
+En caso de prurito con urticaria, el paciente deber informar al mdico lo antes posible.
+La probabilidad y gravedad de reacciones anafilcticas y anafilactoides puede
+incrementarse bajo la influencia de los inhibidores de la ECA lo que deber tenerse en
+cuenta cuando se realice una desensibilizacin.
  Aparato respiratorio
-Debido posiblemente a la inhibición de la ECA, es frecuente la aparición de tos seca
+Debido posiblemente a la inhibicin de la ECA, es frecuente la aparicin de tos seca
 irritativa durante el tratamiento con ramipril. Esta suele empeorar por la noche cuando el
-paciente está en decúbito y ocurre más frecuentemente en mujeres y en no fumadores. En
-algunos casos el cambio a otro inhibidor de la ECA puede tener éxito. Sin embargo, la tos
+paciente est en decbito y ocurre ms frecuentemente en mujeres y en no fumadores. En
+algunos casos el cambio a otro inhibidor de la ECA puede tener xito. Sin embargo, la tos
 generalmente obliga a suspender el tratamiento con inhibidores de la ECA.
-También como posible consecuencia de la inhibición de la ECA pueden aparecer rinitis,
+Tambin como posible consecuencia de la inhibicin de la ECA pueden aparecer rinitis,
 sinusitis, bronquitis y especialmente en pacientes con tos irritativa, broncoespasmo.
 En caso de que se desarrolle o empeore una disnea, el paciente debe informar
-inmediatamente al médico.
+inmediatamente al mdico.
  Aparato digestivo
 Bajo tratamiento con ramipril pueden desarrollarse reacciones en el tracto digestivo tales
-como: sequedad de boca, irritación o inflamación de la mucosa oral, trastornos digestivos,
-estreñimiento, diarrea, náuseas y vómitos, dolor de estómago similar al causado por una
-gastritis, molestias en la región abdominal superior (a veces con aumento de enzimas
-pancreáticas), pancreatitis, aumento de enzimas hepáticas y/o de bilirrubina sérica,
-ictericia colestática, otras formas de trastorno de la función hepática y en casos aislados
+como: sequedad de boca, irritacin o inflamacin de la mucosa oral, trastornos digestivos,
+estreimiento, diarrea, nuseas y vmitos, dolor de estmago similar al causado por una
+gastritis, molestias en la regin abdominal superior (a veces con aumento de enzimas
+pancreticas), pancreatitis, aumento de enzimas hepticas y/o de bilirrubina srica,
+ictericia colesttica, otras formas de trastorno de la funcin heptica y en casos aislados
 hepatitis con riesgo vital.
- Cuadro hemático
-Pueden aparecer los siguientes cambios: reducción de moderada a severa del número de
-hematíes y de la hemoglobina, del número de plaquetas y de leucocitos (registrándose
+ Cuadro hemtico
+Pueden aparecer los siguientes cambios: reduccin de moderada a severa del nmero de
+hemates y de la hemoglobina, del nmero de plaquetas y de leucocitos (registrndose
 incluso neutropenia).
-Con otros inhibidores de la ECA se han observado agranulocitosis, depresión de la
-médula ósea y pancitopenia.
-Estos cambios en la fórmula sanguínea se presentan con mayor frecuencia en pacientes
-con insuficiencia renal o con enfermedades vasculares del colágeno (p.e. lupus
+Con otros inhibidores de la ECA se han observado agranulocitosis, depresin de la
+mdula sea y pancitopenia.
+Estos cambios en la frmula sangunea se presentan con mayor frecuencia en pacientes
+con insuficiencia renal o con enfermedades vasculares del colgeno (p.e. lupus
 eritematoso o esclerodermia) o en pacientes tratados con con otros medicamentos que pueden
-afectar el cuadro hemático. (Ver ""Interacción con con otros medicamentos y otras formas de
-interacción"" y ""Advertencias y precauciones de empleo"")
+afectar el cuadro hemtico. (Ver ""Interaccin con con otros medicamentos y otras formas de
+interaccin"" y ""Advertencias y precauciones de empleo"")
 Otras reacciones adversas
-Trastornos del equilibrio, cefalea, nerviosismo, inquietud, temblor, trastornos del sueño,
-confusión, pérdida del apetito, depresión, ansiedad, parestesias, alteración del sentido del
-gusto (p.e. sabor metálico), reducción e incluso pérdida del mismo, calambres
-musculares, impotencia y reducción de la líbido. También pueden aparecer vasculitis,
+Trastornos del equilibrio, cefalea, nerviosismo, inquietud, temblor, trastornos del sueo,
+confusin, prdida del apetito, depresin, ansiedad, parestesias, alteracin del sentido del
+gusto (p.e. sabor metlico), reduccin e incluso prdida del mismo, calambres
+musculares, impotencia y reduccin de la lbido. Tambin pueden aparecer vasculitis,
 mialgia, artralgia, fiebre y eosinofilia. Con otros inhibidores de la ECA se ha observado
 un aumento del nivel de anticuerpos antinucleares.
  4.9. Sobredosis
-En caso de sobredosificación, pueden aparecer los síntomas siguientes: hipotensión,
-shock, trastornos electrolíticos e insuficiencia renal.
-El tratamiento a aplicar dependerá de como y cuando fue administrado el fármaco y del
-tipo y gravedad de los síntomas. Se tomarán las medidas necesarias para eliminar el
-ramipril que todavía no se haya absorbido (p.e. lavado de estómago, administración de
-adsorbentes, sulfato sódico; si es posible durante los primeros 30 minutos). Las funciones
-vitales y orgánicas deberán controlarse y dado el caso, preservarse, bajo condiciones de
-vigilancia intensiva. Además de la reposición del volumen y electrolitos se considerará la
-administración de catecolaminas y de angiotensina II.
-No se dispone de experiencia relativa a la eficacia de la diuresis forzada, variación del pH
-urinario, hemofiltración o diálisis, en la aceleración del proceso de eliminación de
-ramipril o ramiprilato. Sin embargo, en el caso de considerarse la posibilidad de diálisis o
-hemofiltración consultar el apartado ""Contraindicaciones"".
+En caso de sobredosificacin, pueden aparecer los sntomas siguientes: hipotensin,
+shock, trastornos electrolticos e insuficiencia renal.
+El tratamiento a aplicar depender de como y cuando fue administrado el frmaco y del
+tipo y gravedad de los sntomas. Se tomarn las medidas necesarias para eliminar el
+ramipril que todava no se haya absorbido (p.e. lavado de estmago, administracin de
+adsorbentes, sulfato sdico; si es posible durante los primeros 30 minutos). Las funciones
+vitales y orgnicas debern controlarse y dado el caso, preservarse, bajo condiciones de
+vigilancia intensiva. Adems de la reposicin del volumen y electrolitos se considerar la
+administracin de catecolaminas y de angiotensina II.
+No se dispone de experiencia relativa a la eficacia de la diuresis forzada, variacin del pH
+urinario, hemofiltracin o dilisis, en la aceleracin del proceso de eliminacin de
+ramipril o ramiprilato. Sin embargo, en el caso de considerarse la posibilidad de dilisis o
+hemofiltracin consultar el apartado ""Contraindicaciones"".
  "
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	"5.1 Propiedades farmacodinámicas
-Grupo farmacoterapéutico: inhibidores de la angiotensina-convertasa, solos.
-Código ATC: C09AA
-El ramiprilato, que es el metabolito activo del fármaco ramipril, inhibe la enzima
-dipeptidilcarboxipeptidasa I (sinónimos: enzima convertidora de la angiotensina; cininasa
-II). Esta enzima cataliza la conversión de la angiotensina I en la sustancia vasconstrictora
-activa, angiotensina II, así como la escisión de la bradicinina, vasodilatador activo a nivel
-plasmático y tisular.
-La reducción en la formación de angiotensina II y la inhibición de la escisión de la
-bradicinina produce una vasodilatación. Como la angiotensina II también estimula la
-liberación de aldosterona, el ramiprilato causa una reducción en la secreción de
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	"5.1 Propiedades farmacodinmicas
+Grupo farmacoteraputico: inhibidores de la angiotensina-convertasa, solos.
+Cdigo ATC: C09AA
+El ramiprilato, que es el metabolito activo del frmaco ramipril, inhibe la enzima
+dipeptidilcarboxipeptidasa I (sinnimos: enzima convertidora de la angiotensina; cininasa
+II). Esta enzima cataliza la conversin de la angiotensina I en la sustancia vasconstrictora
+activa, angiotensina II, as como la escisin de la bradicinina, vasodilatador activo a nivel
+plasmtico y tisular.
+La reduccin en la formacin de angiotensina II y la inhibicin de la escisin de la
+bradicinina produce una vasodilatacin. Como la angiotensina II tambin estimula la
+liberacin de aldosterona, el ramiprilato causa una reduccin en la secrecin de
 aldosterona. El incremento en la actividad de la bradicinina probablemente contribuye a
-los efectos cardioprotectores y endotelioprotectores observados en la experimentación
-animal. Todavía no ha podido determinarse, en que medida esta acción también es
-responsable de ciertos efectos indeseables (p.e. tos con sensación de cosquilleo en la
+los efectos cardioprotectores y endotelioprotectores observados en la experimentacin
+animal. Todava no ha podido determinarse, en que medida esta accin tambin es
+responsable de ciertos efectos indeseables (p.e. tos con sensacin de cosquilleo en la
 garganta)
- En pacientes con nefropatía diabética, ramipril disminuye las complicaciones de la diabetes
-mellitus y por tanto la necesidad de diálisis o trasplante renal.
-En pacientes con nefropatía incipiente diabética, ramipril reduce la microalbuminuria.
- En un estudio aleatorizado, doble ciego, controlado con placebo, se administró ramipril a
-las dosis de 1,25, 2,5 ó 5 mg/día durante 27 semanas a 166 pacientes, en su mayoria
-pacientes no diabéticos, con nefropatía manifiesta (aclaramiento de creatinina 20-70
+ En pacientes con nefropata diabtica, ramipril disminuye las complicaciones de la diabetes
+mellitus y por tanto la necesidad de dilisis o trasplante renal.
+En pacientes con nefropata incipiente diabtica, ramipril reduce la microalbuminuria.
+ En un estudio aleatorizado, doble ciego, controlado con placebo, se administr ramipril a
+las dosis de 1,25, 2,5  5 mg/da durante 27 semanas a 166 pacientes, en su mayoria
+pacientes no diabticos, con nefropata manifiesta (aclaramiento de creatinina 20-70
 ml/min) y proteinuria persistente. En 97 pacientes que completaron el estudio, ramipril
-mostró una reducción en la tasa de descenso de la filtración glomerular superior a placebo
-a los 3 meses de tratamiento, siendo ésta mayor en los pacientes que fueron tratados con
-la dosis más alta de ramipril y con niveles de creatinina mayores.
- Características farmacodinámicas
-La administración de ramipril produce una marcada reducción de la resistencia arterial
-periférica. Generalmente no se producen cambios significativos en el flujo plasmático
+mostr una reduccin en la tasa de descenso de la filtracin glomerular superior a placebo
+a los 3 meses de tratamiento, siendo sta mayor en los pacientes que fueron tratados con
+la dosis ms alta de ramipril y con niveles de creatinina mayores.
+ Caractersticas farmacodinmicas
+La administracin de ramipril produce una marcada reduccin de la resistencia arterial
+perifrica. Generalmente no se producen cambios significativos en el flujo plasmtico
 renal ni el filtrado glomerular.
-La administración de ramipril a pacientes hipertensos produce una reducción de la presión
-en posición ortostática y supina sin elevación compensatoria de la frecuencia cardíaca.
-En la mayoría de los pacientes el inicio del efecto antihipertensor de una dosis única se ha
-detectado transcurridas 1-2 horas de la administración oral.
-El efecto máximo de la dosis única se alcanza por lo general entre 3 y 6 horas después de
-la administración oral. El efecto antihipertensor de una dosis única se prolonga
+La administracin de ramipril a pacientes hipertensos produce una reduccin de la presin
+en posicin ortosttica y supina sin elevacin compensatoria de la frecuencia cardaca.
+En la mayora de los pacientes el inicio del efecto antihipertensor de una dosis nica se ha
+detectado transcurridas 1-2 horas de la administracin oral.
+El efecto mximo de la dosis nica se alcanza por lo general entre 3 y 6 horas despus de
+la administracin oral. El efecto antihipertensor de una dosis nica se prolonga
 habitualmente durante 24 horas.
-El efecto antihipertensor máximo de un tratamiento continuado con ramipril se manifiesta
+El efecto antihipertensor mximo de un tratamiento continuado con ramipril se manifiesta
 gradualmente a las 3-4 semanas. Se ha demostrado que el efecto antihipertensor se
-mantiene a lo largo de un tratamiento sostenido, de 2 años de duración.
-La interrupción brusca del tratamiento con ramipril no produce un rápido y exacerbado
-incremento (rebote) de la presión arterial.
-En un estudio controlado con placebo realizado en pacientes mayores de 55 años con un
+mantiene a lo largo de un tratamiento sostenido, de 2 aos de duracin.
+La interrupcin brusca del tratamiento con ramipril no produce un rpido y exacerbado
+incremento (rebote) de la presin arterial.
+En un estudio controlado con placebo realizado en pacientes mayores de 55 aos con un
 riesgo cardiovascular elevado debido a enfermedad vascular (tales como antecedentes de
-enfermedad cardíaca coronaria, historia clínica de ictus o historia clínica de enfermedad
-vascular periférica) o debido a diabetes mellitus, con al menos un factor de riesgo
-adicional (microalbuminuria, hipertensión, niveles elevados de colesterol total, niveles
-bajos de colesterol HDL, fumador habitual), se administró ramipril a una dosis de 10
-mg/día junto con la terapia estándar a unos 9200 pacientes de forma preventiva. Este
-estudio demostró que ramipril reduce en un 22%, de forma significativa, la incidencia del
-infarto de miocardio, ictus o muerte cardiovascular. Además ramipril reduce la mortalidad
-total en un 16%, así como la necesidad de revascularizaciones en un 15% y retrasa el
-comienzo y progresión de la insuficiencia cardíaca congestiva. Ramipril reduce el riesgo
-de desarrollo de la nefropatía manifiesta en un 24% respecto a placebo, tanto en la
-población global como en los diabéticos. Ramipril reduce también significativamente la
-aparición de microalbuminuria respecto a placebo, en un 10% en el total de la población,
-y en un 8% en los diabéticos. Estos efectos se observaron tanto en pacientes hipertensos
+enfermedad cardaca coronaria, historia clnica de ictus o historia clnica de enfermedad
+vascular perifrica) o debido a diabetes mellitus, con al menos un factor de riesgo
+adicional (microalbuminuria, hipertensin, niveles elevados de colesterol total, niveles
+bajos de colesterol HDL, fumador habitual), se administr ramipril a una dosis de 10
+mg/da junto con la terapia estndar a unos 9200 pacientes de forma preventiva. Este
+estudio demostr que ramipril reduce en un 22%, de forma significativa, la incidencia del
+infarto de miocardio, ictus o muerte cardiovascular. Adems ramipril reduce la mortalidad
+total en un 16%, as como la necesidad de revascularizaciones en un 15% y retrasa el
+comienzo y progresin de la insuficiencia cardaca congestiva. Ramipril reduce el riesgo
+de desarrollo de la nefropata manifiesta en un 24% respecto a placebo, tanto en la
+poblacin global como en los diabticos. Ramipril reduce tambin significativamente la
+aparicin de microalbuminuria respecto a placebo, en un 10% en el total de la poblacin,
+y en un 8% en los diabticos. Estos efectos se observaron tanto en pacientes hipertensos
 como en normotensos.
- 5.2 Propiedades farmacocinéticas
-El profármaco ramipril sufre un extenso proceso de metabolización hepática de ""primer
-paso"" que es esencial para la formación del único metabolito activo a ramiprilato
-(hidrólisis que se efectúa principalmente en el hígado)
+ 5.2 Propiedades farmacocinticas
+El profrmaco ramipril sufre un extenso proceso de metabolizacin heptica de ""primer
+paso"" que es esencial para la formacin del nico metabolito activo a ramiprilato
+(hidrlisis que se efecta principalmente en el hgado)
 Aparte de ser activado a ramiprilato el ramipril es glucuronizado y transformado en
-ramipril-dicetopiperacina (éster). El ramiprilato también es glucuronizado y transformado
-en      ramiprilato-dicetopiperacina      (ácido).      Como       resultado      de  esta
-activación/metabolización del profármaco, aproximadamente el 20% del ramipril
-administrado por vía oral es biodisponible.
-Tras la administración oral de 10 mg de ramipril marcado radiactivamente,
+ramipril-dicetopiperacina (ster). El ramiprilato tambin es glucuronizado y transformado
+en      ramiprilato-dicetopiperacina      (cido).      Como       resultado      de  esta
+activacin/metabolizacin del profrmaco, aproximadamente el 20% del ramipril
+administrado por va oral es biodisponible.
+Tras la administracin oral de 10 mg de ramipril marcado radiactivamente,
 aproximadamente el 40% de la radiactividad total se excreta por las heces y
 aproximadamente el 60% por la orina.
-Tras la administración intravenosa de ramipril, aproximadamente del 50% al 60% de la
+Tras la administracin intravenosa de ramipril, aproximadamente del 50% al 60% de la
 dosis ha sido detectado en la orina (como ramipril y metabolitos); aproximadamente el
-50% se eliminaron aparentemente por vías no renales. Tras la administración intravenosa
+50% se eliminaron aparentemente por vas no renales. Tras la administracin intravenosa
 de ramiprilato, aproximadamente el 70% de esta sustancia y sus metabolitos se
-encontraron en la orina, indicando una eliminación no renal de ramiprilato de
-aproximadamente el 30%. Tras la administración oral de 5 mg de ramipril en pacientes
-con drenaje de vías biliares, aproximadamente la misma cantidad de ramipril y de sus
-metabolitos se excretó por la orina y por la bilis durante las primeras 24 horas.
+encontraron en la orina, indicando una eliminacin no renal de ramiprilato de
+aproximadamente el 30%. Tras la administracin oral de 5 mg de ramipril en pacientes
+con drenaje de vas biliares, aproximadamente la misma cantidad de ramipril y de sus
+metabolitos se excret por la orina y por la bilis durante las primeras 24 horas.
 Aproximadamente del 80 al 90% de los metabolitos en orina y bilis se han identificado
-como ramiprilato o metabolitos del ramiprilato. El glucurónido de ramipril y ramipril-
+como ramiprilato o metabolitos del ramiprilato. El glucurnido de ramipril y ramipril-
 dicetopiperacina representan aproximadamente entre el 10 y 20% de la cantidad total, de
-donde se infiere que el ramipril no metabolizado ascendía al 2% aproximadamente.
-Los estudios con mamíferos han demostrado que ramipril pasa a leche materna.
-El ramipril se absorbe rápidamente tras su administración oral. Tal como puede medirse a
-través de la detección de radiactividad en orina, que representa sólo una de las distintas
-vías de eliminación, la absorción de ramipril es como mínimo de un 56%. La
-administración simultánea de ramipril con la comida no tiene un efecto significativo en la
-absorción.
-Los picos de concentración plasmática de ramipril se alcanzan alrededor de 1 hora
-después de su administración oral. El período de vida media de eliminación de ramipril es
-de aproximadamente 1 hora. Los picos plasmáticos de concentración de ramiprilato se
-alcanzan de 2 a 4 horas después de la administración de ramipril.
-Las concentraciones plasmáticas de ramipril disminuyen de forma polifásica. La
-distribución inicial y fase de eliminación tiene un período de vida media aproximado de 3
-horas. Seguida por una fase intermedia (período de vida media aproximada de 15 horas) y
-de una fase terminal con concentraciones plasmáticas de ramiprilato muy reducidas y un
-período de vida media aproximada de 4 a 5 días. Esta fase terminal se debe a la lenta
-disociación de ramiprilato de su estrecha, pero a la vez saturable, unión con la ECA.
-A pesar de esta larga fase terminal, una dosis diaria de 2,5 o más mg de ramipril alcanza
-un estado de equilibrio estable de ramiprilato en plasma a los 4 días aproximadamente.
-El período de vida media efectivo, significativo para una dosis, es de 13 a 17 horas en
-condiciones de dosis múltiple.
-Tras la administración intravenosa, el volumen de distribución sistémico de ramipril es de
-90 litros aproximadamente y el volumen de distribución sistémico relativo de ramiprilato
+donde se infiere que el ramipril no metabolizado ascenda al 2% aproximadamente.
+Los estudios con mamferos han demostrado que ramipril pasa a leche materna.
+El ramipril se absorbe rpidamente tras su administracin oral. Tal como puede medirse a
+travs de la deteccin de radiactividad en orina, que representa slo una de las distintas
+vas de eliminacin, la absorcin de ramipril es como mnimo de un 56%. La
+administracin simultnea de ramipril con la comida no tiene un efecto significativo en la
+absorcin.
+Los picos de concentracin plasmtica de ramipril se alcanzan alrededor de 1 hora
+despus de su administracin oral. El perodo de vida media de eliminacin de ramipril es
+de aproximadamente 1 hora. Los picos plasmticos de concentracin de ramiprilato se
+alcanzan de 2 a 4 horas despus de la administracin de ramipril.
+Las concentraciones plasmticas de ramipril disminuyen de forma polifsica. La
+distribucin inicial y fase de eliminacin tiene un perodo de vida media aproximado de 3
+horas. Seguida por una fase intermedia (perodo de vida media aproximada de 15 horas) y
+de una fase terminal con concentraciones plasmticas de ramiprilato muy reducidas y un
+perodo de vida media aproximada de 4 a 5 das. Esta fase terminal se debe a la lenta
+disociacin de ramiprilato de su estrecha, pero a la vez saturable, unin con la ECA.
+A pesar de esta larga fase terminal, una dosis diaria de 2,5 o ms mg de ramipril alcanza
+un estado de equilibrio estable de ramiprilato en plasma a los 4 das aproximadamente.
+El perodo de vida media efectivo, significativo para una dosis, es de 13 a 17 horas en
+condiciones de dosis mltiple.
+Tras la administracin intravenosa, el volumen de distribucin sistmico de ramipril es de
+90 litros aproximadamente y el volumen de distribucin sistmico relativo de ramiprilato
 es aproximadamente 500 litros.
                                                                                               MINISTERIO
-La unión a proteínas del ramipril y del ramiprilato es respectivamente del 73% y 56%
+La unin a protenas del ramipril y del ramiprilato es respectivamente del 73% y 56%
 aproximadamente.
-En probandos sanos, entre 65 y 76 años, la cinética de ramipril y de ramiprilato son
-similares a las obtenidas con probandos sanos jóvenes.
-La excreción renal del ramiprilato está reducida en pacientes con insuficiencia renal y el
+En probandos sanos, entre 65 y 76 aos, la cintica de ramipril y de ramiprilato son
+similares a las obtenidas con probandos sanos jvenes.
+La excrecin renal del ramiprilato est reducida en pacientes con insuficiencia renal y el
 aclaramiento de ramiprilato es proporcional al aclaramiento de creatinina. Esto da como
-resultado unas altas concentraciones plasmáticas de ramiprilato que diminuyen más
-lentamente que en las personas con función renal normal.
-Cuando se administran dosis altas de ramipril (10 mg), la alteración de la función hepática
-retarda la activación de ramipril en ramiprilato, resultando en un aumento de los niveles
-plasmáticos de ramipril y una lentificación del proceso de eliminación de ramiprilato.
+resultado unas altas concentraciones plasmticas de ramiprilato que diminuyen ms
+lentamente que en las personas con funcin renal normal.
+Cuando se administran dosis altas de ramipril (10 mg), la alteracin de la funcin heptica
+retarda la activacin de ramipril en ramiprilato, resultando en un aumento de los niveles
+plasmticos de ramipril y una lentificacin del proceso de eliminacin de ramiprilato.
 Al igual que sucede en sujetos sanos y en hipertensos, en pacientes con insuficiencia
-cardíaca congestiva no se observó ninguna acumulación destacable de ramiprilato, tras la
-administración oral de 5 mg diarios de ramipril durante 2 semanas.
- 5.3 Datos preclínicos sobre seguridad
+cardaca congestiva no se observ ninguna acumulacin destacable de ramiprilato, tras la
+administracin oral de 5 mg diarios de ramipril durante 2 semanas.
+ 5.3 Datos preclnicos sobre seguridad
 Toxicidad aguda
-La administración oral de ramipril, ha demostrado estar exenta de toxicidad aguda, con
-una DL50 superior a 10.000 mg/kg en el ratón y la rata y superior a 1000 mg/kg p.c. en el
+La administracin oral de ramipril, ha demostrado estar exenta de toxicidad aguda, con
+una DL50 superior a 10.000 mg/kg en el ratn y la rata y superior a 1000 mg/kg p.c. en el
 perro Beagle.
- Toxicidad crónica
-Se realizaron estudios de administración crónica en rata, perro y mono. En la rata, dosis
-diarias del orden de 40 mg/kg produjeron desviaciones en los electrolitos plasmáticos y
+ Toxicidad crnica
+Se realizaron estudios de administracin crnica en rata, perro y mono. En la rata, dosis
+diarias del orden de 40 mg/kg produjeron desviaciones en los electrolitos plasmticos y
 anemia. A la dosis diaria de 3,2 mg/kg o superiores, aparecieron algunas evidencias de
-cambios en la morfología renal (atrofia tubular distal). Sin embargo, estos efectos pueden
-ser explicados en términos farmacodinámicos y son característicos del tipo de sustancia.
-Dosis diarias de 2 mg/kg fueron toleradas por la rata sin mostrar efectos tóxicos. La
-atrofia tubular aparece sólo en rata pero no en perro y en mono.
-Como expresión de la actividad farmacodinámica de ramipril (prueba de un aumento
-reactivo de la producción de renina motivado por la reducción en la formación de
-angiotensina II) se detectó un pronunciado aumento del aparato yuxtaglomerular en perro
+cambios en la morfologa renal (atrofia tubular distal). Sin embargo, estos efectos pueden
+ser explicados en trminos farmacodinmicos y son caractersticos del tipo de sustancia.
+Dosis diarias de 2 mg/kg fueron toleradas por la rata sin mostrar efectos txicos. La
+atrofia tubular aparece slo en rata pero no en perro y en mono.
+Como expresin de la actividad farmacodinmica de ramipril (prueba de un aumento
+reactivo de la produccin de renina motivado por la reduccin en la formacin de
+angiotensina II) se detect un pronunciado aumento del aparato yuxtaglomerular en perro
 y en mono especialmente con dosis diarias de 250 mg/kg o superiores. En perro y mono
-se han encontrado signos de desviación en los electrolitos plasmáticos y variaciones del
-cuadro hemático. En perro y mono se toleraron dosis diarias de 2,5 mg/kg y 8 mg/kg
+se han encontrado signos de desviacin en los electrolitos plasmticos y variaciones del
+cuadro hemtico. En perro y mono se toleraron dosis diarias de 2,5 mg/kg y 8 mg/kg
 respectivamente, sin efectos nocivos.
- Toxicología de la reproducción
-Los estudios toxicológicos de la reproducción en rata, conejo y mono no revelaron
-propiedades teratogénicas. La fertilidad no se alteró en ratas macho ni en ratas hembra. La
-administración de ramipril a ratas hembra durante los períodos fetal y de lactancia
-produjeron daño renal irreversible (dilatación de la pelvis renal) en la descendencia a
+ Toxicologa de la reproduccin
+Los estudios toxicolgicos de la reproduccin en rata, conejo y mono no revelaron
+propiedades teratognicas. La fertilidad no se alter en ratas macho ni en ratas hembra. La
+administracin de ramipril a ratas hembra durante los perodos fetal y de lactancia
+produjeron dao renal irreversible (dilatacin de la pelvis renal) en la descendencia a
 partir de una dosis de 50 mg/kg p.c.
 Cuando los inhibidores de la ECA han sido administrados a mujeres en el segundo y
-tercer trimestre de la gestación, se han notificado casos, algunas veces en conjunción con
+tercer trimestre de la gestacin, se han notificado casos, algunas veces en conjuncin con
 oligohidramnios (supuestamente como resultado de la insuficiencia renal fetal), de efectos
-perjudiciales sobre el feto y el recién nacido que incluían deformidad craneofacial,
-hipoplasia pulmonar, contracturas de las extremidades fetales, hipotensión, anuria,
-insuficiencia renal reversible e irreversible y muerte. También se observó en humanos
+perjudiciales sobre el feto y el recin nacido que incluan deformidad craneofacial,
+hipoplasia pulmonar, contracturas de las extremidades fetales, hipotensin, anuria,
+insuficiencia renal reversible e irreversible y muerte. Tambin se observ en humanos
 prematuridad, retraso del crecimiento intrauterino y persistencia del agujero de Botal,
-aunque no se puede asegurar que estos fenómenos sean consecuencia de la exposición a
+aunque no se puede asegurar que estos fenmenos sean consecuencia de la exposicin a
 los inhibidores de la ECA.
- Inmunotoxicología
-De los ensayos de toxicología no se infiere ningún defecto inmunotóxico de ramipril.
+ Inmunotoxicologa
+De los ensayos de toxicologa no se infiere ningn defecto inmunotxico de ramipril.
  Mutagenicidad
 Los exhaustivos ensayos sobre mutagenicidad utilizando varios sistemas distintos de
-comprobación no permiten concluir que ramipril posea propiedades mutagénicas ni
-genotóxicas.
- Potencial neoplásico
-Los estudios a largo plazo en ratón y rata no han dado ninguna indicación sobre efectos
-tumorígenos.
-La aparición, en rata, de túbulos renales con células oxifílicas y túbulos con hiperplasia
-celular oxifílica se consideran una respuesta a las alteraciones funcionales y a cambios
-morfológicos, y no una respuesta neoplásica o pre-neoplásica.
+comprobacin no permiten concluir que ramipril posea propiedades mutagnicas ni
+genotxicas.
+ Potencial neoplsico
+Los estudios a largo plazo en ratn y rata no han dado ninguna indicacin sobre efectos
+tumorgenos.
+La aparicin, en rata, de tbulos renales con clulas oxiflicas y tbulos con hiperplasia
+celular oxiflica se consideran una respuesta a las alteraciones funcionales y a cambios
+morfolgicos, y no una respuesta neoplsica o pre-neoplsica.
  "
 6. DATOS FARMACEUTICOS
-	6.1 Relación de excipientes
+	6.1 Relacin de excipientes
 - Celulosa microcristalina
-- Almidón de maiz pregelatinizado
-- Dióxido de silicio
+- Almidn de maiz pregelatinizado
+- Dixido de silicio
 - Hidrocloruro de glicina
 - Glicerol dibehenato
-- Óxido de hierro amarillo (E-172) en Ramipril Alter 2,5 mg y óxido de hierro rojo (E-
+- xido de hierro amarillo (E-172) en Ramipril Alter 2,5 mg y xido de hierro rojo (E-
 172) en Ramipril Alter 5 mg.
  6.2 Incompatibilidades
 No se han descrito
- 6.3 Período de validez
-2 años
- 6.4 Precauciones especiales de conservación
-No conservar a temperatura superior a 25ºC. Conservar en el envase original.
+ 6.3 Perodo de validez
+2 aos
+ 6.4 Precauciones especiales de conservacin
+No conservar a temperatura superior a 25C. Conservar en el envase original.
  6.5 Naturaleza y contenido de recipiente
 Strip de Aluminio/Aluminio
                                                                                               MINISTERIO
 Ramipril Alter 2,5 mg comprimidos: 28 comprimidos
 Ramipril Alter 5 mg comprimidos: 28 comprimidos
- 6.6 Instrucciones de uso/ manipulación
+ 6.6 Instrucciones de uso/ manipulacin
 No procede
  
-7. TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
+7. TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
 	
-8. NÚMERO DE AUTORIZACIÓN DE COMERCIALIZACIÓN
-	9. FECHA DE LA PRIMERA AUTORIZACIÓN/REVALIDACIÓN DE LA
-AUTORIZACIÓN
+8. NMERO DE AUTORIZACIN DE COMERCIALIZACIN
+	9. FECHA DE LA PRIMERA AUTORIZACIN/REVALIDACIN DE LA
+AUTORIZACIN
 Septiembre 2005
- 10. FECHA DE REVISIÓN DEL TEXTO
+ 10. FECHA DE REVISIN DEL TEXTO
 
 	Prospectos de medicamentos.

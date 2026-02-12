@@ -1,265 +1,265 @@
-SECALIP 200 mg, 30 cápsulas
-	Información Basica del medicamento Toda la información del medicamento 1        DENOMINACIÓN DEL MEDICAMENTO
-SECALIP 200 mg, cápsulas.
+SECALIP 200 mg, 30 cpsulas
+	Informacin Basica del medicamento Toda la informacin del medicamento 1        DENOMINACIN DEL MEDICAMENTO
+SECALIP 200 mg, cpsulas.
  
-2.      COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
+2.      COMPOSICIN CUALITATIVA Y CUANTITATIVA
 	
-3.       FORMA FARMACÉUTICA
+3.       FORMA FARMACUTICA
 	
-4.        DATOS CLÍNICOS
-	4.2.      Posología y forma de administración:
-En asociación con la dieta, este medicamento constituye un tratamiento a largo plazo, la
-eficacia del mismo debe comprobarse periódicamente.
-La respuesta terapéutica se comprobará mediante la determinación de los valores lipídicos
-séricos (colesterol total, LDL-C, triglicéridos). En caso de no alcanzar una respuesta
-adecuada después de varios meses de tratamiento (por ejemplo 3 meses), deben de ser
-previstas medidas terapéuticas complementarias o diferentes.
-Posología:
-Adultos: La pauta posológica es de una cápsula por día, administrada con una de las
+4.        DATOS CLNICOS
+	4.2.      Posologa y forma de administracin:
+En asociacin con la dieta, este medicamento constituye un tratamiento a largo plazo, la
+eficacia del mismo debe comprobarse peridicamente.
+La respuesta teraputica se comprobar mediante la determinacin de los valores lipdicos
+sricos (colesterol total, LDL-C, triglicridos). En caso de no alcanzar una respuesta
+adecuada despus de varios meses de tratamiento (por ejemplo 3 meses), deben de ser
+previstas medidas teraputicas complementarias o diferentes.
+Posologa:
+Adultos: La pauta posolgica es de una cpsula por da, administrada con una de las
 principales comidas.
 Los pacientes que toman actualmente un comprimido de 145 mg de fenofibrato o un
-comprimido de 160 mg pueden cambiar a una cápsula de 200 mg de fenofibrato
+comprimido de 160 mg pueden cambiar a una cpsula de 200 mg de fenofibrato
 micronizado sin que sea necesario ajuste de dosis.
 Ancianos: en pacientes ancianos, se recomienda la dosis usual para adultos.
-Pacientes con deterioro de la función renal: Es preciso reducir la dosis. Se recomienda
-administrar a estos pacientes la forma farmacéutica que contenga la menor dosis de
+Pacientes con deterioro de la funcin renal: Es preciso reducir la dosis. Se recomienda
+administrar a estos pacientes la forma farmacutica que contenga la menor dosis de
 principio activo.
-Niños: Este medicamento está contraindicado en niños.
-Pacientes con enfermedades hepáticas: No se ha estudiado este grupo de pacientes.
+Nios: Este medicamento est contraindicado en nios.
+Pacientes con enfermedades hepticas: No se ha estudiado este grupo de pacientes.
  4.3.     Contraindicaciones:
-- Insuficiencia hepática (incluida cirrosis biliar)
+- Insuficiencia heptica (incluida cirrosis biliar)
 - Insuficiencia renal
-- Niños
+- Nios
         - Hipersensibilidad al fenofibrato o a cualquiera de los componentes de este medicamento
 - Reacciones conocidas de fotosensibilidad o fototoxicidad durante el tratamiento con
 fibratos o ketoprofeno.
-- Cálculos biliares
-- Pancreatitis aguda o crónica, con la excepción de pancreatitis aguda debida a
+- Clculos biliares
+- Pancreatitis aguda o crnica, con la excepcin de pancreatitis aguda debida a
 hipertrigliceridemia grave.
          Empleo durante el embarazo y la lactancia: ver apartado 4.6.
  4.4.     Advertencia y precauciones especiales de empleo:
 Las hipercolesterolemias secundarias causadas por diabetes mellitus de tipo 2 no
-controlada, hipotiroidismo, síndrome nefrótico, disproteinemia, trastorno obstructivo
-hepático, tratamiento farmacológico, alcoholismo, deben ser adecuadamente tratadas antes
+controlada, hipotiroidismo, sndrome nefrtico, disproteinemia, trastorno obstructivo
+heptico, tratamiento farmacolgico, alcoholismo, deben ser adecuadamente tratadas antes
 de iniciar la terapia con fenofibrato.
-En las pacientes hiperlipidémicas bajo tratamiento con estrógenos o anticonceptivos
-estrogénicos, es preciso determinar si su hiperlipidemia es primaria o secundaria (los
-eventuales altos niveles lipídicos pueden ser debidos a la administración oral de
-estrógenos).
-Función hepática: Al igual que con otros hipolipemiantes, se han observado aumentos de
-transaminasas en algunos pacientes. En la mayoría de los casos, estos aumentos fueron
-transitorios, leves y asintomáticos. Se recomienda, sin embargo, un control sistemático de
-las transaminasas cada 3 meses, durante los 12 primeros meses de tratamiento. Deberá
-prestarse especial atención a aquellos pacientes que desarrollen un aumento de
-transaminasas, y se suspenderá el tratamiento en caso de que los niveles de las ASAT y
-ALAT superen el triple del límite superior del valor normal o 100 UI.
-Pancreatitis: Se ha observado la aparición de pancreatitis en pacientes en tratamiento con
+En las pacientes hiperlipidmicas bajo tratamiento con estrgenos o anticonceptivos
+estrognicos, es preciso determinar si su hiperlipidemia es primaria o secundaria (los
+eventuales altos niveles lipdicos pueden ser debidos a la administracin oral de
+estrgenos).
+Funcin heptica: Al igual que con otros hipolipemiantes, se han observado aumentos de
+transaminasas en algunos pacientes. En la mayora de los casos, estos aumentos fueron
+transitorios, leves y asintomticos. Se recomienda, sin embargo, un control sistemtico de
+las transaminasas cada 3 meses, durante los 12 primeros meses de tratamiento. Deber
+prestarse especial atencin a aquellos pacientes que desarrollen un aumento de
+transaminasas, y se suspender el tratamiento en caso de que los niveles de las ASAT y
+ALAT superen el triple del lmite superior del valor normal o 100 UI.
+Pancreatitis: Se ha observado la aparicin de pancreatitis en pacientes en tratamiento con
 fenofibrato (ver apartado 4.3 y 4.8). Este acontecimiento puede ser el resultado de una falta
 de eficacia en pacientes con una hipertrigliceridemia grave, de un efecto directo del
-fármaco, o de un fenómeno secundario en el cual interviene la formación de cálculos
-biliares o sedimentos con obstrucción del conducto biliar común.
-Músculo: Se han observado bajo la administración de fibratos y otros hipolipemiantes,
+frmaco, o de un fenmeno secundario en el cual interviene la formacin de clculos
+biliares o sedimentos con obstruccin del conducto biliar comn.
+Msculo: Se han observado bajo la administracin de fibratos y otros hipolipemiantes,
 casos de toxicidad muscular, incluyendo raramente casos de rabdomiolisis. La incidencia de
 estos trastornos aumenta en caso de hipoalbuminemia e insuficiencia renal previa. Se
-sospechará toxicidad muscular en pacientes que presenten mialgia difusa, miositis,
+sospechar toxicidad muscular en pacientes que presenten mialgia difusa, miositis,
 calambres, debilidad muscular y/o elevaciones marcadas de CPK (superiores a 5 veces el
-valor normal). En tales casos, se suspenderá el tratamiento con fenofibrato.
+valor normal). En tales casos, se suspender el tratamiento con fenofibrato.
 El riesgo de desarrollar rabdomiolisis puede aumentar en pacientes predispuestos a
-miopatias y/o rabdomiolisis, incluyendo a mayores de 70 años, historial personal o familiar
+miopatias y/o rabdomiolisis, incluyendo a mayores de 70 aos, historial personal o familiar
 de trastornos musculares hereditarios, insuficiencia renal, hipoalbuminemia, hipotiroidismo
-y a los que ingieren grandes cantidades de alcohol. Deberá tenerse especial precaución con
-estos pacientes y sopesar cuidadosamente la relación entre los posibles beneficios y los
+y a los que ingieren grandes cantidades de alcohol. Deber tenerse especial precaucin con
+estos pacientes y sopesar cuidadosamente la relacin entre los posibles beneficios y los
 riesgos de la terapia con fenofibrato.
 El riesgo de toxicidad muscular puede aumentar cuando el medicamento se administra en
-asociación con otros fibratos o con inhibidores de la HMG-CoA reductasa, especialmente
-en caso de existir trastornos musculares anteriores. En consecuencia, la co-prescripción de
-fenofibrato con estatinas deberá reservarse a aquellos pacientes que presenten una grave
+asociacin con otros fibratos o con inhibidores de la HMG-CoA reductasa, especialmente
+en caso de existir trastornos musculares anteriores. En consecuencia, la co-prescripcin de
+fenofibrato con estatinas deber reservarse a aquellos pacientes que presenten una grave
 dislipidemia asociada a un alto riesgo cardiovascular pero sin antecedentes de afecciones
-musculares Esta combinación terapéutica se usará con precaución y se vigilará atentamente
+musculares Esta combinacin teraputica se usar con precaucin y se vigilar atentamente
 cualquier signo de toxicidad muscular.
-Función Renal: El tratamiento deberá interrumpirse cuando los niveles de creatinina sean
-superiores al 50% del límite superior del valor normal.Se recomienda tener en cuenta los
+Funcin Renal: El tratamiento deber interrumpirse cuando los niveles de creatinina sean
+superiores al 50% del lmite superior del valor normal.Se recomienda tener en cuenta los
 niveles de creatinina durante los 3 primeros meses del tratamiento.
          Este medicamento contiene lactosa. Por lo tanto los pacientes con problemas hereditarios de
-intolerancia a la galactosa, con déficit de Lapp lactasa o malabsorción de glucosa-galactosa
+intolerancia a la galactosa, con dficit de Lapp lactasa o malabsorcin de glucosa-galactosa
 no deben tomar este medicamento.
- 4.5.     Interacción con con otros medicamentos y otras formas de interacción:
+ 4.5.     Interaccin con con otros medicamentos y otras formas de interaccin:
 Anticoagulantes orales: El fenofibrato potencia el efecto de los anticoagulantes orales y
 puede incrementar el riesgo de hemorragia. Se recomienda reducir en un tercio la dosis de
 los anticoagulantes al iniciar el tratamiento con fenofibrato e ir ajustando gradualmente la
-dosis, si fuese necesario, en función de los controles INR (International Normalised Ratio).
-Por lo que no se recomienda esta asociación.
-Ciclosporina: Se han observado algunos casos graves de deterioro de la función renal,
+dosis, si fuese necesario, en funcin de los controles INR (International Normalised Ratio).
+Por lo que no se recomienda esta asociacin.
+Ciclosporina: Se han observado algunos casos graves de deterioro de la funcin renal,
 aunque reversibles, durante el tratamiento concomitante de fenofibrato y ciclosporina. Se
-controlará pues con especial atención la función renal de estos pacientes y se suspenderá el
-tratamiento con fenofibrato en caso de grave alteración de los parámetros biológicos.
+controlar pues con especial atencin la funcin renal de estos pacientes y se suspender el
+tratamiento con fenofibrato en caso de grave alteracin de los parmetros biolgicos.
 Inhibidores de la HMG-CoA reductasa y otros fibratos: El riesgo de toxicidad muscular
-grave aumenta cuando el fenofibrato es utilizado en asociación con inhibidores de la HMG-
-CoA reductasa o con otros fibratos. Esta asociación terapéutica debe utilizarse con
-precaución y se vigilará atentamente cualquier signo de toxicidad muscular (ver apartado
+grave aumenta cuando el fenofibrato es utilizado en asociacin con inhibidores de la HMG-
+CoA reductasa o con otros fibratos. Esta asociacin teraputica debe utilizarse con
+precaucin y se vigilar atentamente cualquier signo de toxicidad muscular (ver apartado
 4.4.)
-Enzimas del P450 citocromo: Estudios in vitro con microsomas de hígado humano indican
-que tanto el fenofibrato como el ácido fenofíbrico no son inhibidores del citcromo (CYP) P
+Enzimas del P450 citocromo: Estudios in vitro con microsomas de hgado humano indican
+que tanto el fenofibrato como el cido fenofbrico no son inhibidores del citcromo (CYP) P
 450 isoformas CYP3A4, CYP2D6, CYP2E1, o CYP1A2. Son inhibidores con baja
 intensidad del CYP2C19 y del CYP2A6, inhibidores con baja a moderada intensidad del
-CYP2C9 a concentraciones terapéuticas.
+CYP2C9 a concentraciones teraputicas.
  4.6.    Embarazo y lactancia:
 No se dispone de datos sobre el uso del fenofibrato en mujeres embarazadas.
-Los estudios en animales no demostraron ningún efecto teratógenico. Los efectos
-embriotóxicos aparecen a las dosis de toxicidad materna (ver 5.3). El riesgo potencial para
-los humanos no es conocido. Por lo tanto, Secalip deberá ser administrado durante el
-embarazo sólo tras una cuidadosa valoración de la relación beneficio / riesgo.
-No hay datos sobre la excreción del fenofibrato o de sus metabolitos en la leche materna.
-Por lo tanto, no se empleará Secalip en madres en periodo de lactancia
- 4.7     Efectos sobre la capacidad para conducir vehículos y utilizar maquinaria:
-         Secalip no influye sobre la capacidad para conducir vehículos y utilizar maquinaria.
+Los estudios en animales no demostraron ningn efecto teratgenico. Los efectos
+embriotxicos aparecen a las dosis de toxicidad materna (ver 5.3). El riesgo potencial para
+los humanos no es conocido. Por lo tanto, Secalip deber ser administrado durante el
+embarazo slo tras una cuidadosa valoracin de la relacin beneficio / riesgo.
+No hay datos sobre la excrecin del fenofibrato o de sus metabolitos en la leche materna.
+Por lo tanto, no se emplear Secalip en madres en periodo de lactancia
+ 4.7     Efectos sobre la capacidad para conducir vehculos y utilizar maquinaria:
+         Secalip no influye sobre la capacidad para conducir vehculos y utilizar maquinaria.
  4.8.    Reacciones adversas:
 Las frecuencias se han definido de la siguiente forma: muy frecuente (>1/10), frecuente
 (>1/100, <1/10), poco frecuente (>1/1.000, <1/100), rara (>1/10.000, <1/1.000), muy rara
 (<1/10.000), incluyendo informes aislados.
          Trastornos gastrointestinales:
                                                                                                         MINISTERIO
-Frecuentes: trastornos digestivos, gástricos o intestinales (dolor abdominal, nauseas,
-vómitos, diarrea, flatulencia) de moderada intensidad
+Frecuentes: trastornos digestivos, gstricos o intestinales (dolor abdominal, nauseas,
+vmitos, diarrea, flatulencia) de moderada intensidad
 Poco frecuentes: pancreatitis*
  Trastornos hepatobiliares :
 Frecuentes: Se ha observado en algunos pacientes elevaciones moderadas del nivel de las
-transaminasas séricas (ver precauciones especiales de empleo.)
-Poco frecuentes: desarrollo de cálculos biliares
-Muy raros: episodios de hepatitis. En caso de aparición de síntomas indicativos de hepatitis
-(tales como ictericia, prurito) se deben realizar nuevos análisis clínicos para su verificación
-y se suspenderá el tratamiento con fenofibrato si fuese necesario (ver advertencias y
+transaminasas sricas (ver precauciones especiales de empleo.)
+Poco frecuentes: desarrollo de clculos biliares
+Muy raros: episodios de hepatitis. En caso de aparicin de sntomas indicativos de hepatitis
+(tales como ictericia, prurito) se deben realizar nuevos anlisis clnicos para su verificacin
+y se suspender el tratamiento con fenofibrato si fuese necesario (ver advertencias y
 precauciones)
- Trastornos del tejido de la piel y subcutáneos:
+ Trastornos del tejido de la piel y subcutneos:
 Frecuentes: rash, prurito, urticaria o reacciones de fotosensibilidad
 Raros: alopecia
-Muy raros: fotosensibilidad cutánea con eritema, vesiculación o nodulación de las partes de
-la piel expuestas a los rayos solares o a la luz UV artificial (lámparas solares) en ciertos
-casos individuales (incluso varios meses después de la suspensión del tratamiento)
+Muy raros: fotosensibilidad cutnea con eritema, vesiculacin o nodulacin de las partes de
+la piel expuestas a los rayos solares o a la luz UV artificial (lmparas solares) en ciertos
+casos individuales (incluso varios meses despus de la suspensin del tratamiento)
  Trastornos musculares, de los tejidos conjuntivos y de los huesos:
 Raros: mialgia difusa, miositis, calambres musculares y debilidad muscular
 Muy raros: rabdomiolisis
- Trastornos cardíacos y vasculares
+ Trastornos cardacos y vasculares
 Poco frecuentes: tromboembolismo (tromboembolismo pulmonar, trombosis venosa
 profunda)*.
- Trastornos del sistema linfático y sanguíneo:
+ Trastornos del sistema linftico y sanguneo:
 Raros: disminuciones de las tasas de hemoglobina y leucocitos
  Trastornos del sistema nervioso:
 Raros: astenia sexual, cefalea
- Trastornos respiratorios, torácicos y mediastínicos
-Muy raros: neumopatías intersticiales
- Variaciones en los análisis de laboratorio:
-Poco frecuentes: aumentos de las tasas séricas de creatinina y urea
+ Trastornos respiratorios, torcicos y mediastnicos
+Muy raros: neumopatas intersticiales
+ Variaciones en los anlisis de laboratorio:
+Poco frecuentes: aumentos de las tasas sricas de creatinina y urea
  * En el estudio FIELD, ensayo controlado aleatorio con placebo realizado con 9795
-pacientes con diabetes mellitus tipo 2, se observó un aumento de casos de pancreatitis,
-estadísticamente significativo, en los pacientes tratados con fenofibrato versus los pacientes
-tratados con placebo (0,8% versus 0,5%; p = 0,031). En el mismo estudio, se observó un
-aumento en la incidencia de embolismo pulmonar, estadísticamente significativo (0,7% en
+pacientes con diabetes mellitus tipo 2, se observ un aumento de casos de pancreatitis,
+estadsticamente significativo, en los pacientes tratados con fenofibrato versus los pacientes
+tratados con placebo (0,8% versus 0,5%; p = 0,031). En el mismo estudio, se observ un
+aumento en la incidencia de embolismo pulmonar, estadsticamente significativo (0,7% en
 el grupo placebo versus 1,1% en el grupo fenofibrato; p = 0,022) y un aumento de
-trombosis venosa profunda, estadísticamente no significativo (placebo: 1,0 % [48/4900
+trombosis venosa profunda, estadsticamente no significativo (placebo: 1,0 % [48/4900
 pacientes] versus fenofibrato 1.4% [67/4895 pacientes]; p = 0,074).
- 4.9.    Sobredosificación:
-No se ha relatado ningún caso de sobredosificación. No se conoce ningún antídoto
-específico. En caso de sobredosificación, recurrir al tratamiento sintomático e instaurar las
-medidas de soporte necesarias. El fenofibrato no puede ser eliminado por hemodiálisis.
+ 4.9.    Sobredosificacin:
+No se ha relatado ningn caso de sobredosificacin. No se conoce ningn antdoto
+especfico. En caso de sobredosificacin, recurrir al tratamiento sintomtico e instaurar las
+medidas de soporte necesarias. El fenofibrato no puede ser eliminado por hemodilisis.
  
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	"       Agentes hipolipidemiantes/ Reductores de las tasas de colesterol y triglicéridos /
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	"       Agentes hipolipidemiantes/ Reductores de las tasas de colesterol y triglicridos /
 Fibratos.
-Código ATC: C10 AB 05
-El fenofibrato es un derivado del ácido fíbrico cuyo efecto sobre los lípidos en humanos se
-realiza mediante la activación del receptor de la actividad proliferativa de los peroxisomas
+Cdigo ATC: C10 AB 05
+El fenofibrato es un derivado del cido fbrico cuyo efecto sobre los lpidos en humanos se
+realiza mediante la activacin del receptor de la actividad proliferativa de los peroxisomas
 ""Peroxisome Proliferator Activated Receptor type  = PPAR"".
-        Gracias a la activación del PPAR, el fenofibrato hace aumentar la lipolisis y la
-eliminación de las partículas aterogénicas ricas en triglicéridos del plasma, activando la
-lipoproteín lipasa y reduciendo la producción de la apoproteína CIII.
-        La activación del PPAR favorece también el aumento de la síntesis de las apoproteínas AI
+        Gracias a la activacin del PPAR, el fenofibrato hace aumentar la lipolisis y la
+eliminacin de las partculas aterognicas ricas en triglicridos del plasma, activando la
+lipoproten lipasa y reduciendo la produccin de la apoprotena CIII.
+        La activacin del PPAR favorece tambin el aumento de la sntesis de las apoprotenas AI
 y AII.
-        Ambos efectos del fenofibrato sobre las lipoproteínas conducen a la reducción de las
-fracciones de baja y muy baja densidad (VLDL y LDL) que contienen la liproproteína B y a
-un aumento de la fracción lipoproteínica de alta densidad (HDL) que contiene las
-apoproteínas AI y AII.
-Además, mediante la modulación de la síntesis y del catabolismo de las VLDL, el
-fenofibrato aumenta el aclaramiento de las LDL, reduciendo los niveles de partículas
-pequeñas y densas de las LDL, que suelen estar elevados en los fenotipos de lipoproteínas
-aterogénicas, trastorno común en los pacientes con riesgo cardiovascular.
-Durante los ensayos clínicos llevados a cabo con fenofibrato, el nivel de colesterol total
-disminuyó entre el 20 y el 25%, él de los triglicéridos entre un 40 y un 55% y él del HDL-
-colesterol aumentó entre un 10 y un 30%.
-En los pacientes hipercolesterolémicos, los niveles de LDL-colesterol disminuyeron entre
-un 20 y un 35%, y el efecto global sobre el colesterol dio como resultado una disminución
+        Ambos efectos del fenofibrato sobre las lipoprotenas conducen a la reduccin de las
+fracciones de baja y muy baja densidad (VLDL y LDL) que contienen la liproprotena B y a
+un aumento de la fraccin lipoprotenica de alta densidad (HDL) que contiene las
+apoprotenas AI y AII.
+Adems, mediante la modulacin de la sntesis y del catabolismo de las VLDL, el
+fenofibrato aumenta el aclaramiento de las LDL, reduciendo los niveles de partculas
+pequeas y densas de las LDL, que suelen estar elevados en los fenotipos de lipoprotenas
+aterognicas, trastorno comn en los pacientes con riesgo cardiovascular.
+Durante los ensayos clnicos llevados a cabo con fenofibrato, el nivel de colesterol total
+disminuy entre el 20 y el 25%, l de los triglicridos entre un 40 y un 55% y l del HDL-
+colesterol aument entre un 10 y un 30%.
+En los pacientes hipercolesterolmicos, los niveles de LDL-colesterol disminuyeron entre
+un 20 y un 35%, y el efecto global sobre el colesterol dio como resultado una disminucin
 de los cocientes colesterol total / colesterol HDL, LDL-colesterol / HDL-colesterol, o Apo
-B / Apo AI, todos ellos indicadores del riesgo aterógeno.
-Debido a estos efectos sobre el LDL-colesterol y sobre los triglicéridos, el tratamiento con
-fenofibrato puede ser beneficioso en pacientes hipercolesterolémicos con o sin
+B / Apo AI, todos ellos indicadores del riesgo atergeno.
+Debido a estos efectos sobre el LDL-colesterol y sobre los triglicridos, el tratamiento con
+fenofibrato puede ser beneficioso en pacientes hipercolesterolmicos con o sin
 hipertrigliceridemia asociada, incluidas las hiperlipoproteinemias secundarias tales como la
-de la diabetes mellitus de tipo 2. Actualmente, no hay ningún resultado disponible de
-ensayos clínicos controlados a largo plazo que demuestre la eficacia del fenofibrato en la
-prevención primaria o secundaria de las complicaciones de la arteriosclerosis.
-Los depósitos de colesterol extravasculares (xantomas tendinosos y tuberosos) pueden
-sufrir, bajo tratamiento con fenofibrato, una reducción importante e incluso una
-desaparición total.
-Pacientes con elevados niveles de fibrinógeno tratados con fenofibrato presentaron una
-reducción significativa de este parámetro, igual que aquellos que tenían una elevada tasa de
-Lp(a). Otros marcadores de la inflamación como la Proteína C Reactiva disminuyeron con
+de la diabetes mellitus de tipo 2. Actualmente, no hay ningn resultado disponible de
+ensayos clnicos controlados a largo plazo que demuestre la eficacia del fenofibrato en la
+prevencin primaria o secundaria de las complicaciones de la arteriosclerosis.
+Los depsitos de colesterol extravasculares (xantomas tendinosos y tuberosos) pueden
+sufrir, bajo tratamiento con fenofibrato, una reduccin importante e incluso una
+desaparicin total.
+Pacientes con elevados niveles de fibringeno tratados con fenofibrato presentaron una
+reduccin significativa de este parmetro, igual que aquellos que tenan una elevada tasa de
+Lp(a). Otros marcadores de la inflamacin como la Protena C Reactiva disminuyeron con
 el tratamiento con fenofibrato.
-El efecto uricosúrico del fenofibrato conduce a la reducción en un 25% aproximadamente
-del nivel de ácido úrico, reducción que puede beneficiar a los pacientes dislipidémicos con
+El efecto uricosrico del fenofibrato conduce a la reduccin en un 25% aproximadamente
+del nivel de cido rico, reduccin que puede beneficiar a los pacientes dislipidmicos con
 hiperuricemia.
 Se ha demostrado un efecto antiagregante plaquetario del fenofibrato en animales, y
-también en el hombre en el curso de un estudio clínico. Se manifiesta por una disminución
-de la agregación plaquetaria inducida por ADP, ácido araquidónico y epinefrina.
- 5.2.   Propiedades farmacocinéticas:
-Secalip 200 mg cápsulas contiene 200 mg de fenofibrato micronizado.
-- Absorción:
-El producto inalterado no se encuentra a nivel plasmático. El metabolito plasmático
-mayor es el ácido fenofíbrico.
-Se alcanza una concentración plasmática máxima al cabo de 5 horas de su ingestión. La
-concentración plasmática media es del orden de 15 g/ml para una posología de una
-cápsula de Secalip 200 mg. o de 3 cápsulas de fenofibrato 100 mg/día. Esta tasa es
+tambin en el hombre en el curso de un estudio clnico. Se manifiesta por una disminucin
+de la agregacin plaquetaria inducida por ADP, cido araquidnico y epinefrina.
+ 5.2.   Propiedades farmacocinticas:
+Secalip 200 mg cpsulas contiene 200 mg de fenofibrato micronizado.
+- Absorcin:
+El producto inalterado no se encuentra a nivel plasmtico. El metabolito plasmtico
+mayor es el cido fenofbrico.
+Se alcanza una concentracin plasmtica mxima al cabo de 5 horas de su ingestin. La
+concentracin plasmtica media es del orden de 15 g/ml para una posologa de una
+cpsula de Secalip 200 mg. o de 3 cpsulas de fenofibrato 100 mg/da. Esta tasa es
 estable a lo largo de los tratamientos prolongados.
-El ácido fenofíbrico está fuertemente asociado a la albúmina plasmática y puede
-desplazar las antivitaminas K de los lugares de fijación proteínicos y potenciar su efecto
+El cido fenofbrico est fuertemente asociado a la albmina plasmtica y puede
+desplazar las antivitaminas K de los lugares de fijacin protenicos y potenciar su efecto
 anticoagulante.
-- Semi-vida plasmática:
-La semi-vida plasmática de eliminación del ácido fenofíbrico es del orden de 20 horas.
-- Metabolismo y excreción:
-La eliminación se realiza esencialmente por vía urinaria: 70% en 24 horas, 88% en 6
-días, al final de los cuales alcanza el 93% (orina y heces).
-El fenofibrato se elimina en forma de ácido fenofíbrico y de su derivado
+- Semi-vida plasmtica:
+La semi-vida plasmtica de eliminacin del cido fenofbrico es del orden de 20 horas.
+- Metabolismo y excrecin:
+La eliminacin se realiza esencialmente por va urinaria: 70% en 24 horas, 88% en 6
+das, al final de los cuales alcanza el 93% (orina y heces).
+El fenofibrato se elimina en forma de cido fenofbrico y de su derivado
 glucuroconjugado.
-Estudios cinéticos, después de dosis única y tratamiento continuo, permiten afirmar que
+Estudios cinticos, despus de dosis nica y tratamiento continuo, permiten afirmar que
 el producto no se acumula.
-El ácido fenofíbrico no se elimina en el curso de la hemodiálisis.
- 5.3.     Datos preclínicos sobre seguridad:
-Los estudios de toxicidad crónica no presentaron datos relevantes en cuanto a la toxicidad
-específica del fenofibrato. Los estudios de mutagenicidad del fenofibrato fueron negativos.
-Se han observado a altas dosis, en ratas y ratones, tumores hepáticos atribuibles a la
-proliferación de peroxisomas. Estos cambios son específicos a los roedores, no habiéndose
-observado éstos en otras especies animales. No tienen relevancia para su uso terapéutico en
+El cido fenofbrico no se elimina en el curso de la hemodilisis.
+ 5.3.     Datos preclnicos sobre seguridad:
+Los estudios de toxicidad crnica no presentaron datos relevantes en cuanto a la toxicidad
+especfica del fenofibrato. Los estudios de mutagenicidad del fenofibrato fueron negativos.
+Se han observado a altas dosis, en ratas y ratones, tumores hepticos atribuibles a la
+proliferacin de peroxisomas. Estos cambios son especficos a los roedores, no habindose
+observado stos en otras especies animales. No tienen relevancia para su uso teraputico en
 humanos.
-Estudios realizados en ratones, ratas y conejos no han puesto en evidencia ningún efecto
-teratogénico. Se han observado efectos de embriotoxicidad a las dosis de toxicidad
-materna. A altas dosis se observaron una prolongación del periodo de gestación y
-dificultades durante el alumbramiento. No se ha detectado ningún efecto sobre la fertilidad.
+Estudios realizados en ratones, ratas y conejos no han puesto en evidencia ningn efecto
+teratognico. Se han observado efectos de embriotoxicidad a las dosis de toxicidad
+materna. A altas dosis se observaron una prolongacin del periodo de gestacin y
+dificultades durante el alumbramiento. No se ha detectado ningn efecto sobre la fertilidad.
  "
-6.       DATOS FARMACÉUTICOS
+6.       DATOS FARMACUTICOS
 	       Lauril sulfato de sodio
 Lactosa
                                                                                                         MINISTERIO
-Almidón pregelatinizado
+Almidn pregelatinizado
 Polivinilpirrolidona reticulada
 Estearato de magnesio
-Cápsulas duras de gelatina: dióxido de titanio (E171), óxido de hierro (E 172) y gelatina.
+Cpsulas duras de gelatina: dixido de titanio (E171), xido de hierro (E 172) y gelatina.
  6.2.    Incompatibilidades:
         No procede / sin objeto
- 6.3.    Período de validez:
-        3 años.
- 6.4.    Precauciones especiales de conservación:
-        No precisa condiciones especiales de conservación.
+ 6.3.    Perodo de validez:
+        3 aos.
+ 6.4.    Precauciones especiales de conservacin:
+        No precisa condiciones especiales de conservacin.
  6.5.    Naturaleza y contenido del recipiente:
-        Caja de 30 cápsulas en plaqueta termoformada (PVC/Alu).
- 6.6.    Instrucciones de uso/manipulación:
+        Caja de 30 cpsulas en plaqueta termoformada (PVC/Alu).
+ 6.6.    Instrucciones de uso/manipulacin:
         No se precisan instrucciones especiales.
 
 	Prospectos de medicamentos.

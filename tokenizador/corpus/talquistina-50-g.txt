@@ -1,5 +1,5 @@
 TALQUISTINA, 50 g
-	Información Basica del medicamento Toda la información del medicamento 
+	Informacin Basica del medicamento Toda la informacin del medicamento 
 1.    NOMBRE DEL MEDICAMENTO
 	TALQUISTINA
  
@@ -8,29 +8,29 @@ TALQUISTINA, 50 g
 Calamina ...................................   10 g
  
 3.    FORMA FARMACEUTICA
-	      Polvo para uso cutáneo.
+	      Polvo para uso cutneo.
  
 
 
 4.    DATOS CLINICOS
-	4.1   Indicaciones terapéuticas
-Alivio sintomático del picor e irritación de la piel.
- 4.2   Posología y forma de administración
-TALQUISTINA puede ser aplicada 3 o 4 veces al día, espolvoreando directamente sobre
-la parte irritada de la piel. Antes de cada aplicación, se recomienda limpiar la zona a tratar
-con agua y jabón y secar.
+	4.1   Indicaciones teraputicas
+Alivio sintomtico del picor e irritacin de la piel.
+ 4.2   Posologa y forma de administracin
+TALQUISTINA puede ser aplicada 3 o 4 veces al da, espolvoreando directamente sobre
+la parte irritada de la piel. Antes de cada aplicacin, se recomienda limpiar la zona a tratar
+con agua y jabn y secar.
  4.3   Contraindicaciones
 TALQUISTINA no debe ser aplicada en los casos de hipersensibilidad individual conocida a
 cualquiera de los componentes del medicamento ni sobre heridas abiertas.
  4.4   Advertencias y precauciones especiales de empleo
 No aplicar sobre ojos.
-La inhalación del producto puede dar problemas respiratorios, especialmente en niños
-pequeños. Por ello, debe evitarse la inhalación manteniendo el producto apartado de la
-nariz y la boca del niño durante la aplicación.
-Pueden aparecer reacciones de hipersensibilidad. La utilización continuada del
-medicamento durante más de tres o cuatro semanas incrementa la posibilidad de
-sensibilización.
- 4.5   Interacción con con otros medicamentos y otras formas de interaccion
+La inhalacin del producto puede dar problemas respiratorios, especialmente en nios
+pequeos. Por ello, debe evitarse la inhalacin manteniendo el producto apartado de la
+nariz y la boca del nio durante la aplicacin.
+Pueden aparecer reacciones de hipersensibilidad. La utilizacin continuada del
+medicamento durante ms de tres o cuatro semanas incrementa la posibilidad de
+sensibilizacin.
+ 4.5   Interaccin con con otros medicamentos y otras formas de interaccion
 No se han descrito.
  4.6   Embarazo y lactancia
 Talquistina puede aplicarse durante el embarazo y la lactancia.
@@ -38,45 +38,45 @@ Talquistina puede aplicarse durante el embarazo y la lactancia.
 No se han descrito.
  4.8   Reacciones adversas
 No se han descrito.
-4.9   Sobredosificación
-En caso de ingestión pueden aparecer manifestaciones gastrointestinales leves.
+4.9   Sobredosificacin
+En caso de ingestin pueden aparecer manifestaciones gastrointestinales leves.
  
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	5.1   Propiedades farmacodinámicas
-La especialidad TALQUISTINA, polvo para uso cutáneo, contiene calamina como
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	5.1   Propiedades farmacodinmicas
+La especialidad TALQUISTINA, polvo para uso cutneo, contiene calamina como
 principio activo.
 La calamina posee una actividad adherente sobre la superficie de la piel, y la protege
-absorbiendo humedad y agentes irritantes externos. Posee moderada acción astringente y
+absorbiendo humedad y agentes irritantes externos. Posee moderada accin astringente y
 antipruriginosa.
- 5.2    Propiedades farmacocinéticas
-Aunque se produzca alguna absorción a través de la piel, ésta no es suficiente para causar
-efectos sistémicos adversos.
- 5.3    Datos preclínicos sobre seguridad
+ 5.2    Propiedades farmacocinticas
+Aunque se produzca alguna absorcin a travs de la piel, sta no es suficiente para causar
+efectos sistmicos adversos.
+ 5.3    Datos preclnicos sobre seguridad
 No se dispone de datos, pero dado su amplio uso no son de esperar problemas de
-seguridad por vía tópica dermatológica a las dosis indicadas.
+seguridad por va tpica dermatolgica a las dosis indicadas.
  
-6.     DATOS FARMACÉUTICOS
-	6.1    Relación de excipientes
+6.     DATOS FARMACUTICOS
+	6.1    Relacin de excipientes
 Parafina blanca blanda, lanolina, talco y esencia de lavanda.
  6.2    Incompatibilidades
 Ninguna conocida.
  6.3    Periodo de validez
-Cinco años.
- 6.4    Precauciones especiales de conservación
-No se requiere ninguna condición especial de conservación.
+Cinco aos.
+ 6.4    Precauciones especiales de conservacin
+No se requiere ninguna condicin especial de conservacin.
  6.5    Naturaleza y contenido del recipiente
-La especialidad está contenida en envases de polietileno provisto de un obturador
-perforado de polietileno y un tapón roscado de polipropileno. El frasco tiene capacidad
+La especialidad est contenida en envases de polietileno provisto de un obturador
+perforado de polietileno y un tapn roscado de polipropileno. El frasco tiene capacidad
 suficiente para contener 50 g de polvo.
- 6.6    Instrucciones de uso/manipulación
+ 6.6    Instrucciones de uso/manipulacin
 No requiere ninguna particular.
- 6.7    Nombre o razón social y domicilio permanente o sede social del titular de la
-autorización
+ 6.7    Nombre o razn social y domicilio permanente o sede social del titular de la
+autorizacin
 LACER, S.A.
 c/ Sardenya, 350
-08025 BARCELONA (España)
+08025 BARCELONA (Espaa)
  
-7.     NÚMERO DE REGISTRO DE LA ESPECIALIDAD
+7.     NMERO DE REGISTRO DE LA ESPECIALIDAD
 	       27.088
  
 8.     FECHA DE APROBACION DE LA FICHA TECNICA

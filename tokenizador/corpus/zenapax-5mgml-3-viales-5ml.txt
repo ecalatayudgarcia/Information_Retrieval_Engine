@@ -1,502 +1,502 @@
 ZENAPAX 5MG/ML 3 VIALES 5ML
-	Información Basica del medicamento Toda la información del medicamento ANEXO I
- RESUMEN DE LAS CARACTERÍSTICAS DEL PRODUCTO
+	Informacin Basica del medicamento Toda la informacin del medicamento ANEXO I
+ RESUMEN DE LAS CARACTERSTICAS DEL PRODUCTO
  
-1.    DENOMINACIÓN DEL MEDICAMENTO
-	Zenapax 5 mg/ml concentrado para solución para perfusión
+1.    DENOMINACIN DEL MEDICAMENTO
+	Zenapax 5 mg/ml concentrado para solucin para perfusin
  
-2.    COMPOSICIÓN CUALITATIVA Y CUANTITATIVA
-	Daclizumab*.............5 mg por 1 ml de perfusión
+2.    COMPOSICIN CUALITATIVA Y CUANTITATIVA
+	Daclizumab*.............5 mg por 1 ml de perfusin
  Un vial de 5 ml contiene 25 mg de daclizumab* (5 mg/ml).
- *Un anticuerpo anti-Tac IgG1 humanizado recombinante producido en una línea celular de mieloma
-NSO murino utilizando un sistema de expresión (NS GSO) glutamina sintetasa (GS) por tecnología
+ *Un anticuerpo anti-Tac IgG1 humanizado recombinante producido en una lnea celular de mieloma
+NSO murino utilizando un sistema de expresin (NS GSO) glutamina sintetasa (GS) por tecnologa
 recombinante.
  Excipientes:
-Para la lista completa, ver sección 6.1.
+Para la lista completa, ver seccin 6.1.
  
-3.    FORMA FARMACÉUTICA
-	Concentrado para solución para perfusión.
- Líquido de incoloro a ligeramente amarillento, de transparente a ligeramente opalescente.
+3.    FORMA FARMACUTICA
+	Concentrado para solucin para perfusin.
+ Lquido de incoloro a ligeramente amarillento, de transparente a ligeramente opalescente.
  
 
 
-4.    DATOS CLÍNICOS
-	4.1   Indicaciones terapéuticas
- Zenapax está indicado en la profilaxis del rechazo agudo en pacientes que no estén hiperinmunizados,
-que reciben por primera vez un trasplante renal alogénico. Se administra de forma simultánea con el
+4.    DATOS CLNICOS
+	4.1   Indicaciones teraputicas
+ Zenapax est indicado en la profilaxis del rechazo agudo en pacientes que no estn hiperinmunizados,
+que reciben por primera vez un trasplante renal alognico. Se administra de forma simultnea con el
 tratamiento inmunosupresor que incluye ciclosporina y corticosteroides.
- 4.2   Posología y forma de administración
- Zenapax debe ser prescrito únicamente por especialistas debidamente cualificados en el uso de
-tratamientos inmunosupresores para trasplante de órganos.
- La dosis recomendada de Zenapax en pacientes adultos y pediátricos es de 1 mg/kg. El volumen de
-Zenapax que contiene la dosis apropiada se añade a 50 ml de solución salina estéril al 0,9%, y se
-administra por vía intravenosa durante 15 minutos. Puede administrarse a través de una vena periférica
+ 4.2   Posologa y forma de administracin
+ Zenapax debe ser prescrito nicamente por especialistas debidamente cualificados en el uso de
+tratamientos inmunosupresores para trasplante de rganos.
+ La dosis recomendada de Zenapax en pacientes adultos y peditricos es de 1 mg/kg. El volumen de
+Zenapax que contiene la dosis apropiada se aade a 50 ml de solucin salina estril al 0,9%, y se
+administra por va intravenosa durante 15 minutos. Puede administrarse a travs de una vena perifrica
 o central.
  Zenapax se debe administrar, inicialmente, dentro de las 24 horas previas al trasplante. La dosis
-siguiente y cada una de las sucesivas se aplicarán a intervalos de 14 días, hasta completar un total de 5
+siguiente y cada una de las sucesivas se aplicarn a intervalos de 14 das, hasta completar un total de 5
 dosis.
  Pacientes ancianos
- La experiencia con Zenapax en pacientes ancianos (mayores de 65 años) es limitada, dado el escaso
-número de los mismos que se someten a trasplante renal, pero no hay evidencia de que los pacientes
-ancianos necesiten una dosis diferente a la de los pacientes jóvenes.
- Pacientes con alteración renal grave
- No es necesario ajustar la posología en los pacientes con alteración renal grave.
+ La experiencia con Zenapax en pacientes ancianos (mayores de 65 aos) es limitada, dado el escaso
+nmero de los mismos que se someten a trasplante renal, pero no hay evidencia de que los pacientes
+ancianos necesiten una dosis diferente a la de los pacientes jvenes.
+ Pacientes con alteracin renal grave
+ No es necesario ajustar la posologa en los pacientes con alteracin renal grave.
                                                      2
-Pacientes con alteración hepática grave
- No existen datos relativos a los pacientes con alteración hepática grave.
- Las instrucciones para la preparación de las perfusiones de Zenapax se describen en la sección 6.6.
+Pacientes con alteracin heptica grave
+ No existen datos relativos a los pacientes con alteracin heptica grave.
+ Las instrucciones para la preparacin de las perfusiones de Zenapax se describen en la seccin 6.6.
  4.3   Contraindicaciones
- Zenapax está contraindicado en los pacientes con hipersensibilidad conocida al daclizumab o a
+ Zenapax est contraindicado en los pacientes con hipersensibilidad conocida al daclizumab o a
 cualquiera de los excipientes del producto (ver apartado 6.1).
  Zenapax esta contraindicado durante la lactancia (ver apartado 4.6).
  4.4   Advertencias y precauciones especiales de empleo
- No hay experiencia del uso de Zenapax en pacientes que estén hiperinmunizados.
- Pueden producirse reacciones anafilácticas después de la administración de proteínas. En raras
+ No hay experiencia del uso de Zenapax en pacientes que estn hiperinmunizados.
+ Pueden producirse reacciones anafilcticas despus de la administracin de protenas. En raras
 ocasiones se han comunicado reacciones de hipersensibilidad graves y agudas (aparecidas dentro de
-las 24 horas) tras la administración tanto inicial como subsiguiente a Zenapax. Las manifestaciones
-clínicas de estas reacciones incluyen hipotensión, taquicardia, hipoxia, disnea, respiración dificultosa,
-edema laríngeo, edema pulmonar, sofoco, diaforesis, aumento de la temperatura, rash y prurito. Por
-tanto, se dispondrá de la medicación necesaria para tratar, de forma inmediata, las reacciones graves
+las 24 horas) tras la administracin tanto inicial como subsiguiente a Zenapax. Las manifestaciones
+clnicas de estas reacciones incluyen hipotensin, taquicardia, hipoxia, disnea, respiracin dificultosa,
+edema larngeo, edema pulmonar, sofoco, diaforesis, aumento de la temperatura, rash y prurito. Por
+tanto, se dispondr de la medicacin necesaria para tratar, de forma inmediata, las reacciones graves
 de hipersensibilidad.
  Los pacientes sometidos a trasplante que reciben tratamiento inmunosupresor muestran mayor riesgo
 de enfermedades linfoproliferativas (ELPs) e infecciones oportunistas. Aun siendo Zenapax un
 medicamento inmunosupresor, no se han descrito hasta la fecha aumento de ELPs o infecciones
 oportunistas en pacientes tratados con el mismo.
- No hay experiencia de la exposición a segundos o subsiguientes tratamientos completos con Zenapax
+ No hay experiencia de la exposicin a segundos o subsiguientes tratamientos completos con Zenapax
 en pacientes sometidos a trasplante.
- En un único ensayo clínico controlado, randomizado, en receptores de trasplante cardíaco en el que se
-comparó Zenapax frente a placebo, utilizado cada uno en combinación con micofenolato mofetilo
-(Cellcept 1,5 g dos veces al día), ciclosporina, y corticosteroides, hubo más infecciones relacionadas
-con las muertes entre los pacientes que recibieron Zenapax. Tras 1 año del trasplante, 14 de 216
+ En un nico ensayo clnico controlado, randomizado, en receptores de trasplante cardaco en el que se
+compar Zenapax frente a placebo, utilizado cada uno en combinacin con micofenolato mofetilo
+(Cellcept 1,5 g dos veces al da), ciclosporina, y corticosteroides, hubo ms infecciones relacionadas
+con las muertes entre los pacientes que recibieron Zenapax. Tras 1 ao del trasplante, 14 de 216
 pacientes (6,5%) que recibieron Zenapax y 4 de 207 (1,9%) pacientes que recibieron placebo murieron
-de una infección, una diferencia del 4,6% (95% intérvalo de confianza: 0,3%, 8,8%). De estos 14
-pacientes con Zenapax, 4 murieron después de transcurrir 90 días tras recibir su última dosis de
-Zenapax, lo que hace improbable que Zenapax tuviera un papel en la infección relacionada con la
-muerte. En general, el uso de terapia con anticuerpos antilinfocíticos policlonales (OKT3, ATG,
+de una infeccin, una diferencia del 4,6% (95% intrvalo de confianza: 0,3%, 8,8%). De estos 14
+pacientes con Zenapax, 4 murieron despus de transcurrir 90 das tras recibir su ltima dosis de
+Zenapax, lo que hace improbable que Zenapax tuviera un papel en la infeccin relacionada con la
+muerte. En general, el uso de terapia con anticuerpos antilinfocticos policlonales (OKT3, ATG,
 ATGAM) fue similar en pacientes que recibieron Zenapax y en pacientes que recibieron placebo,
 18,5% y 17,9%, respectivamente. Sin embargo, de los 40 pacientes que recibieron Zenapax junto con
-terapia antilinfocítica 8 (20,0%) murieron, mientras que de los 37 pacientes que recibieron placebo y
-terapia antilinfocítica, 2 (5,4%) murieron. El uso concomitante de Zenapax con otra terapia de
-anticuerpos antilinfocíticos en el contexto de inmunosupresión intensiva con ciclosporina,
-micofenolato mofetilo y corticosteroides puede ser un factor que conduzca a una infección mortal.
- 4.5   Interacción con con otros medicamentos y otras formas de interacción
+terapia antilinfoctica 8 (20,0%) murieron, mientras que de los 37 pacientes que recibieron placebo y
+terapia antilinfoctica, 2 (5,4%) murieron. El uso concomitante de Zenapax con otra terapia de
+anticuerpos antilinfocticos en el contexto de inmunosupresin intensiva con ciclosporina,
+micofenolato mofetilo y corticosteroides puede ser un factor que conduzca a una infeccin mortal.
+ 4.5   Interaccin con con otros medicamentos y otras formas de interaccin
  Debido a que Zenapax es una inmunoglobulina, no se espera que se produzcan interacciones
-metabólicas fármaco-fármaco.
- En ensayos clínicos con Zenapax, se administraron los siguientes medicamentos para el trasplante, sin
+metablicas frmaco-frmaco.
+ En ensayos clnicos con Zenapax, se administraron los siguientes medicamentos para el trasplante, sin
 que se produjeran interacciones: ciclosporina, micofenolato mofetilo, ganciclovir, aciclovir,
-tacrolimus, azatioprina, inmunoglobulina antitimocítica, muromonab-CD3 (OKT3) y corticoides.
+tacrolimus, azatioprina, inmunoglobulina antitimoctica, muromonab-CD3 (OKT3) y corticoides.
  4.6   Embarazo y lactancia
  Embarazo
-Se dispone de datos limitados sobre la utilización de daclizumab en mujeres embarazadas. En un
-estudio realizado en macacos no se han observado efectos teratógenos a excepción de un aumento en
-el número de abortos, el cual está dentro del índice histórico de abortos espontáneos (ver apartado 5.3).
-Se desconoce la relevancia clínica.
+Se dispone de datos limitados sobre la utilizacin de daclizumab en mujeres embarazadas. En un
+estudio realizado en macacos no se han observado efectos teratgenos a excepcin de un aumento en
+el nmero de abortos, el cual est dentro del ndice histrico de abortos espontneos (ver apartado 5.3).
+Se desconoce la relevancia clnica.
  Zenapax no debe utilizarse durante el embarazo excepto si fuese claramente necesario.
- Las mujeres en edad de procrear deben usar un método contraceptivo efectivo durante el tratamiento
-con Zenapax y continuar su uso durante un período de 4 meses tras la última dosis de Zenapax.
+ Las mujeres en edad de procrear deben usar un mtodo contraceptivo efectivo durante el tratamiento
+con Zenapax y continuar su uso durante un perodo de 4 meses tras la ltima dosis de Zenapax.
  Lactancia
 Daclizumab se excreta en la leche de macacos (ver apartado 5.3). Se desconoce si Zenapax se excreta
-en la leche humana. Sin embargo, debido a los posibles efectos dañinos sobre el recién nacido, la
-lactancia está contraindicada durante el tratamiento y durante un período de 4 meses tras la última
+en la leche humana. Sin embargo, debido a los posibles efectos dainos sobre el recin nacido, la
+lactancia est contraindicada durante el tratamiento y durante un perodo de 4 meses tras la ltima
 dosis de Zenapax.
- 4.7   Efectos sobre la capacidad para conducir y utilizar máquinas
- La influencia de Zenapax sobre la capacidad para conducir y utilizar máquinas es nula o insignificante.
+ 4.7   Efectos sobre la capacidad para conducir y utilizar mquinas
+ La influencia de Zenapax sobre la capacidad para conducir y utilizar mquinas es nula o insignificante.
  4.8   Reacciones adversas
- El perfil de seguridad de Zenapax se ha investigado, en comparación con placebo, en enfermos que
-recibieron de forma simultánea tratamiento inmunosupresor con ciclosporina y corticoides
-únicamente, con la adición de azatioprina o con la adición de micofenolato mofetilo. Los datos de los
+ El perfil de seguridad de Zenapax se ha investigado, en comparacin con placebo, en enfermos que
+recibieron de forma simultnea tratamiento inmunosupresor con ciclosporina y corticoides
+nicamente, con la adicin de azatioprina o con la adicin de micofenolato mofetilo. Los datos de los
 cuatro estudios (O14392, O14393, O14874 y O15301) mostraron que la incidencia y tipos de
 acontecimientos adversos fueron similares tanto en el grupo de pacientes tratados con placebo como
 en aquellos tratados con Zenapax. Se notificaron acontecimientos adversos en aproximadamente el
-95% del grupo de pacientes que recibió placebo y aproximadamente el 96% del grupo tratado con
+95% del grupo de pacientes que recibi placebo y aproximadamente el 96% del grupo tratado con
 daclizumab. Se notificaron acontecimientos graves en el 44,4% de los pacientes tratados con placebo y
 en el 39,9% de los pacientes tratados con Zenapax.
  Los acontecimientos adversos observados en cada grupo con una frecuencia 2% de los pacientes
-durante los 3 primeros meses post-transplante se enumeran más adelante.
- Dentro de la clasificación por órganos y sistemas, las reacciones adversas se enumeran según su
-frecuencia, utilizando las siguientes categorías: muy frecuentes (1/10); frecuentes (1/100 a <1/10);
+durante los 3 primeros meses post-transplante se enumeran ms adelante.
+ Dentro de la clasificacin por rganos y sistemas, las reacciones adversas se enumeran segn su
+frecuencia, utilizando las siguientes categoras: muy frecuentes (1/10); frecuentes (1/100 a <1/10);
 poco frecuentes (1/1.000 a <1/100); raras (1/10.000 a <1/1.000); muy raras (<1/10.000),
 desconocida (no se puede estimar con los datos disponibles). Las reacciones adversas se presentan en
 orden decreciente de gravedad dentro de cada frecuencia.
-  Clasificación de           Categoría de    Acontecimiento adverso                  Zenapax      Placebo
-órganos del sistema        frecuencia                                              (%)          (%)
+  Clasificacin de           Categora de    Acontecimiento adverso                  Zenapax      Placebo
+rganos del sistema        frecuencia                                              (%)          (%)
 Infecciones e              Frecuente       Faringitis                              2,4          3,8
 infestaciones                              Rinitis                                 3,0          3,1
 Trastornos del             Frecuente       Diabetes mellitus                       3,3          4,8
-metabolismo y de la                        Retención de líquidos                   3,3          5,8
-nutrición                                  Deshidratación                          3,0          3,1
-Trastornos psiquiátricos   Muy frecuente   Insomnio                                12,5         13,7
+metabolismo y de la                        Retencin de lquidos                   3,3          5,8
+nutricin                                  Deshidratacin                          3,0          3,1
+Trastornos psiquitricos   Muy frecuente   Insomnio                                12,5         13,7
                                                       4
-Clasificación de           Categoría de    Acontecimiento adverso                   Zenapax   Placebo
-órganos del sistema        frecuencia                                               (%)       (%)
+Clasificacin de           Categora de    Acontecimiento adverso                   Zenapax   Placebo
+rganos del sistema        frecuencia                                               (%)       (%)
 Trastornos del sistema     Muy frecuente   Temblor                                  19,3      15,7
 nervioso                                   Cefalea                                  15,5      14,7
 Trastornos oculares        Frecuente       Vista borrosa                            2,7       4,4
-Trastornos cardíacos       Frecuente       Taquicardia                              6,5       6,8
-Trastornos vasculares      Muy frecuente   Hipertensión (incl. empeoramiento)       32,1      27,7
+Trastornos cardacos       Frecuente       Taquicardia                              6,5       6,8
+Trastornos vasculares      Muy frecuente   Hipertensin (incl. empeoramiento)       32,1      27,7
 Trastornos                 Muy frecuente   Disnea                                   11,9      15,4
-respiratorios, torácicos   Frecuente       Edema pulmonar                           6,3       4,4
-y mediastínicos                            Derrame pleural                          2,1       1,4
-Trastornos                 Muy frecuente   Estreñimiento                            34,8      37,9
+respiratorios, torcicos   Frecuente       Edema pulmonar                           6,3       4,4
+y mediastnicos                            Derrame pleural                          2,1       1,4
+Trastornos                 Muy frecuente   Estreimiento                            34,8      37,9
 gastrointestinales                         Diarrea                                  15,2      16,4
-Trastornos de la piel y    Frecuente       Erupción cutánea                         3,3       4,4
-del tejido subcutáneo                      Acné                                     8,9       7,2
-Trastornos                 Muy frecuente   Dolor musculoesquelético                 12,3      12,5
-musculoesqueléticos,       Frecuente       Dolor de espalda                         6,5       8,2
+Trastornos de la piel y    Frecuente       Erupcin cutnea                         3,3       4,4
+del tejido subcutneo                      Acn                                     8,9       7,2
+Trastornos                 Muy frecuente   Dolor musculoesqueltico                 12,3      12,5
+musculoesquelticos,       Frecuente       Dolor de espalda                         6,5       8,2
 del tejido conjuntivo y                    Espasmos musculares                      2,4       1,4
 de los huesos                              Artralgia                                2,7       2,7
 Trastornos generales y     Muy frecuente   Edema                                    15,8      18,4
-alteraciones en el lugar                   Edema periférico                         28,0      30,0
-de administración                          Alteración de la cicatrización (sin      12,2      10,2
+alteraciones en el lugar                   Edema perifrico                         28,0      30,0
+de administracin                          Alteracin de la cicatrizacin (sin      12,2      10,2
 Trastornos renales y       Frecuente       Insuficiencia renal                      3,6       3,3
 urinarios                                  Necrosis tubular renal                   7,4       6,8
                                                      5
-Clasificación de         Categoría de    Acontecimiento adverso                  Zenapax      Placebo
-órganos del sistema      frecuencia                                              (%)          (%)
-Lesiones traumáticas e   Frecuente       Dolor post-traumático                   20,8         20,1
+Clasificacin de         Categora de    Acontecimiento adverso                  Zenapax      Placebo
+rganos del sistema      frecuencia                                              (%)          (%)
+Lesiones traumticas e   Frecuente       Dolor post-traumtico                   20,8         20,1
 intoxicaciones
- Incidencia de tumores malignos: Tras tres años de tratamiento, la incidencia de tumores malignos fue
-del 7,8% en el grupo placebo comparado con el 6,4% en grupo con Zenapax. La adición de Zenapax
-no aumentó el número de linfomas post-trasplante, los cuales se presentaron con una frecuencia del
+ Incidencia de tumores malignos: Tras tres aos de tratamiento, la incidencia de tumores malignos fue
+del 7,8% en el grupo placebo comparado con el 6,4% en grupo con Zenapax. La adicin de Zenapax
+no aument el nmero de linfomas post-trasplante, los cuales se presentaron con una frecuencia del
 1,5% en el grupo tratado con placebo y del 0,7% en el grupo tratado con Zenapax.
- Hiperglucemia: No se observaron diferencias en anomalías hematológicas o en resultados de los test
-químicos de laboratorio entre el grupo tratado con placebo y el grupo tratado con Zenapax, con la
-excepción de la glucosa en sangre determinada en ayunas. La glucosa en sangre determinada en
-ayunas se cuantificó en un pequeño número de pacientes tratados con placebo y con Zenapax. Un total
+ Hiperglucemia: No se observaron diferencias en anomalas hematolgicas o en resultados de los test
+qumicos de laboratorio entre el grupo tratado con placebo y el grupo tratado con Zenapax, con la
+excepcin de la glucosa en sangre determinada en ayunas. La glucosa en sangre determinada en
+ayunas se cuantific en un pequeo nmero de pacientes tratados con placebo y con Zenapax. Un total
 del 16% (10 de 64 pacientes) de los tratados con placebo y el 32% (28 de 88 pacientes) de los tratados
-con Zenapax tuvieron niveles elevados de glucosa en sangre determinada en ayunas. La mayoría de
-estos niveles elevados se presentaron o bien en el primer día post-trasplante cuando los pacientes
+con Zenapax tuvieron niveles elevados de glucosa en sangre determinada en ayunas. La mayora de
+estos niveles elevados se presentaron o bien en el primer da post-trasplante cuando los pacientes
 recibieron altas dosis de corticosteroides o bien en pacientes con diabetes.
  Las muertes ocurridas durante los primeros 6 meses post-trasplante se comunicaron en el 3,4% del
-grupo de pacientes que recibió placebo y en el 0,6% del grupo tratado con Zenapax. La mortalidad a
-los 12 meses fue del 4,4% en el grupo de pacientes que recibió placebo y del 1,5% en el grupo tratado
+grupo de pacientes que recibi placebo y en el 0,6% del grupo tratado con Zenapax. La mortalidad a
+los 12 meses fue del 4,4% en el grupo de pacientes que recibi placebo y del 1,5% en el grupo tratado
 con Zenapax.
- Se comunicaron episodios de infecciones, incluyendo infecciones víricas, infecciones por hongos,
-bacteremia y septicemia, y neumonía, en un 72% de los pacientes tratados con placebo y en un 68% de
+ Se comunicaron episodios de infecciones, incluyendo infecciones vricas, infecciones por hongos,
+bacteremia y septicemia, y neumona, en un 72% de los pacientes tratados con placebo y en un 68% de
 los pacientes tratados con Zenapax. El tipo de infecciones comunicadas fue similar en los grupos
-tratados con Zenapax y con placebo. La frecuencia de infección por citomegalovirus se comunicó en el
+tratados con Zenapax y con placebo. La frecuencia de infeccin por citomegalovirus se comunic en el
 16% de los pacientes del grupo placebo y en el 13% de los pacientes del grupo del Zenapax.
- En raras ocasiones se han comunicado reacciones graves de hipersensibilidad tras la administración de
+ En raras ocasiones se han comunicado reacciones graves de hipersensibilidad tras la administracin de
 Zenapax (ver apartado 4.4).
- Pacientes pediátricos: El perfil de seguridad para el uso de Zenapax en pacientes pediátricos ha
+ Pacientes peditricos: El perfil de seguridad para el uso de Zenapax en pacientes peditricos ha
 mostrado ser comparable al de pacientes adultos. Sin embargo, los siguientes efectos adversos
-ocurrieron con mayor frecuencia en pacientes pediátricos: diarrea (41%), dolor en el post-operatorio
-(38%), fiebre (33%), vómitos (33%), hipertensión (28%), prurito (21%) e infecciones de las vías
-respiratorias superiores (20%) y de las vías urinarias (18%).
+ocurrieron con mayor frecuencia en pacientes peditricos: diarrea (41%), dolor en el post-operatorio
+(38%), fiebre (33%), vmitos (33%), hipertensin (28%), prurito (21%) e infecciones de las vas
+respiratorias superiores (20%) y de las vas urinarias (18%).
  4.9   Sobredosis
- La dosis máxima tolerada todavía no se ha determinado en los pacientes y no ha podido alcanzarse en
+ La dosis mxima tolerada todava no se ha determinado en los pacientes y no ha podido alcanzarse en
 los animales tratados con Zenapax. No obstante, se ha administrado una dosis de 1,5 mg/kg a
-enfermos sometidos a trasplante de médula ósea sin observarse ningún acontecimiento adverso
-asociado. Asimismo, se administró una dosis de 125 mg/kg por vía intravenosa en un estudio de
-toxicidad con dosis únicas en ratones, sin observarse ningún signo de toxicidad.
+enfermos sometidos a trasplante de mdula sea sin observarse ningn acontecimiento adverso
+asociado. Asimismo, se administr una dosis de 125 mg/kg por va intravenosa en un estudio de
+toxicidad con dosis nicas en ratones, sin observarse ningn signo de toxicidad.
  
-5.    PROPIEDADES FARMACOLÓGICAS DE ESTE MEDICAMENTO
-	5.1   Propiedades farmacodinámicas
- Grupo farmacoterapéutico: agentes inmunosupresores selectivos
-Código ATC: L04A A08
- Farmacología Clínica
+5.    PROPIEDADES FARMACOLGICAS DE ESTE MEDICAMENTO
+	5.1   Propiedades farmacodinmicas
+ Grupo farmacoteraputico: agentes inmunosupresores selectivos
+Cdigo ATC: L04A A08
+ Farmacologa Clnica
 Zenapax contiene daclizumab, un anticuerpo anti-Tac IgG1 humanizado de origen recombinante que
-actúa como antagonista de los receptores de la interleucina 2 (IL-2). Daclizumab se une con gran
+acta como antagonista de los receptores de la interleucina 2 (IL-2). Daclizumab se une con gran
 especificidad a la subunidad alfa o Tac del complejo receptor IL-2 de alta afinidad (expresado en
-células T activadas) e inhibe la unión y la actividad biológica de la IL-2. La administración de
-Zenapax inhibe la activación de los linfocitos mediada por la IL-2, una vía determinante en la
+clulas T activadas) e inhibe la unin y la actividad biolgica de la IL-2. La administracin de
+Zenapax inhibe la activacin de los linfocitos mediada por la IL-2, una va determinante en la
 respuesta inmunitaria celular, implicada en el rechazo del aloinjerto. Daclizumab satura el receptor
-Tac durante aproximadamente 90 días en la mayoría de los pacientes, con la pauta posológica
+Tac durante aproximadamente 90 das en la mayora de los pacientes, con la pauta posolgica
 recomendada. Se desarrollaron anticuerpos frente a daclizumab en aproximadamente el 9% de los
-pacientes tratados con Zenapax en estudios clínicos, sin embargo esto no pareció afectar a la eficacia,
-la seguridad, la concentración sérica de daclizumab, ni a ningún otro parámetro clínico relevante
+pacientes tratados con Zenapax en estudios clnicos, sin embargo esto no pareci afectar a la eficacia,
+la seguridad, la concentracin srica de daclizumab, ni a ningn otro parmetro clnico relevante
 examinado.
- Mediante el análisis de clasificación de células activadas por fluorescencia (CCAF) no se observaron
+ Mediante el anlisis de clasificacin de clulas activadas por fluorescencia (CCAF) no se observaron
 grandes cambios en el recuento de los linfocitos circulantes ni en los fenotipos celulares, a parte de los
-descensos transitorios esperados de células Tac+.
+descensos transitorios esperados de clulas Tac+.
  Tratamiento Combinado en Pacientes Receptores de Aloinjerto Renal
- En los ensayos en Fase III, se añadió Zenapax al régimen de inmunosupresión estándar con
-ciclosporina (5 mg/kg) y esteroides (prednisona o metilprednisolona), con o sin adición de azatioprina
+ En los ensayos en Fase III, se aadi Zenapax al rgimen de inmunosupresin estndar con
+ciclosporina (5 mg/kg) y esteroides (prednisona o metilprednisolona), con o sin adicin de azatioprina
 (4 mg/kg).
- Ambos ensayos demostraron una superioridad estadísticamente significativa frente a placebo en la
-reducción de la tasa de rechazo agudo, confirmado por biopsia, a los seis meses siguientes al trasplante
-renal alogénico. De los datos conjuntos la diferencia de rechazo agudo probado mediante biopsia, fue
-estadísticamente diferente tras un año del trasplante (43% comparado con 28%). Sin tener en cuenta el
-tratamiento, la tasa de supervivencia del injerto a tres años fue significativamente mayor en aquellos
-pacientes que no experimentaron rechazo agudo dentro del primer año siguiente al trasplante (n= 345),
-comparado con los que experimentaron rechazo agudo durante el primer año (n= 190). No hubo
-diferencia significativa entre placebo y daclizumab, a los tres años siguientes al trasplante, en el
-ensayo de triple inmunosupresión (83% vs. 84%) o el ensayo de doble inmunosupresión (78% vs.
-82%). La tasa de supervivencia de pacientes, a los tres años, en el ensayo de doble inmunosupresión
+ Ambos ensayos demostraron una superioridad estadsticamente significativa frente a placebo en la
+reduccin de la tasa de rechazo agudo, confirmado por biopsia, a los seis meses siguientes al trasplante
+renal alognico. De los datos conjuntos la diferencia de rechazo agudo probado mediante biopsia, fue
+estadsticamente diferente tras un ao del trasplante (43% comparado con 28%). Sin tener en cuenta el
+tratamiento, la tasa de supervivencia del injerto a tres aos fue significativamente mayor en aquellos
+pacientes que no experimentaron rechazo agudo dentro del primer ao siguiente al trasplante (n= 345),
+comparado con los que experimentaron rechazo agudo durante el primer ao (n= 190). No hubo
+diferencia significativa entre placebo y daclizumab, a los tres aos siguientes al trasplante, en el
+ensayo de triple inmunosupresin (83% vs. 84%) o el ensayo de doble inmunosupresin (78% vs.
+82%). La tasa de supervivencia de pacientes, a los tres aos, en el ensayo de doble inmunosupresin
 fue significativamente diferente entre placebo y daclizumab (88% vs. 96%; p= 0,017), pero no en el
-ensayo de triple inmunosupresión (94% vs 92%).
- En ambos grupos la función renal evaluada por la creatinina sérica y la tasa de filtración glomerular
-fue similar a los tres años después del trasplante.
+ensayo de triple inmunosupresin (94% vs 92%).
+ En ambos grupos la funcin renal evaluada por la creatinina srica y la tasa de filtracin glomerular
+fue similar a los tres aos despus del trasplante.
  El efecto beneficioso de la profilaxis con Zenapax sobre la incidencia del rechazo agudo tras el
-trasplante renal no estuvo asociado con secuela clínica adversa, incluyendo el desarrollo de
-enfermedad linfoproliferativa postrasplante (PTLD), a los tres años del trasplante.
- 5.2   Propiedades farmacocinéticas
- Durante los ensayos clínicos efectuados en enfermos sometidos a trasplante renal alogénico tratados
-con 1 mg/kg de Zenapax cada 14 días hasta completar 5 dosis, el promedio de las concentraciones
-séricas (media ± desviación estándar) aumentaron entre la primera (21 ± 14 µg/ml) y la quinta dosis
-(32 ± 22 µg/ml). La concentración sérica mínima media ± la desviación estándar fue de
-7,6 ± 4,0 µg/ml antes de la quinta dosis. Se necesitan concentraciones séricas de 0,5 a 0,9 µg/ml para
-saturar los receptores de IL-2, y concentraciones séricas de 5-10 µg/ml para inhibir la actividad
-biológica mediada por IL-2. El régimen recomendado de daclizumab mantendrá las concentraciones
+trasplante renal no estuvo asociado con secuela clnica adversa, incluyendo el desarrollo de
+enfermedad linfoproliferativa postrasplante (PTLD), a los tres aos del trasplante.
+ 5.2   Propiedades farmacocinticas
+ Durante los ensayos clnicos efectuados en enfermos sometidos a trasplante renal alognico tratados
+con 1 mg/kg de Zenapax cada 14 das hasta completar 5 dosis, el promedio de las concentraciones
+sricas (media  desviacin estndar) aumentaron entre la primera (21  14 g/ml) y la quinta dosis
+(32  22 g/ml). La concentracin srica mnima media  la desviacin estndar fue de
+7,6  4,0 g/ml antes de la quinta dosis. Se necesitan concentraciones sricas de 0,5 a 0,9 g/ml para
+saturar los receptores de IL-2, y concentraciones sricas de 5-10 g/ml para inhibir la actividad
+biolgica mediada por IL-2. El rgimen recomendado de daclizumab mantendr las concentraciones
                                                      7
-séricas suficientes para saturar en la mayoría de los pacientes los alfa receptores IL-2R de los
-linfocitos T activados durante mas de 90 días posteriores al trasplante. Estos tres primeros meses
-constituyen el periodo mas crítico post-trasplante.
- La semivida estimada de eliminación terminal del daclizumab osciló entre 270 y 919 horas (promedio
-de 480 horas) en los enfermos que recibieron un trasplante renal alogénico y es equivalente a la
-descrita para la IgG humana la cual osciló entre las 432 y las 552 horas (promedio de 480 horas). Esto
-es debido a la humanización de la proteína.
- El análisis farmacocinético poblacional demostró que la eliminación sistémica del daclizumab
+sricas suficientes para saturar en la mayora de los pacientes los alfa receptores IL-2R de los
+linfocitos T activados durante mas de 90 das posteriores al trasplante. Estos tres primeros meses
+constituyen el periodo mas crtico post-trasplante.
+ La semivida estimada de eliminacin terminal del daclizumab oscil entre 270 y 919 horas (promedio
+de 480 horas) en los enfermos que recibieron un trasplante renal alognico y es equivalente a la
+descrita para la IgG humana la cual oscil entre las 432 y las 552 horas (promedio de 480 horas). Esto
+es debido a la humanizacin de la protena.
+ El anlisis farmacocintico poblacional demostr que la eliminacin sistmica del daclizumab
 depende del peso corporal total, la edad, el sexo, la proteinuria y la raza.
- El efecto conocido del peso corporal sobre la eliminación sistémica justifica que Zenapax se dosifique
-en mg/kg y mantiene la exposición al fármaco dentro del 30% de la exposición de referencia en un
-grupo de pacientes con un amplio rango de características demográficas. No es necesario realizar
-ajustes de posología basados en otras covariantes identificadas (sexo, proteinuria, raza y edad) en los
-pacientes con trasplante renal alogénico.
- Pacientes pediátricos: Las propiedades farmacocinéticas y farmacodinámicas se evaluaron en 61
-pacientes pediátricos tratados con una dosis intravenosa de 1 mg/kg de Zenapax cada 14 días, hasta un
-total de 5 dosis. La concentración máxima en suero (valor máximo + Desviación Estándar) aumentó
-entre la primera dosis (16 ± 12 µg/ml) y la quinta dosis (21 ± 14 µg/ml). La concentración sérica
-mínima media antes de la 5ª dosis fue 5,0 ± 2,7 µg/ml. La subunidad Tac del receptor IL-2 se saturó
-inmediatamente después de la primera dosis de 1,0 mg/kg de daclizumab y permaneció saturada
-durante al menos los primeros tres meses del periodo post-trasplante. La saturación de la subunidad
-Tac del receptor IL-2 fue similar a la observada en pacientes adultos tratados con el mismo régimen de
-dosificación.
- No existen interacciones farmacocinéticas entre Zenapax y el ácido micofenólico, metabolito activo
+ El efecto conocido del peso corporal sobre la eliminacin sistmica justifica que Zenapax se dosifique
+en mg/kg y mantiene la exposicin al frmaco dentro del 30% de la exposicin de referencia en un
+grupo de pacientes con un amplio rango de caractersticas demogrficas. No es necesario realizar
+ajustes de posologa basados en otras covariantes identificadas (sexo, proteinuria, raza y edad) en los
+pacientes con trasplante renal alognico.
+ Pacientes peditricos: Las propiedades farmacocinticas y farmacodinmicas se evaluaron en 61
+pacientes peditricos tratados con una dosis intravenosa de 1 mg/kg de Zenapax cada 14 das, hasta un
+total de 5 dosis. La concentracin mxima en suero (valor mximo + Desviacin Estndar) aument
+entre la primera dosis (16  12 g/ml) y la quinta dosis (21  14 g/ml). La concentracin srica
+mnima media antes de la 5 dosis fue 5,0  2,7 g/ml. La subunidad Tac del receptor IL-2 se satur
+inmediatamente despus de la primera dosis de 1,0 mg/kg de daclizumab y permaneci saturada
+durante al menos los primeros tres meses del periodo post-trasplante. La saturacin de la subunidad
+Tac del receptor IL-2 fue similar a la observada en pacientes adultos tratados con el mismo rgimen de
+dosificacin.
+ No existen interacciones farmacocinticas entre Zenapax y el cido micofenlico, metabolito activo
 del micofenolato mofetilo (CellCept).
- 5.3   Datos preclínicos sobre seguridad
- Daclizumab fue bien tolerado tras su administración en bolus intravenoso único o por vía subcutánea a
-ratones, ratas y conejos, en dosis de 50 a 125 mg/kg, y después de 28 días de su administración a
-monos en dosis de 15 mg/kg. Uno de los 18 monos tuvo una reacción anafiláctica al daclizumab. Se
-mantuvieron unas concentraciones séricas de daclizumab apreciables, exceptuando en 2 monos de los
-18 que desarrollaron anticuerpos anti-daclizumab. Daclizumab no presentó reactividad cruzada in vitro
-frente a los cortes humanos de criocongelación (de 28 órganos) a concentraciones de hasta 56 mg/ml,
-que demostraron la ausencia de uniones no específicas. Daclizumab no ha resultado genotóxico en los
-ensayos estándar.
- En un estudio no clínico de toxicidad para la reproducción con daclizumab se ha observado un
-aumento del riesgo de aborto en macacos en comparación con placebo. Sin embargo, los datos
-muestran una variabilidad inter-animal considerable y estaban dentro del índice de control histórico
-para esta especie. El total de abortos durante el período completo del embarazo osciló del 20% al 45%.
-La incidencia de mortinatalidad, cesárea y parto de nalgas fueron comparables entre el grupo control y
+ 5.3   Datos preclnicos sobre seguridad
+ Daclizumab fue bien tolerado tras su administracin en bolus intravenoso nico o por va subcutnea a
+ratones, ratas y conejos, en dosis de 50 a 125 mg/kg, y despus de 28 das de su administracin a
+monos en dosis de 15 mg/kg. Uno de los 18 monos tuvo una reaccin anafilctica al daclizumab. Se
+mantuvieron unas concentraciones sricas de daclizumab apreciables, exceptuando en 2 monos de los
+18 que desarrollaron anticuerpos anti-daclizumab. Daclizumab no present reactividad cruzada in vitro
+frente a los cortes humanos de criocongelacin (de 28 rganos) a concentraciones de hasta 56 mg/ml,
+que demostraron la ausencia de uniones no especficas. Daclizumab no ha resultado genotxico en los
+ensayos estndar.
+ En un estudio no clnico de toxicidad para la reproduccin con daclizumab se ha observado un
+aumento del riesgo de aborto en macacos en comparacin con placebo. Sin embargo, los datos
+muestran una variabilidad inter-animal considerable y estaban dentro del ndice de control histrico
+para esta especie. El total de abortos durante el perodo completo del embarazo oscil del 20% al 45%.
+La incidencia de mortinatalidad, cesrea y parto de nalgas fueron comparables entre el grupo control y
 el de tratamiento.
- En el mismo estudio no clínico de toxicidad para la reproducción con daclizumab se observó que
-cuatro de cada siete macacos a los que se les administró de 5 ­ 10 veces (10 mg/kg) la dosis normal en
-humanos, secretaban niveles muy bajos de daclizumab en la leche materna (0,17 ­ 0,28% de
-concentración sérica materna).
+ En el mismo estudio no clnico de toxicidad para la reproduccin con daclizumab se observ que
+cuatro de cada siete macacos a los que se les administr de 5  10 veces (10 mg/kg) la dosis normal en
+humanos, secretaban niveles muy bajos de daclizumab en la leche materna (0,17  0,28% de
+concentracin srica materna).
  
-6.    DATOS FARMACÉUTICOS
+6.    DATOS FARMACUTICOS
 	6.1   Lista de excipientes
  Polisorbato 80
-Cloruro sódico
-Fosfato sódico dehidrogenado anhidro,
-Fosfato disódico anhidro
-Ácido clorhídrico concentrado
-Hidróxido sódico
+Cloruro sdico
+Fosfato sdico dehidrogenado anhidro,
+Fosfato disdico anhidro
+cido clorhdrico concentrado
+Hidrxido sdico
 Agua para inyecciones
  6.2   Incompatibilidades
  No se ha observado ninguna incompatibilidad entre Zenapax y las bolsas de cloruro de polivinilo o los
-equipos de perfusión.
+equipos de perfusin.
  6.3   Periodo de validez
- 3 años
- Después de la dilución se recomienda un uso inmediato. Se ha demostrado la estabilidad química y
-física de la solución preparada para usar, durante 24 horas a 2 ºC - 8 °C, o durante 4 horas 25 ºC. Sin
-embargo, desde un punto de vista microbiológico el producto diluido debe usarse inmediatamente. No
-se debe guardar el producto tras su dilución a menos que ésta se haya realizado en condiciones
-asépticas controladas y validadas. Si no se emplea inmediatamente, el usuario es responsable del
-tiempo y de las condiciones de conservación previas a su administración.
- 6.4   Precauciones especiales de conservación
-       Conservar en nevera ( 2 ºC ­y 8 °C)
+ 3 aos
+ Despus de la dilucin se recomienda un uso inmediato. Se ha demostrado la estabilidad qumica y
+fsica de la solucin preparada para usar, durante 24 horas a 2 C - 8 C, o durante 4 horas 25 C. Sin
+embargo, desde un punto de vista microbiolgico el producto diluido debe usarse inmediatamente. No
+se debe guardar el producto tras su dilucin a menos que sta se haya realizado en condiciones
+aspticas controladas y validadas. Si no se emplea inmediatamente, el usuario es responsable del
+tiempo y de las condiciones de conservacin previas a su administracin.
+ 6.4   Precauciones especiales de conservacin
+       Conservar en nevera ( 2 C y 8 C)
 -
 -     No congelar.
 -     Conservar en el envase original para preservarlo de la luz
  6.5   Naturaleza y contenido del recipiente
- 5 ml en un vial (vidrio Tipo I). Tamaño de envases de 1 ó de 3.
- No todos los tamaños de envases pueden estar comercializados.
- 6.6   Precauciones especiales de eliminación
- La eliminación de los productos no utilizados o de los envases se establecerá de acuerdo con las
+ 5 ml en un vial (vidrio Tipo I). Tamao de envases de 1  de 3.
+ No todos los tamaos de envases pueden estar comercializados.
+ 6.6   Precauciones especiales de eliminacin
+ La eliminacin de los productos no utilizados o de los envases se establecer de acuerdo con las
 exigencias locales.
- Instrucciones de uso y manipulación
- Zenapax NO debe inyectarse directamente. Debe diluirse en 50 ml de una solución estéril de cloruro
-sódico al 0,9% antes de su administración intravenosa a los pacientes. Para mezclar la solución, no la
+ Instrucciones de uso y manipulacin
+ Zenapax NO debe inyectarse directamente. Debe diluirse en 50 ml de una solucin estril de cloruro
+sdico al 0,9% antes de su administracin intravenosa a los pacientes. Para mezclar la solucin, no la
 agite para evitar que se forme espuma, sino que invierta la bolsa suavemente. Procure mantener la
-esterilidad de la solución preparada, puesto que el medicamento no contiene conservantes
-antimicrobianos ni sustancias bacteriostáticas. Zenapax es una solución incolora que se suministra en
+esterilidad de la solucin preparada, puesto que el medicamento no contiene conservantes
+antimicrobianos ni sustancias bacteriostticas. Zenapax es una solucin incolora que se suministra en
 viales de un solo uso. Los productos de uso parenteral deben inspeccionarse visualmente antes de su
-administración para descartar la presencia de partículas o cambios de coloración. Una vez preparada la
-perfusión, se administrará inmediatamente por vía intravenosa. Si se diluye en condiciones asépticas,
-puede conservarse durante 24 horas en la nevera a una temperatura de 2 ºC - 8 °C o de 4 horas a 25 ºC.
- No se debe añadir ni tampoco perfundir con otros medicamentos / sustancias de forma simultánea a través
-de la misma vía intravenosa.
+administracin para descartar la presencia de partculas o cambios de coloracin. Una vez preparada la
+perfusin, se administrar inmediatamente por va intravenosa. Si se diluye en condiciones aspticas,
+puede conservarse durante 24 horas en la nevera a una temperatura de 2 C - 8 C o de 4 horas a 25 C.
+ No se debe aadir ni tampoco perfundir con otros medicamentos / sustancias de forma simultnea a travs
+de la misma va intravenosa.
                                                     9
 
-7.    TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
+7.    TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
 	Roche Registration Limited
 6 Falcon Way
 Shire Park
 AL7 1TW
 Welwyn Garden City
 Reino Unido
- 8.    NÚMERO(S) DE AUTORIZACIÓN DE COMERCIALIZACIÓN
+ 8.    NMERO(S) DE AUTORIZACIN DE COMERCIALIZACIN
  EU/1/99/098/001 (envase con 1 vial)
 EU/1/99/098/002 (envase con 3 viales)
- 9.    FECHA DE LA PRIMERA AUTORIZACIÓN/RENOVACIÓN DE LA
-AUTORIZACIÓN
- Fecha de la primera autorización: 26 de Febrero de 1999
-Fecha de renovación: 14 de Abril de 2004.
- 10. FECHA DE LA REVISIÓN DEL TEXTO
- A.   FABRICANTE(S) DE LA SUBSTANCIA ACTIVA BIOLÓGICA Y
-TITULAR(ES) DE LA AUTORIZACIÓN DE FABRICACIÓN
-RESPONSABLE(S) DE LA LIBERACIÓN DE LOS LOTES
- B.   CONDICIONES DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
- A.    FABRICANTE(S) DE LA SUBSTANCIA ACTIVA BIOLÓGICA Y TITULAR(ES) DE
-LA AUTORIZACIÓN DE FABRICACIÓN RESPONSABLE(S) DE LA LIBERACIÓN
+ 9.    FECHA DE LA PRIMERA AUTORIZACIN/RENOVACIN DE LA
+AUTORIZACIN
+ Fecha de la primera autorizacin: 26 de Febrero de 1999
+Fecha de renovacin: 14 de Abril de 2004.
+ 10. FECHA DE LA REVISIN DEL TEXTO
+ A.   FABRICANTE(S) DE LA SUBSTANCIA ACTIVA BIOLGICA Y
+TITULAR(ES) DE LA AUTORIZACIN DE FABRICACIN
+RESPONSABLE(S) DE LA LIBERACIN DE LOS LOTES
+ B.   CONDICIONES DE LA AUTORIZACIN DE COMERCIALIZACIN
+ A.    FABRICANTE(S) DE LA SUBSTANCIA ACTIVA BIOLGICA Y TITULAR(ES) DE
+LA AUTORIZACIN DE FABRICACIN RESPONSABLE(S) DE LA LIBERACIN
 DE LOS LOTES
- Nombre o razón social del fabricante del principio biológico activo
+ Nombre o razn social del fabricante del principio biolgico activo
  Hoffmann La Roche Inc.
 340 Kingsland Street
 Nutley
 New Jersey
 USA
- Nombre del fabricante responsable de la liberación de los lotes
+ Nombre del fabricante responsable de la liberacin de los lotes
  Roche Pharma AG
 Emil-Barell-Str.1
 D-79639 Grenzach-Wyhlen
 ALEMANIA
- B.    CONDICIONES DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
- ·     CONDICIONES O RESTRICCIONES DE DISPENSACIÓN Y USO IMPUESTAS AL
-TITULAR DE LA AUTORIZACIÓN DE COMERCIALIZACIÓN
- Medicamento sujeto a prescripción médica restringida (Véase anexo I: resumen de las características
+ B.    CONDICIONES DE LA AUTORIZACIN DE COMERCIALIZACIN
+      CONDICIONES O RESTRICCIONES DE DISPENSACIN Y USO IMPUESTAS AL
+TITULAR DE LA AUTORIZACIN DE COMERCIALIZACIN
+ Medicamento sujeto a prescripcin mdica restringida (Vase anexo I: resumen de las caractersticas
 del producto, 4.2).
- ·     CONDICIONES O RESTRICCIONES EN RELACIÓN CON LA UTILIZACIÓN
+      CONDICIONES O RESTRICCIONES EN RELACIN CON LA UTILIZACIN
 SEGURA Y EFICAZ DEL MEDICAMENTO
  No procede
- ·     OTRAS CONDICIONES
+      OTRAS CONDICIONES
  ANEXO III
  ETIQUETADO Y PROSPECTO
  13
 A. ETIQUETADO
  14
-INFORMACIÓN QUE DEBE FIGURAR EN EL EMBALAJE EXTERIOR
+INFORMACIN QUE DEBE FIGURAR EN EL EMBALAJE EXTERIOR
  CARTONAJE
  
-1.    DENOMINACIÓN DEL MEDICAMENTO
-	Zenapax 5 mg/ml concentrado para solución para perfusión
+1.    DENOMINACIN DEL MEDICAMENTO
+	Zenapax 5 mg/ml concentrado para solucin para perfusin
 Daclizumab
  2.    PRINCIPIO(S) ACTIVO(S)
- Daclizumab*.............5 mg por 1 ml de perfusión
+ Daclizumab*.............5 mg por 1 ml de perfusin
  Un vial de 5 ml contiene 25 mg de daclizumab* (5 mg/ml).
- *Un anticuerpo anti-Tac IgG1 humanizado recombinante producido en una línea celular de mieloma
-NSO murino utilizando un sistema de expresión (NS GSO) glutamina sintetasa (GS) por tecnología
+ *Un anticuerpo anti-Tac IgG1 humanizado recombinante producido en una lnea celular de mieloma
+NSO murino utilizando un sistema de expresin (NS GSO) glutamina sintetasa (GS) por tecnologa
 recombinante.
  
 3.    LISTA DE EXCIPIENTES
-	Polisorbato 80, cloruro sódico, fosfato sódico dehidrogenado anhidro, fosfato disódico anhidro, ácido
-clorhídrico concentrado, hidróxido sódico, agua para inyecciones.
+	Polisorbato 80, cloruro sdico, fosfato sdico dehidrogenado anhidro, fosfato disdico anhidro, cido
+clorhdrico concentrado, hidrxido sdico, agua para inyecciones.
  
-4.    FORMA FARMACÉUTICA Y CONTENIDO DEL ENVASE
+4.    FORMA FARMACUTICA Y CONTENIDO DEL ENVASE
 	1 vial de 5 ml
- 5.    FORMA Y VÍA(S) DE ADMINISTRACIÓN
- Vía intravenosa, para perfusión antes de diluir
+ 5.    FORMA Y VA(S) DE ADMINISTRACIN
+ Va intravenosa, para perfusin antes de diluir
 Consulte el prospecto antes de usar
  
 6.    ADVERTENCIA ESPECIAL DE QUE EL MEDICAMENTO DEBE MANTENERSE
-	Mantener fuera del alcance y de la vista de los niños
+	Mantener fuera del alcance y de la vista de los nios
  7.    OTRAS ADVERTENCIAS ESPECIALES, SI ES NECESARIO
  
 8.    FECHA DE CADUCIDAD
 	CAD
  
-9.    CONDICIONES ESPECIALES DE CONSERVACIÓN
-	Conservar en nevera (2°C ­ 8°C)
+9.    CONDICIONES ESPECIALES DE CONSERVACIN
+	Conservar en nevera (2C  8C)
 No congelar
 Conservar en el envase original para preservarlo de la luz
- 10.    PRECAUCIONES ESPECIALES DE ELIMINACIÓN DEL PRODUCTO NO UTILIZADO
-O DE LOS MATERIALES QUE ESTÉN EN CONTACTO DIRECTO CON EL
+ 10.    PRECAUCIONES ESPECIALES DE ELIMINACIN DEL PRODUCTO NO UTILIZADO
+O DE LOS MATERIALES QUE ESTN EN CONTACTO DIRECTO CON EL
 PRODUCTO (CUANDO CORRESPONDA)
- 11.    NOMBRE Y DIRECCIÓN DEL TITULAR DE LA AUTORIZACIÓN DE
-COMERCIALIZACIÓN
+ 11.    NOMBRE Y DIRECCIN DEL TITULAR DE LA AUTORIZACIN DE
+COMERCIALIZACIN
  Roche Registration Limited
 6 Falcon Way
 Shire Park
 Welwyn Garden City
 AL7 1TW
 Reino Unido
- 12.    NÚMERO(S) DE AUTORIZACIÓN DE COMERCIALIZACIÓN
+ 12.    NMERO(S) DE AUTORIZACIN DE COMERCIALIZACIN
  EU/1/99/098/001
- 13.    NÚMERO DE LOTE DEL FABRICANTE
+ 13.    NMERO DE LOTE DEL FABRICANTE
  Lote
- 14.    CONDICIONES GENERALES DE DISPENSACIÓN
- Medicamento sujeto a prescripción médica
+ 14.    CONDICIONES GENERALES DE DISPENSACIN
+ Medicamento sujeto a prescripcin mdica
  15.    INSTRUCCIONES DE USO
- 16.    INFORMACIÓN EN BRAILLE
- INFORMACIÓN QUE DEBE FIGURAR EN EL EMBALAJE EXTERIOR
+ 16.    INFORMACIN EN BRAILLE
+ INFORMACIN QUE DEBE FIGURAR EN EL EMBALAJE EXTERIOR
  CARTONAJE
  
-1.    DENOMINACIÓN DEL MEDICAMENTO
-	Zenapax 5 mg/ml concentrado para solución para perfusión
+1.    DENOMINACIN DEL MEDICAMENTO
+	Zenapax 5 mg/ml concentrado para solucin para perfusin
 Daclizumab
  2.    PRINCIPIO(S) ACTIVO(S)
- Daclizumab*.............5 mg por 1 ml de perfusión
+ Daclizumab*.............5 mg por 1 ml de perfusin
  Un vial de 5 ml contiene 25 mg de daclizumab* (5 mg/ml).
- *Un anticuerpo anti-Tac IgG1 humanizado recombinante producido en una línea celular de mieloma
-NSO murino utilizando un sistema de expresión (NS GSO) glutamina sintetasa (GS) por tecnología
+ *Un anticuerpo anti-Tac IgG1 humanizado recombinante producido en una lnea celular de mieloma
+NSO murino utilizando un sistema de expresin (NS GSO) glutamina sintetasa (GS) por tecnologa
 recombinante.
  
 3.    LISTA DE EXCIPIENTES
-	Polisorbato 80, cloruro sódico, fosfato sódico dehidrogenado anhidro, fosfato disódico anhidro, ácido
-clorhídrico concentrado, hidróxido sódico, agua para inyecciones.
+	Polisorbato 80, cloruro sdico, fosfato sdico dehidrogenado anhidro, fosfato disdico anhidro, cido
+clorhdrico concentrado, hidrxido sdico, agua para inyecciones.
  
-4.    FORMA FARMACÉUTICA Y CONTENIDO DEL ENVASE
+4.    FORMA FARMACUTICA Y CONTENIDO DEL ENVASE
 	3 viales de 5 ml cada uno
- 5.    FORMA Y VÍA(S) DE ADMINISTRACIÓN
- Vía intravenosa, para perfusión después de diluir
+ 5.    FORMA Y VA(S) DE ADMINISTRACIN
+ Va intravenosa, para perfusin despus de diluir
 Consulte el prospecto antes de usar
  
 6.    ADVERTENCIA ESPECIAL DE QUE EL MEDICAMENTO DEBE MANTENERSE
-	Mantener fuera del alcance y de la vista de los niños
+	Mantener fuera del alcance y de la vista de los nios
  7.    OTRAS ADVERTENCIAS ESPECIALES, SI ES NECESARIO
  
 8.    FECHA DE CADUCIDAD
 	CAD
  
-9.    CONDICIONES ESPECIALES DE CONSERVACIÓN
-	Conservar en nevera ( 2°C ­ 8°C)
+9.    CONDICIONES ESPECIALES DE CONSERVACIN
+	Conservar en nevera ( 2C  8C)
 No congelar
 Conservar en el envase original para preservarlo de la luz
- 10.    PRECAUCIONES ESPECIALES DE ELIMINACIÓN DEL PRODUCTO NO UTILIZADO
-O DE LOS MATERIALES QUE ESTÉN EN CONTACTO DIRECTO CON EL
+ 10.    PRECAUCIONES ESPECIALES DE ELIMINACIN DEL PRODUCTO NO UTILIZADO
+O DE LOS MATERIALES QUE ESTN EN CONTACTO DIRECTO CON EL
 PRODUCTO (CUANDO CORRESPONDA)
- 11.    NOMBRE Y DIRECCIÓN DEL TITULAR DE LA AUTORIZACIÓN DE
-COMERCIALIZACIÓN
+ 11.    NOMBRE Y DIRECCIN DEL TITULAR DE LA AUTORIZACIN DE
+COMERCIALIZACIN
  Roche Registration Limited
 6 Falcon Way
 Shire Park
 Welwyn Garden City
 AL7 1TW
 Reino Unido
- 12.    NÚMERO(S) DE AUTORIZACIÓN DE COMERCIALIZACIÓN
+ 12.    NMERO(S) DE AUTORIZACIN DE COMERCIALIZACIN
  EU/1/99/098/002
- 13.    NÚMERO DE LOTE DEL FABRICANTE
+ 13.    NMERO DE LOTE DEL FABRICANTE
  Lote
- 14.    CONDICIONES GENERALES DE DISPENSACIÓN
- Medicamento sujeto a prescripción médica
+ 14.    CONDICIONES GENERALES DE DISPENSACIN
+ Medicamento sujeto a prescripcin mdica
  15.    INSTRUCCIONES DE USO
- 16.    INFORMACIÓN EN BRAILLE
- INFORMACIÓN MÍNIMA QUE DEBE INCLUIRSE EN PEQUEÑOS
+ 16.    INFORMACIN EN BRAILLE
+ INFORMACIN MNIMA QUE DEBE INCLUIRSE EN PEQUEOS
 ACONDICIONAMIENTOS PRIMARIOS
  VIAL
- 1.     DENOMINACIÓN DEL MEDICAMENTO Y VÍA(S) DE ADMINISTRACIÓN
- Zenapax 5 mg/ml concentrado para solución para perfusión
+ 1.     DENOMINACIN DEL MEDICAMENTO Y VA(S) DE ADMINISTRACIN
+ Zenapax 5 mg/ml concentrado para solucin para perfusin
 Daclizumab
  
-2.     FORMA DE ADMINISTRACIÓN
-	Vía intravenosa después de diluir
+2.     FORMA DE ADMINISTRACIN
+	Va intravenosa despus de diluir
 Consultar el prospecto antes de usar
  
 3.     FECHA DE CADUCIDAD
 	CAD
  
-4.     NÚMERO DE LOTE DEL FABRICANTE
+4.     NMERO DE LOTE DEL FABRICANTE
 	Lote
  5.     CONTENIDO EN PESO, VOLUMEN O EN UNIDADES
  5 ml
@@ -504,143 +504,143 @@ Consultar el prospecto antes de usar
 6.     OTROS
 	B. PROSPECTO
  20
-                       Zenapax 5 mg/ml concentrado para solución para perfusión
+                       Zenapax 5 mg/ml concentrado para solucin para perfusin
  Lea todo el prospecto detenidamente antes de empezar a usar el medicamento.
 -     Conserve este prospecto. Puede tener que volver a leerlo.
--     Si tiene alguna duda, consulte a su médico o farmacéutico.
+-     Si tiene alguna duda, consulte a su mdico o farmacutico.
 -     Este medicamento se le ha recetado a Vd. personalmente y no debe Vd. pasarlo a otras personas.
-Puede perjudicarles, aun cuando sus síntomas sean los mismos que los suyos.
+Puede perjudicarles, aun cuando sus sntomas sean los mismos que los suyos.
 -     Si aprecia cualquier efecto adverso no mencionado en este prospecto o si sufre uno de los
-efectos adversos descritos de forma grave, informe a su médico o farmacéutico.
+efectos adversos descritos de forma grave, informe a su mdico o farmacutico.
  En este prospecto:
-1.    Qué es Zenapax y para qué se utiliza
+1.    Qu es Zenapax y para qu se utiliza
 2.    Antes de usar Zenapax
-3.    Cómo usar Zenapax
+3.    Cmo usar Zenapax
 4.    Posibles efectos adversos
-5     Conservación de Zenapax
-6.    Información adicional
+5     Conservacin de Zenapax
+6.    Informacin adicional
  
-1.    QUÉ ES ZENAPAX Y PARA QUÉ SE UTILIZA
+1.    QU ES ZENAPAX Y PARA QU SE UTILIZA
 	El daclizumab pertenece a un grupo de medicamentos llamados inmunosupresores. Estos
-medicamentos ayudan a suprimir la respuesta natural del organismo para rechazar el órgano
+medicamentos ayudan a suprimir la respuesta natural del organismo para rechazar el rgano
 trasplantado.
- El daclizumab es un anticuerpo monoclonal humanizado producido en una línea celular de mieloma
-NSO murino utilizando un sistema de expresión (NS GSO) glutamina sintetasa (GS) por tecnología
-recombinante. Los anticuerpos monoclonales son proteínas que reconocen y se unen a otras proteínas
-únicas del organismo denominadas antígenos. El daclizumab se une a un antígeno situado en la
-superficie de glóbulos blancos específicos llamados linfocitos T. Esta actividad suprime la respuesta
-inmunitaria natural del organismo, que de otro modo causaría el rechazo del trasplante.
- Zenapax se utiliza para prevenir que el organismo rechace los riñones trasplantados. Zenapax se usa
+ El daclizumab es un anticuerpo monoclonal humanizado producido en una lnea celular de mieloma
+NSO murino utilizando un sistema de expresin (NS GSO) glutamina sintetasa (GS) por tecnologa
+recombinante. Los anticuerpos monoclonales son protenas que reconocen y se unen a otras protenas
+nicas del organismo denominadas antgenos. El daclizumab se une a un antgeno situado en la
+superficie de glbulos blancos especficos llamados linfocitos T. Esta actividad suprime la respuesta
+inmunitaria natural del organismo, que de otro modo causara el rechazo del trasplante.
+ Zenapax se utiliza para prevenir que el organismo rechace los riones trasplantados. Zenapax se usa
 junto con con otros medicamentos inmunosupresores como la ciclosporina y los corticosteroides.
  
 2.    ANTES DE USAR ZENAPAX
 	No use Zenapax
--    si es alérgico (hipersensible) a daclizumab o a cualquiera de los demás componentes de
+-    si es alrgico (hipersensible) a daclizumab o a cualquiera de los dems componentes de
 Zenapax.
--    si está en periodo de lactancia.
- Por favor, lea más adelante la sección sobre lactancia.
+-    si est en periodo de lactancia.
+ Por favor, lea ms adelante la seccin sobre lactancia.
  Tenga especial cuidado con Zenapax
--    si Vd. ha tenido alguna vez alguna reacción alérgica a con otros medicamentos inmunosupresores
+-    si Vd. ha tenido alguna vez alguna reaccin alrgica a con otros medicamentos inmunosupresores
 que ayudan a suprimir los mecanismos naturales de defensa del organismo.
  El tratamiento con medicamentos que ayudan a suprimir los mecanismos naturales de defensa del
 organismo puede aumentar el riesgo de tumores malignos o infecciones. Zenapax no aumenta este
  riesgo cuando se usa junto con con otros medicamentos inmunosupresores, incluyendo ciclosporina y
 corticoesteroides.
- Pueden presentarse reacciones alérgicas graves tras la administración de proteínas. En raras ocasiones
-se han comunicado reacciones alérgicas tras la perfusión de Zenapax. Si se le presentara alguna
-reacción alérgica, su médico le aplicará el tratamiento adecuado.
+ Pueden presentarse reacciones alrgicas graves tras la administracin de protenas. En raras ocasiones
+se han comunicado reacciones alrgicas tras la perfusin de Zenapax. Si se le presentara alguna
+reaccin alrgica, su mdico le aplicar el tratamiento adecuado.
  Uso de con otros medicamentos
-Informe a su médico o farmacéutico si está tomando o ha tomado recientemente con otros medicamentos,
-incluso los adquiridos sin receta. Esto es muy importante, porque tomar más de un medicamento a la
-vez puede potenciar o disminuir el efecto de los medicamentos que esté tomando. Por lo tanto, no debe
-usarse Zenapax junto con con otros medicamentos sin el consentimiento de su médico.
+Informe a su mdico o farmacutico si est tomando o ha tomado recientemente con otros medicamentos,
+incluso los adquiridos sin receta. Esto es muy importante, porque tomar ms de un medicamento a la
+vez puede potenciar o disminuir el efecto de los medicamentos que est tomando. Por lo tanto, no debe
+usarse Zenapax junto con con otros medicamentos sin el consentimiento de su mdico.
  Embarazo y lactancia
-No tiene que usar este medicamento si está en periodo de lactancia.
- No debe utilizar este medicamento si está embarazada excepto si su médico decide que es necesario.
- Zenapax puede provocar efectos dañinos sobre el feto o el lactante. Informe inmediatamente a su
-médico si está embarazada, en periodo de lactancia, se queda embarazada o planea tener hijos en un
-futuro próximo.
- Su médico debe aconsejarle la utilización de medidas anticonceptivas antes de comenzar el tratamiento
-con Zenapax, durante el tratamiento con Zenapax y hasta 4 meses después de la última dosis de
+No tiene que usar este medicamento si est en periodo de lactancia.
+ No debe utilizar este medicamento si est embarazada excepto si su mdico decide que es necesario.
+ Zenapax puede provocar efectos dainos sobre el feto o el lactante. Informe inmediatamente a su
+mdico si est embarazada, en periodo de lactancia, se queda embarazada o planea tener hijos en un
+futuro prximo.
+ Su mdico debe aconsejarle la utilizacin de medidas anticonceptivas antes de comenzar el tratamiento
+con Zenapax, durante el tratamiento con Zenapax y hasta 4 meses despus de la ltima dosis de
 Zenapax.
- Conducción y uso de máquinas
-No hay datos que indiquen que Zenapax altere la capacidad de conducir vehículos o utilizar maquinas.
+ Conduccin y uso de mquinas
+No hay datos que indiquen que Zenapax altere la capacidad de conducir vehculos o utilizar maquinas.
  
-3.    CÓMO USAR ZENAPAX
-	Zenapax NO debe inyectarse directamente. Debe diluirse en 50 ml de solución estéril de cloruro
-sódico al 0,9%, antes de su administración al paciente.
- Un profesional sanitario le proporcionará la dosis adecuada (normalmente 1 mg por kg de peso
-corporal) en forma de perfusión intravenosa durante un período de 15 minutos. La primera dosis se
-administrará en las 24 horas previas al trasplante. Recibirá 4 dosis sucesivas, separadas entre sí 14
-días. El tratamiento completo que recibirá consta de 5 dosis de Zenapax . Un tratamiento completo
+3.    CMO USAR ZENAPAX
+	Zenapax NO debe inyectarse directamente. Debe diluirse en 50 ml de solucin estril de cloruro
+sdico al 0,9%, antes de su administracin al paciente.
+ Un profesional sanitario le proporcionar la dosis adecuada (normalmente 1 mg por kg de peso
+corporal) en forma de perfusin intravenosa durante un perodo de 15 minutos. La primera dosis se
+administrar en las 24 horas previas al trasplante. Recibir 4 dosis sucesivas, separadas entre s 14
+das. El tratamiento completo que recibir consta de 5 dosis de Zenapax . Un tratamiento completo
 suele durar 8 semanas.
- Las dosis sucesivas pueden administrarse con un margen de un día antes o después de la fecha de
-administración prevista.
- Si tiene cualquier otra duda sobre el uso de este producto, pregunte a su médico o farmacéutico.
+ Las dosis sucesivas pueden administrarse con un margen de un da antes o despus de la fecha de
+administracin prevista.
+ Si tiene cualquier otra duda sobre el uso de este producto, pregunte a su mdico o farmacutico.
  
 4.    POSIBLES EFECTOS ADVERSOS
 	Al igual que todos los medicamentos, Zenapax puede tener efectos adversos, aunque no todas las
 personas los sufran.
- Informe inmediatamente a su médico si nota cualquiera de los siguientes efectos adversos: tos y falta
-de respiración incluso cuando esté tumbado, vómitos, confusión o eliminación de menos orina de lo
+ Informe inmediatamente a su mdico si nota cualquiera de los siguientes efectos adversos: tos y falta
+de respiracin incluso cuando est tumbado, vmitos, confusin o eliminacin de menos orina de lo
 normal. Estos efectos adversos pueden aparecer cuando se use Zenapax. Estos efectos adversos
-pueden ser graves y usted puede necesitar asistencia médica urgente.
- Los efectos adversos muy frecuentes (aparecen en 1 ó más pacientes de cada 10) son:
+pueden ser graves y usted puede necesitar asistencia mdica urgente.
+ Los efectos adversos muy frecuentes (aparecen en 1  ms pacientes de cada 10) son:
 - dificultad para dormir
-- convulsión (temblor)
+- convulsin (temblor)
 - dolor de cabeza
-- tensión sanguínea alta (hipertensión)
+- tensin sangunea alta (hipertensin)
 - dificultad para respirar
-- estreñimiento; diarrea; vómitos; náuseas o ardor de estómago
-- dolor de articulaciones y músculos
-- acumulación de líquido en el cuerpo (edema); hinchazón de brazos y piernas (edema periférico);
-- problemas de cicatrización
- Los efectos adversos frecuentes (aparecen en 1 a 10 pacientes de cada 100) son inflamación de
-garganta (faringitis); moqueo (rinitis); diabetes mellitus; cantidad alta de azúcar en sangre
-(hiperglucemia); retención de líquidos; deshidratación; ansiedad; depresión; mareo; hormigueo; vista
-borrosa; aceleración de los latidos del corazón (taquicardia); sangrado (hemorragia); coágulo
-sanguíneo (trombosis); tensión sanguínea baja (hipotensión); acumulación de líquido linfático en una
-parte del cuerpo (linfocele); falta de respiración grave, incluso cuando esté tumbado por la noche
-(edema pulmonar); líquido en pulmones (derrame pleural); colapso pulmonar (atelectasis); falta de
-oxígeno en el cuerpo (hipoxia); congestión; tos; ruidos o sonidos respiratorios anormales, incluyendo
-sonidos crepitantes (estertores); estómago hinchado; dolor de estómago o malestar; gases;
-hemorroides; erupción cutánea; picazón en la piel; acné; sudores nocturnos; aumento de la sudación;
+- estreimiento; diarrea; vmitos; nuseas o ardor de estmago
+- dolor de articulaciones y msculos
+- acumulacin de lquido en el cuerpo (edema); hinchazn de brazos y piernas (edema perifrico);
+- problemas de cicatrizacin
+ Los efectos adversos frecuentes (aparecen en 1 a 10 pacientes de cada 100) son inflamacin de
+garganta (faringitis); moqueo (rinitis); diabetes mellitus; cantidad alta de azcar en sangre
+(hiperglucemia); retencin de lquidos; deshidratacin; ansiedad; depresin; mareo; hormigueo; vista
+borrosa; aceleracin de los latidos del corazn (taquicardia); sangrado (hemorragia); cogulo
+sanguneo (trombosis); tensin sangunea baja (hipotensin); acumulacin de lquido linftico en una
+parte del cuerpo (linfocele); falta de respiracin grave, incluso cuando est tumbado por la noche
+(edema pulmonar); lquido en pulmones (derrame pleural); colapso pulmonar (atelectasis); falta de
+oxgeno en el cuerpo (hipoxia); congestin; tos; ruidos o sonidos respiratorios anormales, incluyendo
+sonidos crepitantes (estertores); estmago hinchado; dolor de estmago o malestar; gases;
+hemorroides; erupcin cutnea; picazn en la piel; acn; sudores nocturnos; aumento de la sudacin;
 vellosidad exagerada (hirsutismo); dolor de espalda; calambres musculares, especialmente en las
-piernas; dolor de articulaciones (artralgia); dolor de músculos (mialgia); dolor de pecho; dolor
-generalizado; cansancio; irritación de la piel en el lugar de la inyección; fiebre; escalofríos; debilidad
-generalizada; dolor de riñones y cambios o dificultad en la eliminación de orina (hidronefrosis); sangre
-en la orina; dolor al orinar (disuria); eliminación reducida de orina (oliguria); dolor tras intervención
-quirúrgica.
- Raramente, pueden aparecer reacciones alérgicas (hipersensibilidad) a Zenapax.
- Algunos efectos adversos aparecen con más probabilidad en niños que en adultos, como diarrea, dolor
-después tras intervención quirúrgica, fiebre, vómitos, tensión sanguínea alta, picazón en la piel,
+piernas; dolor de articulaciones (artralgia); dolor de msculos (mialgia); dolor de pecho; dolor
+generalizado; cansancio; irritacin de la piel en el lugar de la inyeccin; fiebre; escalofros; debilidad
+generalizada; dolor de riones y cambios o dificultad en la eliminacin de orina (hidronefrosis); sangre
+en la orina; dolor al orinar (disuria); eliminacin reducida de orina (oliguria); dolor tras intervencin
+quirrgica.
+ Raramente, pueden aparecer reacciones alrgicas (hipersensibilidad) a Zenapax.
+ Algunos efectos adversos aparecen con ms probabilidad en nios que en adultos, como diarrea, dolor
+despus tras intervencin quirrgica, fiebre, vmitos, tensin sangunea alta, picazn en la piel,
 infecciones de nariz y garganta e infecciones de orina.
  Si nota efectos adversos no mencionados en este prospecto o si sufre uno de los efectos adversos
-descritos de forma grave, comuníqueselo a su médico o farmacéutico.
+descritos de forma grave, comunqueselo a su mdico o farmacutico.
  
-5.    CONSERVACIÓN DE ZENAPAX
-	Mantener fuera del alcance y de la vista de los niños.
- Conservar en nevera ( 2º C ­ 8º C).
+5.    CONSERVACIN DE ZENAPAX
+	Mantener fuera del alcance y de la vista de los nios.
+ Conservar en nevera ( 2 C  8 C).
  Conservar en el envase original para preservarlo de la luz.
  No congelar.
- No use este medicamento después de la fecha de caducidad que aparece en el cartón y en la etiqueta
-del vial después de la abreviatura CAD. La fecha de caducidad es el último día del mes que se indica.
+ No use este medicamento despus de la fecha de caducidad que aparece en el cartn y en la etiqueta
+del vial despus de la abreviatura CAD. La fecha de caducidad es el ltimo da del mes que se indica.
  
-6.      INFORMACIÓN ADICIONAL
-	"¿Qué contiene Zenapax?
+6.      INFORMACIN ADICIONAL
+	"Qu contiene Zenapax?
  -     El principio activo es daclizumab.
                                                     23
--     Los demás componentes son polisorbato 80, cloruro sódico, fosfato sódico dehidrogenado
-anhidro, fosfato disódico anhidro, ácido clorhídrico concentrado, hidróxido sódico, agua para
+-     Los dems componentes son polisorbato 80, cloruro sdico, fosfato sdico dehidrogenado
+anhidro, fosfato disdico anhidro, cido clorhdrico concentrado, hidrxido sdico, agua para
 inyecciones.
- Aspecto del producto y tamaño del envase
- Zenapax 5 mg/ml concentrado para solución para perfusión es un líquido transparente, de incoloro a
-ligeramente amarillento que se suministra en viales que contienen 5 ml de solución. Un vial de 5 ml
-de concentrado para solución para perfusión contiene 25 mg de daclizumab
- Zenapax está disponible en tamaños de envase de 1 y 3 viales.
-Posible comercialización solamente de algunos tamaños de envases.
- Titular de la autorización de comercialización y fabricante
- Titular de la autorización de comercialización
+ Aspecto del producto y tamao del envase
+ Zenapax 5 mg/ml concentrado para solucin para perfusin es un lquido transparente, de incoloro a
+ligeramente amarillento que se suministra en viales que contienen 5 ml de solucin. Un vial de 5 ml
+de concentrado para solucin para perfusin contiene 25 mg de daclizumab
+ Zenapax est disponible en tamaos de envase de 1 y 3 viales.
+Posible comercializacin solamente de algunos tamaos de envases.
+ Titular de la autorizacin de comercializacin y fabricante
+ Titular de la autorizacin de comercializacin
 Roche Registration Limited
 6 Falcon Way
 Shire Park
@@ -652,14 +652,14 @@ Roche Pharma AG
 Emil-Barell-Strasse 1,
 D-79639 Grenzach-Wyhlen
 Alemania
- Pueden solicitar más información respecto a este medicamento dirigiéndose al representante local del
-titular de la autorización de comercialización.
- België/Belgique/Belgien                            Luxembourg/Luxemburg
+ Pueden solicitar ms informacin respecto a este medicamento dirigindose al representante local del
+titular de la autorizacin de comercializacin.
+ Belgi/Belgique/Belgien                            Luxembourg/Luxemburg
 N.V. Roche S.A.                                    (Voir/siehe Belgique/Belgien)
-Tél/Tel: +32 (0) 2 525 82 11
-                                                    Magyarország
+Tl/Tel: +32 (0) 2 525 82 11
+                                                    Magyarorszg
 : +359 2 818 44 44                                 Tel: +36 - 23 446 800
- Ceská republika                                    Malta
+ Cesk republika                                    Malta
 Roche s. r. o.                                     (See United Kingdom)
 Tel: +420 - 2 20382111
  Danmark                                            Nederland
@@ -668,21 +668,21 @@ Tlf: +45 - 36 39 99 99                             Tel: +31 (0) 348 438050
  Deutschland                                        Norge
 Roche Pharma AG                                    Roche Norge AS
 Tel: +49 (0) 7624 140                              Tlf: +47 - 22 78 90 00
- Eesti                                              Österreich
-Roche Eesti OÜ                                     Roche Austria GmbH
+ Eesti                                              sterreich
+Roche Eesti O                                     Roche Austria GmbH
 Tel: + 372 - 6 112 401                             Tel: +43 (0) 1 27739
  Roche (Hellas) A.E.                               Roche Polska Sp.z o.o.
 : +30 210 61 66 100                               Tel: +48 - 22 345 18 88
- España                                            Portugal
-Roche Farma S.A.                                  Roche Farmacêutica Química, Lda
+ Espaa                                            Portugal
+Roche Farma S.A.                                  Roche Farmacutica Qumica, Lda
 Tel: +34 - 91 324 81 00                           Tel: +351 - 21 425 70 00
- France                                            România
-Roche                                             Roche România S.R.L.
-Tél: +33 (0) 1 46 40 50 00                        Tel: +40 21 206 47 01
+ France                                            Romnia
+Roche                                             Roche Romnia S.R.L.
+Tl: +33 (0) 1 46 40 50 00                        Tel: +40 21 206 47 01
  Ireland                                           Slovenija
 Roche Products (Ireland) Ltd.                     Roche farmacevtska druzba d.o.o.
 Tel: +353 (0) 1 469 0700                          Tel: +386 - 1 360 26 00
- Ísland                                            Slovenská republika
+ sland                                            Slovensk republika
 Roche a/s                                         Roche Slovensko, s.r.o.
 c/o Icepharma hf                                  Tel: +421 - 2 52638201
 Tel: +354 540 8000
@@ -690,7 +690,7 @@ Tel: +354 540 8000
 Roche S.p.A.                                      Roche Oy
 Tel: +39 - 039 2471                               Puh/Tel: +358 (0) 9 525 331
  K                                                 Sverige
-..µ &  .                                          Roche AB
+.. &  .                                          Roche AB
 : +357 - 22 76 62 76                              Tel: +46 (0) 8 726 1200
  Latvija                                           United Kingdom
 Roche Latvija SIA                                 Roche Products Ltd.
@@ -698,8 +698,8 @@ Tel: +371 - 7 039831                              Tel: +44 (0) 1707 366000
  Lietuva
 UAB ""Roche Lietuva""
 Tel: +370 5 2546799
- Este prospecto fue aprobado en {Mes/año}
- La información detallada de este medicamento está disponible en la página web de la Agencia Europea
+ Este prospecto fue aprobado en {Mes/ao}
+ La informacin detallada de este medicamento est disponible en la pgina web de la Agencia Europea
 de Medicamentos (EMEA) http://www.emea.eu.int/
 "
 	Prospectos de medicamentos.
