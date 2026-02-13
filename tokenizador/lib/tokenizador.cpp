@@ -10,21 +10,34 @@
 static const unsigned char NORMALIZAR[256] = {
     // 0-31: Caracteres de control (se mantienen igual)
     0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,
+    
     // 32-64: Espacio, puntuación y números (se mantienen igual)
     ' ','!','"','#','$','%','&','\'','(',')','*','+',',','-','.','/',
     '0','1','2','3','4','5','6','7','8','9',':',';','<','=','>','?','@',
-    //65-90: MAYÚSCULAS A-Z -> aqui son minusculas
+    
+    // 65-90: MAYÚSCULAS A-Z -> minúsculas a-z
     'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z',
+    
     // 91-126: Símbolos [ \ ] ^ _ ` y minúsculas a-z (se mantienen igual)
-    '[','\\',']','^','_','`','a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z',
+    '[','\\',']','^','_','`',
+    'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z',
     '{','|','}','~',127,
-    // 128-191: Caracteres extendidos y símbolos ISO (se mantienen igual)
-    128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,
-    160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,
+    
+    // 128-191: Caracteres extendidos ISO-8859-1 (se mantienen igual)
+    128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,
+    144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,
+    160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,
+    176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,
+    
     // 192-223: MAYÚSCULAS ACENTUADAS -> minúsculas sin acento
-    'a','a','a','a','a','a',198,'c','e','e','e','e','i','i','i','i',208,'n','o','o','o','o','o',215,216,'u','u','u','u','y',222,223,
+    // À Á Â Ã Ä Å Æ Ç È É Ê Ë Ì Í Î Ï Ð Ñ Ò Ó Ô Õ Ö × Ø Ù Ú Û Ü Ý Þ ß
+    'a','a','a','a','a','a','a','c','e','e','e','e','i','i','i','i',
+    'd',241,'o','o','o','o','o',215,'o','u','u','u','u','y','t','s',
+    
     // 224-255: minúsculas acentuadas -> minúsculas sin acento
-    'a','a','a','a','a','a',230,'c','e','e','e','e','i','i','i','i',240,'n','o','o','o','o','o',247,248,'u','u','u','u','y',254,255
+    // à á â ã ä å æ ç è é ê ë ì í î ï ð ñ ò ó ô õ ö ÷ ø ù ú û ü ý þ ÿ
+    'a','a','a','a','a','a','a','c','e','e','e','e','i','i','i','i',
+    'd',241,'o','o','o','o','o',247,'o','u','u','u','u','y','t','y'
 };
 
 
@@ -33,6 +46,10 @@ Tokenizador::Tokenizador(const string& delimitadoresPalabra, const bool& kcasosE
     
     this->casosEspeciales = kcasosEspeciales;
     this->pasarAminuscSinAcentos = minuscSinAcentos;
+    heuristicaDecimales = false;
+    heuristicaEmail = false;
+    heuristicaAcronimos = false;
+    heuristicaMultipalabras = false;
     DelimitadoresPalabra(delimitadoresPalabra);
 }
 
@@ -40,6 +57,10 @@ Tokenizador::Tokenizador(const Tokenizador& otro){
     
     this->casosEspeciales = otro.casosEspeciales;
     this->pasarAminuscSinAcentos = otro.pasarAminuscSinAcentos;
+    heuristicaDecimales = false;
+    heuristicaEmail = false;
+    heuristicaAcronimos = false;
+    heuristicaMultipalabras = false;
     DelimitadoresPalabra(otro.delimiters);
 }
 
@@ -47,6 +68,10 @@ Tokenizador::Tokenizador(){
     
     this->casosEspeciales = true;
     this->pasarAminuscSinAcentos = false;
+    heuristicaDecimales = false;
+    heuristicaEmail = false;
+    heuristicaAcronimos = false;
+    heuristicaMultipalabras = false;
     DelimitadoresPalabra(",;:.-/+*\\ '\"{}[]()<>?!??&#=\t@");
 }
 
@@ -59,7 +84,10 @@ Tokenizador& Tokenizador::operator=(const Tokenizador& otro){
         this->delimiters = otro.delimiters;
         this->casosEspeciales = otro.casosEspeciales;
         this->pasarAminuscSinAcentos = otro.pasarAminuscSinAcentos;
- 
+        this->heuristicaDecimales = otro.heuristicaDecimales;
+        this->heuristicaEmail = otro.heuristicaEmail;
+        this->heuristicaAcronimos = otro.heuristicaAcronimos;
+        this->heuristicaMultipalabras = otro.heuristicaMultipalabras;
     }
     return *this;
 }
@@ -76,14 +104,14 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
     
     const size_t len = str.size();
     size_t i = 0;
-    
+
     while (i < len) {
         bool empiezaPorComa = false;
-        
+
         //equivalente al first_not_of:
         while(i < len && delim[(unsigned char)str[i]]){
             //si se pasa por un punto/coma Y ES DELIMITADOR, puede ser el caso especial numero decimal
-            if( heuristicaDecimales &&  (str[i] == '.' ||  str[i] == ',') ){
+            if( casosEspeciales && heuristicaDecimales &&  (str[i] == '.' ||  str[i] == ',') ){
                 //ademas, para que sea un numero, debe haber detras de ./, un digito
                 if(i + 1 < len && isdigit(str[i+1])){
                     empiezaPorComa = true;
@@ -97,52 +125,84 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
         size_t inicio = i;
         size_t fin = i;
         bool token_guardado = false;
-
+        
         if (casosEspeciales) {
+            int http = str.compare(i, 5, "http:");
+            int ftp = str.compare(i, 4, "ftp:");
+            int https = str.compare(i, 6, "https:");
             //URL
-            if (str.compare(i, 5, "http:") == 0 || 
-                str.compare(i, 6, "https:") == 0 || 
-                str.compare(i, 4, "ftp:") == 0) {
+            if (http == 0 || ftp == 0 || https == 0) {
                 
-                //equivalente a fin = str.find_first_of(" \t\r\n", inicio);
-                while(fin < len && str[fin] != ' ' && str[fin] != '\t' && str[fin] != '\n' && str[fin] != '\r'){
-                    fin++;
+                
+                int offset = 0;
+                
+                if(http == 0) offset =5;
+                else if(https == 0)offset = 6;
+                else if(ftp == 0)offset = 4;
+                size_t k = fin + offset;
+                bool valido = false;
+                if (k < len) {
+                    char c = str[k]; //QUE HAY DESPUES DE LOS :
+                    //Tiene que haber cualquier caracter o delimitador especial, cualquier delimitador no especial no seria url valida
+                    bool es_especial_url = (c == '_' || c == ':' || c == '/' || c == '.' || c == '?' ||
+                                            c == '&' || c == '-' || c == '=' || c == '#' || c == '@');
+                    
+                    // Es válido si es un caracter de URL, o si es una letra/número (no delimitador)
+                    if (es_especial_url || !delim[(unsigned char)c]) {
+                        valido = true;
+                    }
+                }
+                if(valido){
+                    while(k < len){
+                        if(str[k] == '_' || str[k] == ':' || str[k] == '/' || str[k] == '.' || str[k] == '?'
+                        || str[k] == '&' || str[k] == '-' || str[k] == '=' || str[k] == '#' || str[k] == '@'){
+                            k++;
+                        }else if(delim[(unsigned char) str[k]]){
+                            break;
+                        }else{
+                            k++;
+                        }
+                    }
+                    fin = k;
+                    tokens.push_back(str.substr(inicio, fin - inicio));
+                    i = fin;
+                    token_guardado = true;
                 }
                 
-                tokens.push_back(str.substr(inicio, fin - inicio));
-                i = fin;
-                token_guardado = true;
             
-                //NUMEROS DECIMALES
-            } 
-            
+            }
+
+            //NUMEROS DECIMALES
             if(!token_guardado && heuristicaDecimales && (empiezaPorComa || isdigit(str[i])) ){ 
+               
                 //EL NUMERO TERMINA SI hay ' ', cualquier separador, ./, seguido de ' ',  %$ seguido de ' '
                 bool valido = true;
                 bool existePuntoComa = false;
                 if(empiezaPorComa) existePuntoComa = true;
-                size_t fin_original = i;
+                size_t k = fin;
                 //bucle que encuentra el final del numero con las condiciones anteriores
-                while(fin < len){
+                while(k < len){
                     //cout << "procesando: " << str[fin] << endl;
-                    if(isdigit(str[fin])){
-                        fin ++; //mientras sea digito el numero sigue
-                    }else if( str[fin] == '.' || str[fin] == ',' ){
-                        if (fin + 1 < len && isdigit(str[fin+1])){
+                    if(isdigit(str[k])){
+                        k ++; //mientras sea digito el numero sigue
+                    }else if( str[k] == '.' || str[k] == ',' ){
+                        if (k + 1 < len && isdigit(str[k+1])){
                             existePuntoComa = true;
-                            fin++;
-                        }else{
+                            k++;
+                        }else if(k + 1 < len && !delim[(unsigned char) str[k+1]] && !isdigit(str[k+1])){
                             valido = false;
                             break;
+                        }else{
+                            break;
                         }
-                    }else if(str[fin] == '%' || str[fin] == '$'){
-                        if (fin + 1 < len && str[fin+1] == ' '){
+                    }else if(str[k] == '%' || str[k] == '$'){
+                        if (k + 1 < len && str[k+1] == ' '){
                             break;
                         }else{
                             valido = false;
                             break;
                         }   
-                    }else if( delim[(unsigned char)str[fin]]){
+                    }else if( delim[(unsigned char)str[k]]){
                         //entra aqui si es ' ' o cualquier delimitador, en cuyo caso acaba el numero directamente
                         break;
                     }else{
@@ -153,6 +213,7 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                 }
                 //si es SOLo ,X se añade 0 delante (inicio no se habria desplazado a la izquierda)
                 if (valido && existePuntoComa){
+                    fin = k;
                     if(empiezaPorComa){
                         string token = '0' + str.substr(inicio, fin - inicio);
                         tokens.push_back(token);
@@ -161,17 +222,16 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                     }
                     i = fin;
                     token_guardado = true;
-                }else{
-                    fin = fin_original;
-                    if(empiezaPorComa){
-                        inicio++;
-                        fin++;
-                    }
+
+                }else if(empiezaPorComa){
+                    inicio++;
+                    fin = inicio;
                 }
 
             } 
-            
+            //EMAIL
             if(!token_guardado && heuristicaEmail){
+               
                 //buscar un @ y descartar dos
                 size_t k = fin; // iterador
                 bool existeArroba = false;
@@ -188,13 +248,17 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                             k++;
                         }else{//si el @ va seguido de un delimitador, no es un email
                             valido = false;
-                   
                             break;
                         }
                     }else if(str[k] == '.' || str[k] == '-' || str[k] == '_'){
-                        if(k +1 < len && !delim[(unsigned char) str[k+1]]){
-                            k++;
+                        if(existeArroba){
+                            if(k +1 < len && !delim[(unsigned char) str[k+1]]){
+                                k++;
+                            }else{
+                                break;
+                            }
                         }else{
+                            valido = false;
                             break;
                         }
                     }else if(delim[(unsigned char) str[k]]){
@@ -204,9 +268,7 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                     }
             
                 }
-
                 if (!existeArroba) valido = false;
-
                 if(valido){
                     fin = k;
                     tokens.push_back(str.substr(inicio, fin - inicio));
@@ -214,9 +276,10 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                     token_guardado = true;
                 }
             }
+
             //ACRONIMOS
-  
             if(!token_guardado && heuristicaAcronimos){
+               
                 bool existePunto = false;
                 size_t k = fin;
                 //cout << "comprobando acrnomicos" << endl;
@@ -235,6 +298,33 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                     }
                 }
                 if(existePunto){
+                    fin = k;
+                    tokens.push_back(str.substr(inicio, fin - inicio));
+                    i = fin;
+                    token_guardado = true;
+                }
+            }
+
+            //MULTIPALABRAS
+            if(!token_guardado && heuristicaMultipalabras){
+               
+                bool existeGuion = false;
+                size_t k = fin;
+                while(k < len){
+                    if(str[k] == '-'){
+                        if(k +1 < len && !delim[(unsigned char) str[k+1]]){ 
+                            existeGuion = true;
+                            k++;
+                        }else{
+                            break;
+                        }
+                    }else if(delim[(unsigned char) str[k]]){
+                        break;
+                    }else{
+                        k++;
+                    }
+                }
+                if(existeGuion){
                     fin = k;
                     tokens.push_back(str.substr(inicio, fin - inicio));
                     i = fin;
@@ -360,13 +450,15 @@ void Tokenizador::DelimitadoresPalabra(const string& nuevoDelimiters){
             delim[c] = true;
         }
     }
-    delim[' '] = delim['\t'] = delim['\n'] = delim['\r'] = true;
-    
     if(casosEspeciales){
-        if(delim['.'] && delim[',']) this->heuristicaDecimales = true;
-        if(delim['@']) this->heuristicaEmail = true;
-        if(delim['.']) this->heuristicaAcronimos = true;
+         delim[' '] = delim['\t'] = delim['\n'] = delim['\r'] = true;
     }
+   
+    (delim['.'] && delim[','])? this->heuristicaDecimales = true: this->heuristicaDecimales = false;
+    (delim['@'])? this->heuristicaEmail = true : this->heuristicaEmail = false;
+    (delim['.'])? this->heuristicaAcronimos = true : this->heuristicaAcronimos = false;
+    (delim['-'])? this->heuristicaMultipalabras = true : this->heuristicaMultipalabras = false;
+    
 
     this->delimiters = resultado;
 }
@@ -382,6 +474,11 @@ string Tokenizador::DelimitadoresPalabra() const{
 
 void Tokenizador::CasosEspeciales (const bool& nuevoCasosEspeciales){
     this->casosEspeciales = nuevoCasosEspeciales;
+    if(casosEspeciales){
+         delim[' '] = delim['\t'] = delim['\n'] = delim['\r'] = true;
+    }else{
+        delim[' '] = delim['\t'] = delim['\n'] = delim['\r'] = false;
+    }
 } 
 
 bool Tokenizador::CasosEspeciales (){
@@ -403,7 +500,7 @@ void Tokenizador::convertirMinuscAcentos(string &cadena) const{
         cadena[i] = NORMALIZAR[(unsigned char)cadena[i]];
     }
     
-    cout << "normalizado: " << cadena << endl;
+    //cout << "normalizado: " << cadena << endl;
     return;
 }
 

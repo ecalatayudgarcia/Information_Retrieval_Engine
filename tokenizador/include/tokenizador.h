@@ -103,6 +103,7 @@ class Tokenizador {
         bool heuristicaDecimales;
         bool heuristicaEmail;
         bool heuristicaAcronimos;
+        bool heuristicaMultipalabras;
 
         void convertirMinuscAcentos(string&) const;
         
