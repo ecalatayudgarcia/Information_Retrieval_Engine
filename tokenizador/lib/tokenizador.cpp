@@ -354,7 +354,9 @@ bool Tokenizador::Tokenizar (const string& NomFichEntr, const string& NomFichSal
     
     i.open(NomFichEntr.c_str());
     f.open(NomFichSal.c_str()); 
-
+    char buf_in[65536], buf_out[65536];
+    i.rdbuf()->pubsetbuf(buf_in, 65536);
+    f.rdbuf()->pubsetbuf(buf_out, 65536);
     if(!i){ 
         cerr << "ERROR: No existe el archivo: " << NomFichEntr << endl; 
         return false; 
@@ -505,8 +507,8 @@ void Tokenizador::convertirMinuscAcentos(string &cadena) const{
     //un char normal esta en complemento a 1 va de -128 a 127.
     //el unsigned char va de 0 a 255,es necesario convertirlo
     //no se podria acceder a un array con indice negativo
-    size_t len = cadena.length();
-    for(size_t i = 0; i < len; i++){
+    //size_t len = cadena.length();
+    for(size_t i = 0; i < cadena.length(); i++){
         cadena[i] = NORMALIZAR[(unsigned char)cadena[i]];
     }
     
