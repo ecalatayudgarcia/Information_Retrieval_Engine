@@ -129,18 +129,23 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
         bool token_guardado = false;
         
         if (casosEspeciales) {
-            int http = str.compare(i, 5, "http:");
-            int ftp = str.compare(i, 4, "ftp:");
-            int https = str.compare(i, 6, "https:");
+            bool http,https,ftp = false;
+            if(i + 5 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]==':'){
+                http = true;
+            }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+4]==':'){
+                https = true;
+            }else if(i + 4 <= len && str[i]=='f' && str[i+1]=='t' && str[i+2]=='p' && str[i+3]==':'){
+                ftp = true;
+            }
+
             //URL
-            if (http == 0 || ftp == 0 || https == 0) {
-                
+            if (http || ftp || https) {
                 
                 int offset = 0;
                 
-                if(http == 0) offset =5;
-                else if(https == 0)offset = 6;
-                else if(ftp == 0)offset = 4;
+                if(http) offset =5;
+                else if(https )offset = 6;
+                else if(ftp)offset = 4;
                 size_t k = fin + offset;
                 bool valido = false;
                 if (k < len) {
