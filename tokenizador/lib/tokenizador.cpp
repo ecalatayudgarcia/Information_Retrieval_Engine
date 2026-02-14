@@ -95,13 +95,15 @@ Tokenizador& Tokenizador::operator=(const Tokenizador& otro){
 
 void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) const {
     tokens.clear();
-    string str = cadenaEntrada;
-    
-    if (pasarAminuscSinAcentos) {
-        convertirMinuscAcentos(str);
-    }
+    const string *str_ptr = &cadenaEntrada; 
+    string cadena_normalizada;
 
-    
+    if (pasarAminuscSinAcentos) {
+        cadena_normalizada = cadenaEntrada;
+        convertirMinuscAcentos(cadena_normalizada);
+        str_ptr = &cadena_normalizada;
+    }
+    const string& str = *str_ptr;
     const size_t len = str.size();
     size_t i = 0;
 
