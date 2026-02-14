@@ -505,7 +505,8 @@ void Tokenizador::convertirMinuscAcentos(string &cadena) const{
     //un char normal esta en complemento a 1 va de -128 a 127.
     //el unsigned char va de 0 a 255,es necesario convertirlo
     //no se podria acceder a un array con indice negativo
-    for(int i = 0; i < cadena.length(); i++){
+    size_t len = cadena.length();
+    for(size_t i = 0; i < len; i++){
         cadena[i] = NORMALIZAR[(unsigned char)cadena[i]];
     }
     
