@@ -513,7 +513,17 @@ void Tokenizador::convertirMinuscAcentos(string &cadena) const{
     //el unsigned char va de 0 a 255,es necesario convertirlo
     //no se podria acceder a un array con indice negativo
     //size_t len = cadena.length();
-    for(size_t i = 0; i < cadena.length(); i++){
+    size_t len = cadena.length();
+    size_t i = 0;
+    // Procesar de 4 en 4
+    for(; i + 3 < len; i += 4){
+        cadena[i] = NORMALIZAR[(unsigned char)cadena[i]];
+        cadena[i+1] = NORMALIZAR[(unsigned char)cadena[i+1]];
+        cadena[i+2] = NORMALIZAR[(unsigned char)cadena[i+2]];
+        cadena[i+3] = NORMALIZAR[(unsigned char)cadena[i+3]];
+    }
+    // Resto
+    for(; i < len; i++){
         cadena[i] = NORMALIZAR[(unsigned char)cadena[i]];
     }
     
