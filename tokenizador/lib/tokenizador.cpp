@@ -350,30 +350,26 @@ bool Tokenizador::Tokenizar (const string& NomFichEntr, const string& NomFichSal
     string cadena; 
     list<string> tokens; 
     
-    i.open(NomFichEntr.c_str()); 
+    i.open(NomFichEntr.c_str());
+    f.open(NomFichSal.c_str()); 
+
     if(!i){ 
         cerr << "ERROR: No existe el archivo: " << NomFichEntr << endl; 
         return false; 
     } 
     else{ 
-        while(!i.eof()){ 
-            cadena=""; 
-            getline(i, cadena); 
+        while(getline(i, cadena)){ 
             if(cadena.length()!=0){ 
-                Tokenizar(cadena, tokens); 
+                Tokenizar(cadena, tokens); // Tokeniza en lista temporal
+                for(string token : tokens) {   
+                    f << token << '\n'; 
+                }
             } 
         } 
-    } 
-    
+    }   
     i.close(); 
-    
-    f.open(NomFichSal.c_str()); 
-    list<string>::iterator itS; 
-    for(itS= tokens.begin();itS!= tokens.end();itS++) {   
-        f << (*itS) << endl; 
-    }
-    
     f.close(); 
+
     return true; 
 }
 
@@ -408,13 +404,25 @@ bool Tokenizador::TokenizarListaFicheros (const string& i) const{
         while(!input.eof()){
             archivo = "";
             getline(input,archivo);
+            
+            // PRIMERO: verificar si la línea no está vacía
+            if(archivo.length() == 0){
+                continue;
+            }
+            
+            // SEGUNDO: hacer stat() y verificar el resultado
             err = stat(archivo.c_str(), &dir);
-
-            if(S_ISDIR(dir.st_mode)){
+            
+            // TERCERO: solo usar dir.st_mode si stat() tuvo éxito
+            if(err != 0){
+                cerr << "ERROR: No existe el archivo: " << archivo << endl;
+                todos = false;
+            }
+            else if(S_ISDIR(dir.st_mode)){
                 cerr << "ERROR: Es un directorio: " << archivo << endl;
                 todos = false;
             }
-            else if(archivo.length() != 0){
+            else{
                 resultado = Tokenizar(archivo);
                 if(!resultado){
                     todos = false;
@@ -424,7 +432,6 @@ bool Tokenizador::TokenizarListaFicheros (const string& i) const{
     }
 
     return todos;
-
 }
 
 bool Tokenizador::TokenizarDirectorio (const string& dirAIndexar) const {
