@@ -511,30 +511,32 @@ bool Tokenizador::PasarAminuscSinAcentos (){
     return this->pasarAminuscSinAcentos;
 }
 
-void Tokenizador::convertirMinuscAcentos(string &cadena) const{
-    //un char normal esta en complemento a 1 va de -128 a 127.
-    //el unsigned char va de 0 a 255,es necesario convertirlo
-    //no se podria acceder a un array con indice negativo
-    //size_t len = cadena.length();
-    
+void Tokenizador::convertirMinuscAcentos(string &cadena) const {
+    if (cadena.empty()) return;
+
+    //evitar pasar por string::operator[]
+    //mejor usar punteros crudos
+    char* p = &cadena[0]; 
     size_t len = cadena.length();
     size_t i = 0;
-    // Procesar de 4 en 4
-    for(; i + 3 < len; i += 4){
-        cadena[i] = NORMALIZAR[(unsigned char)cadena[i]];
-        cadena[i+1] = NORMALIZAR[(unsigned char)cadena[i+1]];
-        cadena[i+2] = NORMALIZAR[(unsigned char)cadena[i+2]];
-        cadena[i+3] = NORMALIZAR[(unsigned char)cadena[i+3]];
-    }
-    // Resto
-    for(; i < len; i++){
-        cadena[i] = NORMALIZAR[(unsigned char)cadena[i]];
+
+    //ESTO AHORRA COMPARACIONES DE I < LEN
+    for(; i + 7 < len; i += 8){
+        p[i]   = NORMALIZAR[(unsigned char)p[i]];
+        p[i+1] = NORMALIZAR[(unsigned char)p[i+1]];
+        p[i+2] = NORMALIZAR[(unsigned char)p[i+2]];
+        p[i+3] = NORMALIZAR[(unsigned char)p[i+3]];
+        p[i+4] = NORMALIZAR[(unsigned char)p[i+4]];
+        p[i+5] = NORMALIZAR[(unsigned char)p[i+5]];
+        p[i+6] = NORMALIZAR[(unsigned char)p[i+6]];
+        p[i+7] = NORMALIZAR[(unsigned char)p[i+7]];
     }
     
-    //cout << "normalizado: " << cadena << endl;
-    return;
+    // RESTO
+    for(; i < len; ++i){
+        p[i] = NORMALIZAR[(unsigned char)p[i]];
+    }
 }
-
 
 
 
@@ -584,15 +586,16 @@ bool Tokenizador::TokenizarOpt (const string & i) const{
 void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& tokens, ofstream& f) const {
     tokens.clear();
     const string *str_ptr = &cadenaEntrada; 
-    string cadena_normalizada;
-
+    thread_local string cadena_normalizada; //CAMBIO QUE BAJA A LA MITAD EL TOTAL DE BYTES ALOCATED
+    //thread_local HACE QUE EL BUFFER EN EL QUE VA ESTA STRING SEA EL MISMO EN TODAS LAS LLAMADAS; COMO SE SOBREESCRIBE
+    //NO AFECTA AL FUNCIONAMIENTO
     if (pasarAminuscSinAcentos) {
         cadena_normalizada = cadenaEntrada;
         convertirMinuscAcentos(cadena_normalizada);
         str_ptr = &cadena_normalizada;
     }
-    const string& str = *str_ptr;
-    const size_t len = str.size();
+    const char* str = str_ptr->data();
+    const size_t len = str_ptr->size();
     size_t i = 0;
 
     while (i < len) {
@@ -602,7 +605,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
         if(casosEspeciales && heuristicaDecimales){
             while(i < len && delim[(unsigned char)str[i]]){
                 if(str[i] == '.' || str[i] == ','){
-                    if(i + 1 < len && (str[i+1] >= '0' && str[i+1] <= '9')){
+                    if(i + 1 < len && isdigit(str[i+1])){
                         empiezaPorComa = true;
                         break;
                     }
@@ -619,7 +622,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
         bool token_guardado = false;
         
         if (casosEspeciales) {
-            bool http,https,ftp = false;
+            bool http = false, https = false, ftp = false;
             if(i + 5 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]==':'){
                 http = true;
             }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+4]==':'){
@@ -661,7 +664,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                         }
                     }
                     fin = k;
-                    f.write(str.data() + inicio, fin - inicio);
+                    f.write(str + inicio, fin - inicio);
                     f.put('\n');
                     i = fin;
                     token_guardado = true;
@@ -671,7 +674,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
             }
 
             //NUMEROS DECIMALES
-            if(!token_guardado && heuristicaDecimales && (empiezaPorComa || (str[i+1] >= '0' && str[i+1] <= '9')) ){ 
+            if(!token_guardado && heuristicaDecimales && (empiezaPorComa || isdigit(str[i])) ){ 
                
                 //EL NUMERO TERMINA SI hay ' ', cualquier separador, ./, seguido de ' ',  %$ seguido de ' '
                 bool valido = true;
@@ -681,13 +684,13 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 //bucle que encuentra el final del numero con las condiciones anteriores
                 while(k < len){
                     //cout << "procesando: " << str[fin] << endl;
-                    if((str[i+1] >= '0' && str[i+1] <= '9')){
+                    if(isdigit(str[k])){
                         k ++; //mientras sea digito el numero sigue
                     }else if( str[k] == '.' || str[k] == ',' ){
-                        if (k + 1 < len && (str[i+1] >= '0' && str[i+1] <= '9')){
+                        if (k + 1 < len && isdigit(str[k+1])){
                             existePuntoComa = true;
                             k++;
-                        }else if(k + 1 < len && !delim[(unsigned char) str[k+1]] && !(str[i+1] >= '0' && str[i+1] <= '9')){
+                        }else if(k + 1 < len && !delim[(unsigned char) str[k+1]] && !isdigit(str[k+1])){
                             valido = false;
                             break;
                         }else{
@@ -714,10 +717,10 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                     fin = k;
                     if(empiezaPorComa){
                         f.put('0');
-                        f.write(str.data() + inicio, fin - inicio);
+                        f.write(str + inicio, fin - inicio);
                         f.put('\n');
                     }else{
-                        f.write(str.data() + inicio, fin - inicio);
+                        f.write(str + inicio, fin - inicio);
                         f.put('\n');
                     }
                     i = fin;
@@ -771,7 +774,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 if (!existeArroba) valido = false;
                 if(valido){
                     fin = k;
-                    f.write(str.data() + inicio, fin - inicio);
+                    f.write(str + inicio, fin - inicio);
                     f.put('\n');
                     i = fin;
                     token_guardado = true;
@@ -800,7 +803,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 }
                 if(existePunto){
                     fin = k;
-                    f.write(str.data() + inicio, fin - inicio);
+                    f.write(str + inicio, fin - inicio);
                     f.put('\n');
                     i = fin;
                     token_guardado = true;
@@ -828,7 +831,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 }
                 if(existeGuion){
                     fin = k;
-                    f.write(str.data() + inicio, fin - inicio);
+                    f.write(str + inicio, fin - inicio);
                     f.put('\n');
                     i = fin;
                     token_guardado = true;
@@ -841,7 +844,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 
                 fin++;
             }
-            f.write(str.data() + inicio, fin - inicio);
+            f.write(str + inicio, fin - inicio);
             f.put('\n');
             i = fin;
         }
