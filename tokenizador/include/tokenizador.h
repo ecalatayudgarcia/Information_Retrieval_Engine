@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <iostream>
 #include <list>
+#include <vector>
 
 using namespace std;
 
@@ -106,5 +107,8 @@ class Tokenizador {
         bool heuristicaMultipalabras;
 
         void convertirMinuscAcentos(string&) const;
-        
-};
+
+        bool TokenizarOpt (const string & i) const;
+        bool TokenizarOpt (const string& NomFichEntr, const string& NomFichSal) const;
+        void TokenizarOpt (const string& cadenaEntrada, vector<string>& tokens, ofstream& f) const;
+};      
