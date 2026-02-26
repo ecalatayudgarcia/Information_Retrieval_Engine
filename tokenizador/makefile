@@ -16,7 +16,7 @@ practica1: src/main.cpp $(OBJ)
 prueba:
 	$(CC) $(OPTIONS) $(DEBUG) -I$(INCLUDEDIR) src/prueba.cpp $(OBJ) -o prueba
 
-tiempo:
+tiempo: 
 	$(CC) $(OPTIONS) $(DEBUG) -I$(INCLUDEDIR) main.cpp $(OBJ) -o tiempo
 
 $(LIBDIR)/%.o : $(LIBDIR)/%.cpp $(INCLUDEDIR)/%.h

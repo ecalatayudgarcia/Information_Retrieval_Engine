@@ -110,5 +110,5 @@ class Tokenizador {
 
         bool TokenizarOpt (const string & i) const;
         bool TokenizarOpt (const string& NomFichEntr, const string& NomFichSal) const;
-        void TokenizarOpt (const string& cadenaEntrada, vector<string>& tokens, ofstream& f) const;
+        void TokenizarOpt (const string& cadenaEntrada, ofstream& f) const;
 };      

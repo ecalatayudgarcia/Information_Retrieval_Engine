@@ -549,18 +549,21 @@ ostream& operator<<(ostream& os, const Tokenizador& t){
 bool Tokenizador::TokenizarOpt (const string& NomFichEntr, const string& NomFichSal) const{ 
     ifstream i; 
     ofstream f; 
-    string cadena; 
-    vector<string> tokens; 
-    //por cada string del corpus, si no se reserva, el objeto string pide y controla memoria dinamica, si se reserva
-    //se ahorra ese tiempo
-    cadena.reserve(4096);
-
-    i.open(NomFichEntr.c_str());
-    f.open(NomFichSal.c_str()); 
     
-    char buf_in[65536], buf_out[65536];
+    thread_local string cadena; 
+    if(cadena.capacity() < 4096) cadena.reserve(4096);
+    cadena.clear(); // Vaciamos por si quedó texto de un archivo anterior
+
+    thread_local char buf_in[65536];
+    thread_local char buf_out[65536];
+
+    // ASIGNAR ARCHIVO A CADA BUFFER
     i.rdbuf()->pubsetbuf(buf_in, 65536);
     f.rdbuf()->pubsetbuf(buf_out, 65536);
+
+    i.open(NomFichEntr.c_str());
+    f.open(NomFichSal.c_str());
+
     if(!i){ 
         cerr << "ERROR: No existe el archivo: " << NomFichEntr << endl; 
         return false; 
@@ -568,7 +571,7 @@ bool Tokenizador::TokenizarOpt (const string& NomFichEntr, const string& NomFich
     else{ 
         while(getline(i, cadena)){ 
             if(cadena.length()!=0){ 
-                TokenizarOpt(cadena, tokens, f); // Tokeniza en lista temporal
+                TokenizarOpt(cadena, f); // Tokeniza en lista temporal
             } 
         } 
     }   
@@ -583,12 +586,13 @@ bool Tokenizador::TokenizarOpt (const string & i) const{
     return TokenizarOpt(i,nomsalida);
 }
 
-void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& tokens, ofstream& f) const {
-    tokens.clear();
+void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
     const string *str_ptr = &cadenaEntrada; 
     thread_local string cadena_normalizada; //CAMBIO QUE BAJA A LA MITAD EL TOTAL DE BYTES ALOCATED
     //thread_local HACE QUE EL BUFFER EN EL QUE VA ESTA STRING SEA EL MISMO EN TODAS LAS LLAMADAS; COMO SE SOBREESCRIBE
     //NO AFECTA AL FUNCIONAMIENTO
+    thread_local char buf_salida[131072];
+    size_t pos_buf = 0;
     if (pasarAminuscSinAcentos) {
         cadena_normalizada = cadenaEntrada;
         convertirMinuscAcentos(cadena_normalizada);
@@ -623,14 +627,16 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
         
         if (casosEspeciales) {
             bool http = false, https = false, ftp = false;
-            if(i + 5 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]==':'){
-                http = true;
-            }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+4]==':'){
-                https = true;
-            }else if(i + 4 <= len && str[i]=='f' && str[i+1]=='t' && str[i+2]=='p' && str[i+3]==':'){
-                ftp = true;
+            char primera_letra = str[i];
+            if (primera_letra == 'h' || primera_letra == 'f') {
+                if(i + 5 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]==':'){
+                    http = true;
+                }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+4]==':'){
+                    https = true;
+                }else if(i + 4 <= len && str[i]=='f' && str[i+1]=='t' && str[i+2]=='p' && str[i+3]==':'){
+                    ftp = true;
+                }
             }
-
             //URL
             if (http || ftp || https) {
                 
@@ -664,13 +670,20 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                         }
                     }
                     fin = k;
-                    f.write(str + inicio, fin - inicio);
-                    f.put('\n');
+                    size_t tam_token = fin - inicio;
+                    //vaciar el bufer si esta lleno
+                    if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                        f.write(buf_salida, pos_buf);
+                        pos_buf = 0;
+                    }
+                    //meter token al buffer
+                    memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+                    pos_buf += tam_token;; 
+                    buf_salida[pos_buf++] = '\n'; 
+
                     i = fin;
                     token_guardado = true;
                 }
-                
-            
             }
 
             //NUMEROS DECIMALES
@@ -716,12 +729,28 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 if (valido && existePuntoComa){
                     fin = k;
                     if(empiezaPorComa){
-                        f.put('0');
-                        f.write(str + inicio, fin - inicio);
-                        f.put('\n');
+
+                        size_t tam_token = fin - inicio;
+                        if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                            f.write(buf_salida, pos_buf); // Vaciamos al disco
+                            pos_buf = 0;                  // Reseteamos la posición
+                        }
+                        buf_salida[pos_buf++] = '0';
+                        memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+                        pos_buf += tam_token;; 
+                        buf_salida[pos_buf++] = '\n';
+
                     }else{
-                        f.write(str + inicio, fin - inicio);
-                        f.put('\n');
+                        size_t tam_token = fin - inicio;
+                        //vaciar el bufer si esta lleno
+                        if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                            f.write(buf_salida, pos_buf);
+                            pos_buf = 0;
+                        }
+                        //meter token al buffer
+                        memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+                        pos_buf += tam_token;; 
+                        buf_salida[pos_buf++] = '\n'; 
                     }
                     i = fin;
                     token_guardado = true;
@@ -774,8 +803,16 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 if (!existeArroba) valido = false;
                 if(valido){
                     fin = k;
-                    f.write(str + inicio, fin - inicio);
-                    f.put('\n');
+                    size_t tam_token = fin - inicio;
+                    //vaciar el bufer si esta lleno
+                    if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                        f.write(buf_salida, pos_buf);
+                        pos_buf = 0;
+                    }
+                    //meter token al buffer
+                    memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+                    pos_buf += tam_token;; 
+                    buf_salida[pos_buf++] = '\n';
                     i = fin;
                     token_guardado = true;
                 }
@@ -803,8 +840,16 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 }
                 if(existePunto){
                     fin = k;
-                    f.write(str + inicio, fin - inicio);
-                    f.put('\n');
+                    size_t tam_token = fin - inicio;
+                    //vaciar el bufer si esta lleno
+                    if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                        f.write(buf_salida, pos_buf);
+                        pos_buf = 0;
+                    }
+                    //meter token al buffer
+                    memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+                    pos_buf += tam_token;; 
+                    buf_salida[pos_buf++] = '\n';
                     i = fin;
                     token_guardado = true;
                 }
@@ -831,8 +876,16 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 }
                 if(existeGuion){
                     fin = k;
-                    f.write(str + inicio, fin - inicio);
-                    f.put('\n');
+                    size_t tam_token = fin - inicio;
+                    //vaciar el bufer si esta lleno
+                    if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                        f.write(buf_salida, pos_buf);
+                        pos_buf = 0;
+                    }
+                    //meter token al buffer
+                    memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+                    pos_buf += tam_token;; 
+                    buf_salida[pos_buf++] = '\n';
                     i = fin;
                     token_guardado = true;
                 }
@@ -844,9 +897,21 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, vector<string>& toke
                 
                 fin++;
             }
-            f.write(str + inicio, fin - inicio);
-            f.put('\n');
+            size_t tam_token = fin - inicio;
+            //vaciar el bufer si esta lleno
+            if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                f.write(buf_salida, pos_buf);
+                pos_buf = 0;
+            }
+            //meter token al buffer
+            memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+            pos_buf += tam_token;; 
+            buf_salida[pos_buf++] = '\n';
             i = fin;
         }
+    }
+    //VOLCAR EL BUFFER EN EL ARCHIVO
+    if (pos_buf > 0) {
+        f.write(buf_salida, pos_buf);
     }
 }
