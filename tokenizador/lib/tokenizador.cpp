@@ -134,7 +134,7 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
             bool http,https,ftp = false;
             if(i + 5 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]==':'){
                 http = true;
-            }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+4]==':'){
+            }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+5]==':'){
                 https = true;
             }else if(i + 4 <= len && str[i]=='f' && str[i+1]=='t' && str[i+2]=='p' && str[i+3]==':'){
                 ftp = true;
@@ -609,7 +609,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
         if(casosEspeciales && heuristicaDecimales){
             while(i < len && delim[(unsigned char)str[i]]){
                 if(str[i] == '.' || str[i] == ','){
-                    if(i + 1 < len && isdigit(str[i+1])){
+                    if(i + 1 < len && (str[i+1] >= '0' && str[i+1] <= '9')){ //antiguo isdigit
                         empiezaPorComa = true;
                         break;
                     }
@@ -631,7 +631,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
             if (primera_letra == 'h' || primera_letra == 'f') {
                 if(i + 5 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]==':'){
                     http = true;
-                }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+4]==':'){
+                }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+5]==':'){
                     https = true;
                 }else if(i + 4 <= len && str[i]=='f' && str[i+1]=='t' && str[i+2]=='p' && str[i+3]==':'){
                     ftp = true;
@@ -687,7 +687,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
             }
 
             //NUMEROS DECIMALES
-            if(!token_guardado && heuristicaDecimales && (empiezaPorComa || isdigit(str[i])) ){ 
+            if(!token_guardado && heuristicaDecimales && (empiezaPorComa || (str[i] >= '0' && str[i] <= '9')) ){
                
                 //EL NUMERO TERMINA SI hay ' ', cualquier separador, ./, seguido de ' ',  %$ seguido de ' '
                 bool valido = true;
@@ -697,13 +697,13 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
                 //bucle que encuentra el final del numero con las condiciones anteriores
                 while(k < len){
                     //cout << "procesando: " << str[fin] << endl;
-                    if(isdigit(str[k])){
+                    if((str[k] >= '0' && str[k] <= '9')){
                         k ++; //mientras sea digito el numero sigue
                     }else if( str[k] == '.' || str[k] == ',' ){
-                        if (k + 1 < len && isdigit(str[k+1])){
+                        if (k + 1 < len && (str[k+1] >= '0' && str[k+1] <= '9')){ //si hay ., y despues digito, el numero sigue
                             existePuntoComa = true;
                             k++;
-                        }else if(k + 1 < len && !delim[(unsigned char) str[k+1]] && !isdigit(str[k+1])){
+                        }else if(k + 1 < len && !delim[(unsigned char) str[k+1]] && !isdigit(str[k+1])){ //si hay ., y despues hay algo no delimitador ni digito no es un numero
                             valido = false;
                             break;
                         }else{
@@ -761,6 +761,40 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
                 }
 
             } 
+            //ESTE BLOQUE BUSCA UN DELIMITADOR SIGUIENTE; COMPRUEBA SI PUEDE SER EMAIL; ACRONIMO O MULTIPALABRA; PARA QUE SI NO LO ES; NO SIGA COMPROBANDO INUTILMENTE
+            //ESTO DUPLICA CODIGO DE GUARDADO NORMAL
+            if (!token_guardado) {
+                size_t scan_k = fin;
+                while(scan_k < len && !delim[(unsigned char)str[scan_k]]) {
+                    scan_k++;
+                }
+                char del = (scan_k < len) ? str[scan_k] : 0;
+                //SI NO ES UN DELIMITADOR ESPECIAL DE LOS SIGUIENTES CASOS
+                if (del != '@' && del != '.' && del != '-' && del != '_') {
+                    // es una palabra normal
+                    fin = scan_k;
+                    size_t tam_token = fin - inicio;
+                    
+                    if (tam_token > 0) {
+                        if (tam_token + 2 >= sizeof(buf_salida)) { 
+                            if (pos_buf > 0) { f.write(buf_salida, pos_buf); pos_buf = 0; }
+                            f.write(str + inicio, tam_token); f.put('\n');
+                        } else {
+                            if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                                f.write(buf_salida, pos_buf); pos_buf = 0;
+                            }
+                            memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+                            pos_buf += tam_token;
+                            buf_salida[pos_buf++] = '\n'; 
+                        }
+                        i = fin;
+                    } else {
+                        i++;
+                    }
+                    token_guardado = true; 
+                }
+            }
+
             //EMAIL
             if(!token_guardado && heuristicaEmail){
                
@@ -894,23 +928,41 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
         }
         if (!token_guardado) { //tokenizado normal, hasta que encuentre cualquier delimitador
             while (fin < len && !delim[(unsigned char)str[fin]]) {
-                
                 fin++;
             }
+            
             size_t tam_token = fin - inicio;
-            //vaciar el bufer si esta lleno
-            if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
-                f.write(buf_salida, pos_buf);
-                pos_buf = 0;
+          
+            if (tam_token > 0) {
+                if (tam_token + 2 >= sizeof(buf_salida)) { 
+                    // Caso muy raro en el que el token sea mas grande que el buffer
+                    if (pos_buf > 0) {
+                        f.write(buf_salida, pos_buf);
+                        pos_buf = 0;
+                    }
+                    f.write(str + inicio, tam_token);
+                    f.put('\n');
+                } 
+                else {
+                    // Comportamiento normal
+                    if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
+                        f.write(buf_salida, pos_buf);
+                        pos_buf = 0;
+                    }
+                    memcpy(buf_salida + pos_buf, str + inicio, tam_token);
+                    pos_buf += tam_token;
+                    buf_salida[pos_buf++] = '\n'; 
+                }
+                
+                i = fin; 
+            } 
+            else {
+                i++; // Si el tamaño es 0 (ej. atascado en un delimitador), forzamos a saltarlo
             }
-            //meter token al buffer
-            memcpy(buf_salida + pos_buf, str + inicio, tam_token);
-            pos_buf += tam_token;; 
-            buf_salida[pos_buf++] = '\n';
-            i = fin;
         }
-    }
-    //VOLCAR EL BUFFER EN EL ARCHIVO
+    } // <-- Cierre del while (i < len)
+
+    // VOLCAR EL BUFFER EN EL ARCHIVO AL FINAL DEL METODO
     if (pos_buf > 0) {
         f.write(buf_salida, pos_buf);
     }
