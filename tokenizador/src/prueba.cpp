@@ -178,7 +178,7 @@ int main() {
 
                 
         }
+        
 
-        cout << "Ha tardado " << getcputime() - aa << " segundos" << endl;
         return 0;
 }

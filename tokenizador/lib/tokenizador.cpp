@@ -582,7 +582,9 @@ bool Tokenizador::TokenizarOpt (const string& NomFichEntr, const string& NomFich
 }
 
 bool Tokenizador::TokenizarOpt (const string & i) const{
-    string nomsalida = i + ".tk";
+    thread_local string nomsalida;
+    nomsalida = i;
+    nomsalida += ".tk";
     return TokenizarOpt(i,nomsalida);
 }
 
