@@ -11,14 +11,14 @@ static const unsigned char NORMALIZAR[256] = {
     // 0-31: Caracteres de control (se mantienen igual)
     0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,
     
-    // 32-64: Espacio, puntuación y números (se mantienen igual)
+    // 32-64: Espacio, puntuaciï¿½n y nï¿½meros (se mantienen igual)
     ' ','!','"','#','$','%','&','\'','(',')','*','+',',','-','.','/',
     '0','1','2','3','4','5','6','7','8','9',':',';','<','=','>','?','@',
     
-    // 65-90: MAYÚSCULAS A-Z -> minúsculas a-z
+    // 65-90: MAYï¿½SCULAS A-Z -> minï¿½sculas a-z
     'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z',
     
-    // 91-126: Símbolos [ \ ] ^ _ ` y minúsculas a-z (se mantienen igual)
+    // 91-126: Sï¿½mbolos [ \ ] ^ _ ` y minï¿½sculas a-z (se mantienen igual)
     '[','\\',']','^','_','`',
     'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z',
     '{','|','}','~',127,
@@ -29,13 +29,13 @@ static const unsigned char NORMALIZAR[256] = {
     160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,
     176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,
     
-    // 192-223: MAYÚSCULAS ACENTUADAS -> minúsculas sin acento
-    // À Á Â Ã Ä Å Æ Ç È É Ê Ë Ì Í Î Ï Ð Ñ Ò Ó Ô Õ Ö × Ø Ù Ú Û Ü Ý Þ ß
+    // 192-223: MAYï¿½SCULAS ACENTUADAS -> minï¿½sculas sin acento
+    // ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½
     'a','a','a','a','a','a','a','c','e','e','e','e','i','i','i','i',
     'd',241,'o','o','o','o','o',215,'o','u','u','u','u','y','t','s',
     
-    // 224-255: minúsculas acentuadas -> minúsculas sin acento
-    // à á â ã ä å æ ç è é ê ë ì í î ï ð ñ ò ó ô õ ö ÷ ø ù ú û ü ý þ ÿ
+    // 224-255: minï¿½sculas acentuadas -> minï¿½sculas sin acento
+    // ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½ ï¿½
     'a','a','a','a','a','a','a','c','e','e','e','e','i','i','i','i',
     'd',241,'o','o','o','o','o',247,'o','u','u','u','u','y','t','y'
 };
@@ -131,7 +131,7 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
         bool token_guardado = false;
         
         if (casosEspeciales) {
-            bool http,https,ftp = false;
+            bool http = false,https = false,ftp = false;
             if(i + 5 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]==':'){
                 http = true;
             }else if(i + 6 <= len && str[i]=='h' && str[i+1]=='t' && str[i+2]=='t' && str[i+3]=='p' && str[i+4]=='s' && str[i+5]==':'){
@@ -156,7 +156,7 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                     bool es_especial_url = (c == '_' || c == ':' || c == '/' || c == '.' || c == '?' ||
                                             c == '&' || c == '-' || c == '=' || c == '#' || c == '@');
                     
-                    // Es válido si es un caracter de URL, o si es una letra/número (no delimitador)
+                    // Es vï¿½lido si es un caracter de URL, o si es una letra/nï¿½mero (no delimitador)
                     if (es_especial_url || !delim[(unsigned char)c]) {
                         valido = true;
                     }
@@ -220,7 +220,7 @@ void Tokenizador::Tokenizar(const string& cadenaEntrada, list<string>& tokens) c
                         break;
                     }
                 }
-                //si es SOLo ,X se añade 0 delante (inicio no se habria desplazado a la izquierda)
+                //si es SOLo ,X se aï¿½ade 0 delante (inicio no se habria desplazado a la izquierda)
                 if (valido && existePuntoComa){
                     fin = k;
                     if(empiezaPorComa){
@@ -417,7 +417,7 @@ bool Tokenizador::TokenizarListaFicheros (const string& i) const{
             archivo = "";
             getline(input,archivo);
             
-            // PRIMERO: verificar si la línea no está vacía
+            // PRIMERO: verificar si la lï¿½nea no estï¿½ vacï¿½a
             if(archivo.length() == 0){
                 continue;
             }
@@ -425,7 +425,7 @@ bool Tokenizador::TokenizarListaFicheros (const string& i) const{
             // SEGUNDO: hacer stat() y verificar el resultado
             err = stat(archivo.c_str(), &dir);
             
-            // TERCERO: solo usar dir.st_mode si stat() tuvo éxito
+            // TERCERO: solo usar dir.st_mode si stat() tuvo ï¿½xito
             if(err != 0){
                 cerr << "ERROR: No existe el archivo: " << archivo << endl;
                 todos = false;
@@ -552,7 +552,7 @@ bool Tokenizador::TokenizarOpt (const string& NomFichEntr, const string& NomFich
     
     thread_local string cadena; 
     if(cadena.capacity() < 4096) cadena.reserve(4096);
-    cadena.clear(); // Vaciamos por si quedó texto de un archivo anterior
+    cadena.clear(); // Vaciamos por si quedï¿½ texto de un archivo anterior
 
     thread_local char buf_in[65536];
     thread_local char buf_out[65536];
@@ -655,7 +655,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
                     bool es_especial_url = (c == '_' || c == ':' || c == '/' || c == '.' || c == '?' ||
                                             c == '&' || c == '-' || c == '=' || c == '#' || c == '@');
                     
-                    // Es válido si es un caracter de URL, o si es una letra/número (no delimitador)
+                    // Es vï¿½lido si es un caracter de URL, o si es una letra/nï¿½mero (no delimitador)
                     if (es_especial_url || !delim[(unsigned char)c]) {
                         valido = true;
                     }
@@ -727,7 +727,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
                         break;
                     }
                 }
-                //si es SOLo ,X se añade 0 delante (inicio no se habria desplazado a la izquierda)
+                //si es SOLo ,X se aï¿½ade 0 delante (inicio no se habria desplazado a la izquierda)
                 if (valido && existePuntoComa){
                     fin = k;
                     if(empiezaPorComa){
@@ -735,7 +735,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
                         size_t tam_token = fin - inicio;
                         if (pos_buf + tam_token + 2 >= sizeof(buf_salida)) {
                             f.write(buf_salida, pos_buf); // Vaciamos al disco
-                            pos_buf = 0;                  // Reseteamos la posición
+                            pos_buf = 0;                  // Reseteamos la posiciï¿½n
                         }
                         buf_salida[pos_buf++] = '0';
                         memcpy(buf_salida + pos_buf, str + inicio, tam_token);
@@ -959,7 +959,7 @@ void Tokenizador::TokenizarOpt(const string& cadenaEntrada, ofstream& f) const {
                 i = fin; 
             } 
             else {
-                i++; // Si el tamaño es 0 (ej. atascado en un delimitador), forzamos a saltarlo
+                i++; // Si el tamaï¿½o es 0 (ej. atascado en un delimitador), forzamos a saltarlo
             }
         }
     } // <-- Cierre del while (i < len)
