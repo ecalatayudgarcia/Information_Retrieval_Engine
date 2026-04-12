@@ -122,7 +122,18 @@ void InformacionTermino::indexarEnDoc(const int id, InfTermDoc& inf){
 }
 
 InfTermDoc& InformacionTermino::obtenerInfTermDoc(const int id){
-    return this->l_docs[id];
+    //el mismo termino es probable que cuando devuelve un termino la proxima vez que lo devuelva sea en el mismo doc
+    //esto ahorra bastantes busquedas en el unordered_map
+    if (id == cache_idDoc && cache_infTermDoc != nullptr) {
+        return *cache_infTermDoc;
+    }
+    
+    //si es un nuevo documento se busca entonces en el map
+    InfTermDoc& ref = this->l_docs[id];
+    this->cache_idDoc = id;
+    this->cache_infTermDoc = &ref;
+    
+    return ref;
 }
 
 InformacionTermino& InformacionTermino::operator= (const InformacionTermino & otro){

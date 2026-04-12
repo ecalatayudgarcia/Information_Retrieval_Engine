@@ -54,7 +54,10 @@ public:
 private:
     int ftc;	// Frecuencia total del término en la colección
     unordered_map<int, InfTermDoc> l_docs; 
-    // Tabla Hash que se accederá por el id del documento, devolviendo un objeto de la clase InfTermDoc que contiene toda la información de aparición del término en el documento
+    // Tabla Hash que se accederá por el id del documento, devolviendo un objeto de la clase InfTermDoc que contiene toda la 
+    //información de aparición del término en el documento
+    int cache_idDoc = -1;
+    InfTermDoc* cache_infTermDoc = nullptr;
 };
 
 /*

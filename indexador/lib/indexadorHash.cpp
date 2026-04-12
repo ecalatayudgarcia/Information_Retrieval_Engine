@@ -171,6 +171,7 @@ bool IndexadorHash::IndexarDoc(const string& doc){
         docActual.setModTime(fechaModDoc);
         this->informacionColeccionDocs.incTamBytes(tamBytesDoc);
         
+        
         while(getline(i, token)){ 
             if(token.length() != 0){ 
                 
@@ -821,6 +822,8 @@ bool IndexadorHash::ListarDocs(const string& nomDoc) const{
 
 /*
 sudo perf record -g -- ./tiempo
-
 sudo perf report --stdio -g > reporte_rendimiento.txt
+
+valgrind --tool=massif ./tiempo
+ms_print massif.out.XXXX > reporte_memoria.txt
 */
