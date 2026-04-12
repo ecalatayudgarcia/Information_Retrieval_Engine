@@ -13,7 +13,7 @@ IndexadorHash::IndexadorHash(const string& fichStopWords, const string& delimita
     {
     cargarStopWords(ficheroStopWords);
 
-    this->indice.reserve(100000);
+    this->indice.reserve(40000);
 }
 
 IndexadorHash::IndexadorHash(const string& directorioIndexacion){
@@ -340,7 +340,6 @@ bool IndexadorHash::GuardarIndexacion() const {
     }
     fTerms.close();
 
-    //TO-DO pregunta
     string rutaPreg = dir + "/pregunta.txt";
     ofstream fPreg(rutaPreg);
     if (!fPreg) { return false; }

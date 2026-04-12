@@ -18,6 +18,7 @@ void InfTermDoc::incFt(){
     this->ft++;
 }
 void InfTermDoc::insertPos(const int pos){
+    if (posTerm.empty()) posTerm.reserve(4);  
     this->posTerm.push_back(pos);
 }
 
