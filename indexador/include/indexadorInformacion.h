@@ -20,12 +20,12 @@ public:
     void incFt();
     void insertPos(const int pos);
     int getFt() const;
-    list<int> getPosTerm() const;
+    vector<int> getPosTerm() const;
     void setFt(int ft);
     // Añadir cuantos métodos se consideren necesarios para manejar la parte privada de la clase
 private:
     int ft;	// Frecuencia del término en el documento
-    list<int> posTerm;	
+    vector<int> posTerm;	
     // Solo se almacenará esta información si el campo privado del indexador almacenarPosTerm == true
     // Lista de números de palabra en los que aparece el término en el documento. Los números de palabra comenzarán desde cero (la primera palabra del documento). 
     // Se numerarán las palabras de parada. Estará ordenada de menor a mayor posición. 

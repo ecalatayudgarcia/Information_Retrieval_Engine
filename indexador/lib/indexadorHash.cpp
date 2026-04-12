@@ -12,6 +12,7 @@ IndexadorHash::IndexadorHash(const string& fichStopWords, const string& delimita
       almacenarPosTerm(almPosTerm)
     {
     cargarStopWords(ficheroStopWords);
+
     this->indice.reserve(100000);
 }
 

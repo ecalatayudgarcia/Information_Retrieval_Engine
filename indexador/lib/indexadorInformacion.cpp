@@ -28,7 +28,7 @@ void InfTermDoc::setFt(int ft){
     this->ft = ft;
 }
 
-list<int> InfTermDoc::getPosTerm() const{
+vector<int> InfTermDoc::getPosTerm() const{
     return this->posTerm;
 }
 
@@ -56,10 +56,13 @@ ostream& operator<<(ostream& s, const InfTermDoc& p) {
 InformacionTermino::InformacionTermino(const InformacionTermino& otro){
     this->ftc = otro.ftc;
     this->l_docs = otro.l_docs;
+
 }
 
 InformacionTermino::InformacionTermino (){
     this->ftc = 0;
+    
+    this->l_docs.max_load_factor(0.25f);
 }		// Inicializa ftc = 0
 
 InformacionTermino::~InformacionTermino (){
@@ -69,6 +72,10 @@ InformacionTermino::~InformacionTermino (){
 
 void InformacionTermino::incFtc(){
     this->ftc++;
+    //reservar el termino (que va a aparecer en mas documentos) cuando empieza a ser frecuente
+    if (this->ftc == 5) {
+        this->l_docs.reserve(8);
+    }
 }
 
 void InformacionTermino::guardarEnFichero(ofstream& f, bool almacenarPosTerm) const{
@@ -82,7 +89,7 @@ void InformacionTermino::guardarEnFichero(ofstream& f, bool almacenarPosTerm) co
         f << idDoc << " " << infoEnDoc.getFt() << " ";
         
         if (almacenarPosTerm) {
-            const list<int>& posiciones = infoEnDoc.getPosTerm();
+            const vector<int>& posiciones = infoEnDoc.getPosTerm();
             f << posiciones.size() << " "; 
             for (int pos : posiciones) {
                 f << pos << " ";
