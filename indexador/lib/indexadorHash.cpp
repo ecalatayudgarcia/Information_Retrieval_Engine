@@ -67,9 +67,24 @@ bool IndexadorHash::Indexar(const string& ficheroDocumentos){
     // (ha de coincidir el nombre del documento y el directorio en que se encuentre), se devolverá true, mostrando el mensaje de excepción correspondiente, 
     // y se re-indexarán (borrar el documento previamente indexado e indexar el nuevo) en caso que la fecha de modificación del documento sea más reciente 
     // que la almacenada previamente (class "InfDoc" campo "fechaModificacion"). Los casos de reindexación mantendrán el mismo idDoc.
+    
+    ifstream inputLimpieza(ficheroDocumentos.c_str());
+    string archivoBorrar;
+    if (inputLimpieza) {
+        while (getline(inputLimpieza, archivoBorrar)) {
+            if (archivoBorrar.length() > 0) {
+                string archivoTK = archivoBorrar + ".tk";
+                remove(archivoTK.c_str()); 
+            }
+        }
+        inputLimpieza.close();
+    }
+
+    this->tok.TokenizarListaFicheros(ficheroDocumentos);
+    
     ifstream input;
     input.open(ficheroDocumentos.c_str());
-    string archivo;
+    thread_local string archivo;
     struct stat dir;
     int err=stat(ficheroDocumentos.c_str(), &dir);
     bool todos = true;
@@ -113,8 +128,7 @@ bool IndexadorHash::Indexar(const string& ficheroDocumentos){
 
 bool IndexadorHash::IndexarDoc(const string& doc){
     ifstream i; 
-    string linea; 
-    list<string> tokens; 
+    thread_local string token; 
     InfDoc infDoc;
     
     stemmerPorter st;
@@ -131,7 +145,9 @@ bool IndexadorHash::IndexarDoc(const string& doc){
         return false;
     }
 
-    i.open(doc.c_str());
+    string docTK = doc + ".tk";
+    i.open(docTK.c_str());
+
     char buf_in[65536], buf_out[65536];
     i.rdbuf()->pubsetbuf(buf_in, 65536);
 
@@ -153,51 +169,45 @@ bool IndexadorHash::IndexarDoc(const string& doc){
         this->indiceDocs[doc].setModTime(fechaModDoc);
         this->informacionColeccionDocs.incTamBytes(tamBytesDoc);
         
-        while(getline(i, linea)){ 
-            if(linea.length()!=0){ 
-                this->tok.Tokenizar(linea,tokens);
-                for(string& token : tokens){
-                    //para cada token de la linea aumentar el total de palabras de este documento y de todos
-                    this->informacionColeccionDocs.incNumTotalPal();
-                    this->indiceDocs[doc].incNumPal();
-                    
-                    if(this->tipoStemmer > 0){ //pasar por el stemer
-                        st.stemmer(token,this->tipoStemmer);
-                    }
-
-                    if(this->stopWordsFiltradas.count(token)){
-                        posicion++; //si es stopword, hasta aqui
-                        continue;
-                    }
-
-                    this->informacionColeccionDocs.incNumTotalPalSinParada();
-                    this->indiceDocs[doc].incNumPalSinParada();
-                    
-                    if(this->indice.count(token) == 0){
-                        this->informacionColeccionDocs.incNumTotalPalDiferentes();
-                    }
-
-                    InformacionTermino& infoTerm = this->indice[token];
-                    infoTerm.incFtc();
-
-                    InfTermDoc& infoEnDoc = infoTerm.obtenerInfTermDoc(idDoc);
-
-                    if(infoEnDoc.getFt() == 0){
-                        this->indiceDocs[doc].incNumPalDiferentes();
-                    }
-
-                    infoEnDoc.incFt();
-                    if(this->almacenarPosTerm){
-                        infoEnDoc.insertPos(posicion);
-                    }
-
-                    posicion++;
+        while(getline(i, token)){ 
+            if(token.length() != 0){ 
+                
+                this->informacionColeccionDocs.incNumTotalPal();
+                this->indiceDocs[doc].incNumPal();
+                
+                if(this->tipoStemmer > 0){ 
+                    st.stemmer(token, this->tipoStemmer);
                 }
+
+                if(this->stopWordsFiltradas.count(token)){
+                    posicion++; 
+                    continue;
+                }
+
+                this->informacionColeccionDocs.incNumTotalPalSinParada();
+                this->indiceDocs[doc].incNumPalSinParada();
+                
+                if(this->indice.count(token) == 0){
+                    this->informacionColeccionDocs.incNumTotalPalDiferentes();
+                }
+
+                InformacionTermino& infoTerm = this->indice[token];
+                infoTerm.incFtc();
+
+                InfTermDoc& infoEnDoc = infoTerm.obtenerInfTermDoc(idDoc);
+
+                if(infoEnDoc.getFt() == 0){
+                    this->indiceDocs[doc].incNumPalDiferentes();
+                }
+
+                infoEnDoc.incFt();
+                if(this->almacenarPosTerm){
+                    infoEnDoc.insertPos(posicion);
+                }
+
+                posicion++;
             } 
         }
-
-
-
     }
       
     i.close();
@@ -205,7 +215,6 @@ bool IndexadorHash::IndexarDoc(const string& doc){
     return true; 
 }
 
-//TO-DO
 bool IndexadorHash::IndexarDirectorio(const string& dirAIndexar){
     struct stat dir;
     // Compruebo la existencia del directorio

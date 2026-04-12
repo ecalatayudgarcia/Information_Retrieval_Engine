@@ -4,7 +4,7 @@
 #include <ostream>
 #include <unordered_map>
 #include <ctime>
-
+#include <vector>
 using namespace std;
 
 /*
@@ -146,7 +146,7 @@ public:
     // Añadir cuantos métodos se consideren necesarios para manejar la parte privada de la clase
 private:
     int ft;	// Frecuencia total del término en la pregunta
-    list<int> posTerm;	
+    vector<int> posTerm;	
     // Solo se almacenará esta información si el campo privado del indexador almacenarPosTerm == true
     // Lista de números de palabra en los que aparece el término en la pregunta. Los números de palabra comenzarán desde cero (la primera palabra de la pregunta). Se numerarán las palabras de parada. Estará ordenada de menor a mayor posición.
 };

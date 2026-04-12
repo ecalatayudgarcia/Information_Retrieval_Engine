@@ -74,7 +74,7 @@ void InformacionTermino::incFtc(){
 void InformacionTermino::guardarEnFichero(ofstream& f, bool almacenarPosTerm) const{
     //frecuencia global y en cuantos documentos aparece el termino
     f << this->ftc << " " << this->l_docs.size() << " ";
-    
+    //termino ftc ndocs idDocn ftDocn nPos posi posn 
     for (const auto& entrada : this->l_docs) {
         int idDoc = entrada.first;
         const InfTermDoc& infoEnDoc = entrada.second;
