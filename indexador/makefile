@@ -18,6 +18,9 @@ servidor: tad.cpp $(OBJ)
 test: test.cpp $(OBJ)
 	$(CC) $(OPTIONS) $(DEBUG) -I$(INCLUDEDIR) test.cpp $(OBJ) -o test
 
+tiempo: tiempo.cpp $(OBJ)
+	$(CC) $(OPTIONS) $(DEBUG) -I$(INCLUDEDIR) tiempo.cpp $(OBJ) -o tiempo
+
 $(LIBDIR)/%.o : $(LIBDIR)/%.cpp $(INCLUDEDIR)/%.h
 	$(CC) $(OPTIONS) $(DEBUG) -c -I$(INCLUDEDIR) -o $@ $<
 

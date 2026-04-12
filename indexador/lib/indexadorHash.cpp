@@ -14,9 +14,8 @@ IndexadorHash::IndexadorHash(const string& fichStopWords, const string& delimita
     cargarStopWords(ficheroStopWords);
 }
 
-//TO-DO
 IndexadorHash::IndexadorHash(const string& directorioIndexacion){
-    //TODO
+    RecuperarIndexacion(directorioIndexacion);
 }
 
 IndexadorHash::IndexadorHash(const IndexadorHash& otro){
@@ -58,7 +57,7 @@ IndexadorHash& IndexadorHash::operator= (const IndexadorHash& otro){
     return *this;
 }
 
-//TO-DO
+
 bool IndexadorHash::Indexar(const string& ficheroDocumentos){
     // Devuelve true si consigue crear el índice para la colección de documentos detallada en ficheroDocumentos, el cual contendrá un nombre de 
     // documento por línea. Los añadirá a los ya existentes anteriormente en el índice.
@@ -118,10 +117,20 @@ bool IndexadorHash::IndexarDoc(const string& doc){
     list<string> tokens; 
     InfDoc infDoc;
     
-    
     stemmerPorter st;
     int posicion = 0;
     
+    struct stat metadatos;
+    int tamBytesDoc = 0;
+    time_t fechaModDoc = 0;
+    if(stat(doc.c_str(), &metadatos) == 0){
+        tamBytesDoc = metadatos.st_size;
+        fechaModDoc = metadatos.st_mtime;
+    }else{
+        cerr << "ERROR: No se pudieron leer los metadatos de: " << doc << endl;
+        return false;
+    }
+
     i.open(doc.c_str());
     char buf_in[65536], buf_out[65536];
     i.rdbuf()->pubsetbuf(buf_in, 65536);
@@ -140,7 +149,10 @@ bool IndexadorHash::IndexarDoc(const string& doc){
             this->indiceDocs[doc] = infDoc;
         }
         int idDoc = this->indiceDocs[doc].getId();
-
+        this->indiceDocs[doc].setTamBytes(tamBytesDoc);
+        this->indiceDocs[doc].setModTime(fechaModDoc);
+        this->informacionColeccionDocs.incTamBytes(tamBytesDoc);
+        
         while(getline(i, linea)){ 
             if(linea.length()!=0){ 
                 this->tok.Tokenizar(linea,tokens);
@@ -153,7 +165,7 @@ bool IndexadorHash::IndexarDoc(const string& doc){
                         st.stemmer(token,this->tipoStemmer);
                     }
 
-                    if(this->stopWords.count(token)){
+                    if(this->stopWordsFiltradas.count(token)){
                         posicion++; //si es stopword, hasta aqui
                         continue;
                     }
@@ -184,6 +196,8 @@ bool IndexadorHash::IndexarDoc(const string& doc){
             } 
         }
 
+
+
     }
       
     i.close();
@@ -192,13 +206,235 @@ bool IndexadorHash::IndexarDoc(const string& doc){
 }
 
 //TO-DO
-bool IndexadorHash::IndexarDirectorio(const string& dirAIndexar){return true;}
+bool IndexadorHash::IndexarDirectorio(const string& dirAIndexar){
+    struct stat dir;
+    // Compruebo la existencia del directorio
+    int err=stat(dirAIndexar.c_str(), &dir);
+    if(err==-1 || !S_ISDIR(dir.st_mode)){
+        return false;
+    }else {
+        // Hago una lista en un fichero con find>fich
+        string cmd="find "+dirAIndexar+" -type f -follow |sort > .lista_fich";
+        system(cmd.c_str());
+        return Indexar(".lista_fich");
+    }
+    
+    return true;
+}
 
-//TO-DO
-bool IndexadorHash::GuardarIndexacion() const{return true;}
+bool IndexadorHash::GuardarIndexacion() const {
+    
+    string dir = this->directorioIndice;
+    
+    if (dir.empty()) {
+        dir = ".";
+    }
 
-//TO-DO
-bool IndexadorHash::RecuperarIndexacion (const string& directorioIndexacion){return true;}
+    struct stat st;
+    if (stat(dir.c_str(), &st) == -1) { //si no existe el directorio, crearlo
+        if (mkdir(dir.c_str(), 0777) == -1) {
+            cerr << "ERROR: No se pudo crear el directorio de indexacion: " << dir << endl;
+            return false;
+        }
+    } else if (!S_ISDIR(st.st_mode)) { //si no es un directorio, error
+        cerr << "ERROR: El nombre " << dir << " existe pero no es un directorio." << endl;
+        return false;
+    }
+
+    string rutaConfig = dir + "/config.txt"; //archivo config, parametros generales del indexador
+    ofstream fConf(rutaConfig);
+    if (!fConf) { return false; } 
+    //cada atributo de la clase por linea
+    fConf << this->ficheroStopWords << '\n';
+    fConf << this->tok.DelimitadoresPalabra() << '\n';
+    fConf << this->tok.CasosEspeciales() << '\n';
+    fConf << this->tok.PasarAminuscSinAcentos() << '\n';
+    fConf << this->tipoStemmer << '\n';
+    fConf << this->almacenarPosTerm << '\n';
+    //la informacion de documentos en una unica linea
+    fConf << this->informacionColeccionDocs.getNumDocs() << " "
+          << this->informacionColeccionDocs.getNumTotalPal() << " "
+          << this->informacionColeccionDocs.getNumTotalPalSinParada() << " "
+          << this->informacionColeccionDocs.getNumTotalPalDiferentes() << " "
+          << this->informacionColeccionDocs.getTamBytes() << '\n';
+          
+    fConf.close();
+
+
+    string rutaDocs = dir + "/documentos.txt"; //documentos indexados
+    ofstream fDocs(rutaDocs);
+    if (!fDocs) { return false; }
+
+    fDocs << this->indiceDocs.size() << '\n'; 
+
+    for (const auto& entrada : this->indiceDocs) {
+        const string& nomDoc = entrada.first;
+        const InfDoc& info = entrada.second;
+        //en una linea todo el map<nomDoc, InfDoc> separados por espacios
+        fDocs << nomDoc << " " 
+              << info.getId() << " " 
+              << info.getNumPal() << " " 
+              << info.getNumPalSinParada() << " "
+              << info.getNumPalDiferentes() << " " 
+              << info.getTamBytes() << " "
+              << info.getFechaModificacion() << '\n';
+    }
+    fDocs.close();
+
+    string rutaTerms = dir + "/terminos.txt";
+    ofstream fTerms(rutaTerms);
+    if (!fTerms) { return false; }
+
+    fTerms << this->indice.size() << '\n';
+
+    for (const auto& entrada : this->indice) {
+        const string& termino = entrada.first;
+        fTerms << termino << " ";
+        entrada.second.guardarEnFichero(fTerms, this->almacenarPosTerm); 
+    }
+    fTerms.close();
+
+    //TO-DO pregunta
+    string rutaPreg = dir + "/pregunta.txt";
+    ofstream fPreg(rutaPreg);
+    if (!fPreg) { return false; }
+
+    if (this->pregunta.empty()) {
+        fPreg << "0\n"; //Si no hay pregunta se guarda un 0
+    } else {
+        fPreg << "1\n"; 
+        fPreg << this->pregunta << '\n'; // pregunta original en una linea
+
+        //siguiente linea estadisticas de la pregunta (3) separadas por espacios
+        fPreg << this->infPregunta.getNumTotalPal() << " "
+              << this->infPregunta.getNumTotalPalSinParada() << " "
+              << this->infPregunta.getNumTotalPalDiferentes() << '\n';
+
+        //unordered map de la pregunta
+        fPreg << this->indicePregunta.size() << '\n';
+
+        // Recorremos el mapa y le pedimos a cada clase que se guarde
+        for (const auto& entrada : this->indicePregunta) {
+            fPreg << entrada.first << " ";
+            // Le pedimos a InformacionTerminoPregunta que se escriba a sí misma
+            entrada.second.guardarEnFichero(fPreg, this->almacenarPosTerm); 
+        }
+    }
+    fPreg.close();
+
+    return true;
+}
+
+
+bool IndexadorHash::RecuperarIndexacion (const string& directorioIndexacion){
+    string dir = directorioIndexacion;
+    if (dir.empty()) {
+        dir = ".";
+    }
+
+    //VACIAR LA MEMORIA ACTUAL
+    this->indice.clear();
+    this->indiceDocs.clear();
+    this->VaciarIndicePreg();
+    this->stopWords.clear();
+    this->stopWordsFiltradas.clear();
+
+    ifstream fConf(dir + "/config.txt");
+    if (!fConf) { return false; } 
+
+    // Leer strings con espacios (Usamos getline)
+    getline(fConf, this->ficheroStopWords);
+    
+    string delimitadores;
+    getline(fConf, delimitadores);
+    bool casosEspeciales, minuscSinAcentos;
+    fConf >> casosEspeciales >> minuscSinAcentos >> this->tipoStemmer >> this->almacenarPosTerm;
+
+    this->tok.DelimitadoresPalabra(delimitadores);
+    this->tok.CasosEspeciales(casosEspeciales);
+    this->tok.PasarAminuscSinAcentos(minuscSinAcentos);
+    
+    this->cargarStopWords(this->ficheroStopWords);
+    this->directorioIndice = dir;
+
+    int nDocs, nPal, nPalSinStop, nPalDif, tBytes;
+    fConf >> nDocs >> nPal >> nPalSinStop >> nPalDif >> tBytes;
+    this->informacionColeccionDocs.setValores(nDocs, nPal, nPalSinStop, nPalDif, tBytes);
+    
+    fConf.close();
+
+    ifstream fDocs(dir + "/documentos.txt");
+    if (!fDocs) { return false; }
+
+    int numDocsEnFichero;
+    fDocs >> numDocsEnFichero;
+
+    for (int i = 0; i < numDocsEnFichero; i++) {
+        string nomDoc;
+        int id, npal, npalsin, npaldif, bytes;
+        time_t fecha;
+
+        fDocs >> nomDoc >> id >> npal >> npalsin >> npaldif >> bytes >> fecha;
+        
+        InfDoc docInfo;
+        docInfo.setId(id);
+        docInfo.setTamBytes(bytes);
+        docInfo.setModTime(fecha);
+        docInfo.setEstadisticas(npal, npalsin, npaldif); 
+        
+        this->indiceDocs[nomDoc] = docInfo;
+    }
+    fDocs.close();
+
+
+    ifstream fTerms(dir + "/terminos.txt");
+    if (!fTerms) { return false; }
+
+    int numTerminos;
+    fTerms >> numTerminos;
+
+    for (int i = 0; i < numTerminos; i++) {
+        string termino;
+        fTerms >> termino;
+        
+        InformacionTermino infoTerm;
+        infoTerm.recuperarDeFichero(fTerms, this->almacenarPosTerm);
+        this->indice[termino] = infoTerm;
+    }
+    fTerms.close();
+
+
+    ifstream fPreg(dir + "/pregunta.txt");
+    if (fPreg) { 
+        int hayPregunta;
+        fPreg >> hayPregunta;
+        
+        if (hayPregunta == 1) {
+            string basura; getline(fPreg, basura); 
+            
+            getline(fPreg, this->pregunta);
+            
+            int pTotales, pSinParada, pDif;
+            fPreg >> pTotales >> pSinParada >> pDif;
+            this->infPregunta.setValores(pTotales, pSinParada, pDif);
+            
+            int tamPregunta;
+            fPreg >> tamPregunta;
+            for (int i = 0; i < tamPregunta; i++) {
+                string termPreg;
+                fPreg >> termPreg;
+                
+                InformacionTerminoPregunta infoTPreg;
+                infoTPreg.recuperarDeFichero(fPreg, this->almacenarPosTerm);
+                this->indicePregunta[termPreg] = infoTPreg;
+            }
+        }
+        fPreg.close();
+    }
+
+    return true;
+    
+}
 
 bool IndexadorHash::IndexarPregunta(const string& preg){
     if(preg.empty()){return false;}
@@ -231,7 +467,7 @@ bool IndexadorHash::IndexarPregunta(const string& preg){
             stemmer.stemmer(token,this->tipoStemmer);
         }
 
-        if(this->stopWords.count(token) > 0){ //es palabra de parada
+        if(this->stopWordsFiltradas.count(token) > 0){ //es palabra de parada
             posicion++;
             continue;
         }
@@ -273,10 +509,13 @@ bool IndexadorHash::cargarStopWords(const string& fichero){
     while(getline(archivo,palabra)){
         this->tok.Tokenizar(palabra,tokens);
         string& tok = tokens.front();
+        this->stopWords.insert(tok);
         if(this->tipoStemmer > 0){
             stemmer.stemmer(tok,this->tipoStemmer);
+            this->stopWordsFiltradas.insert(tok);
+        }else{
+            this->stopWordsFiltradas.insert(tok);
         }
-        this->stopWords.insert(tok);
     }
     archivo.close();
     return true;
@@ -325,18 +564,126 @@ bool IndexadorHash::DevuelvePregunta(InformacionPregunta& inf) const{
     return true;
 }
 
+bool IndexadorHash::Devuelve(const string& word, InformacionTermino& inf) const{
+    // Devuelve true si word (aplicándole el tratamiento de stemming y mayúsculas correspondiente) está indexado, devolviendo su información almacenada "inf". 
+    //En caso que no esté, devolvería "inf" vacío
+    list<string> tokens;
+    string wordTratada = word;
+    if(this->tok.PasarAminuscSinAcentos()){
+        this->tok.Tokenizar(word,tokens);
+        wordTratada = tokens.front();
+    }
+    if(this->tipoStemmer > 0){
+        stemmerPorter st;
+        st.stemmer(wordTratada,this->tipoStemmer);
+    }
+    auto it = this->indice.find(wordTratada);
+    if(it == this->indice.end()){
+        inf = InformacionTermino();
+        return false;
+    }
+    inf = it->second;
+    return true;
+} 
 
-//TO-DO
-bool IndexadorHash::Devuelve(const string& word, InformacionTermino& inf) const{return true;} 
+bool IndexadorHash::Devuelve(const string& word, const string& nomDoc, InfTermDoc& InfDoc) const{
+    // Devuelve true si word (aplicándole el tratamiento de stemming y mayúsculas correspondiente) está indexado y aparece en el documento de nombre nomDoc, 
+    //en cuyo caso devuelve la información almacenada para word en el documento. En caso que no esté, devolvería "InfDoc" vacío
+    list<string> tokens;
+    string wordTratada = word;
+    if(this->tok.PasarAminuscSinAcentos()){
+        this->tok.Tokenizar(word,tokens);
+        wordTratada = tokens.front();
+    }
+    if(this->tipoStemmer > 0){
+        stemmerPorter st;
+        st.stemmer(wordTratada,this->tipoStemmer);
+    }
+    auto it = this->indice.find(wordTratada);
+    if(it == this->indice.end()){
+        InfDoc = InfTermDoc();
+        return false;
+    }
+    
+    auto itDoc = this->indiceDocs.find(nomDoc);
+    if(itDoc == this->indiceDocs.end()){
+        InfDoc = InfTermDoc();
+        return false;
+    }
+    int idDoc = itDoc->second.getId();
 
-//TO-DO
-bool IndexadorHash::Devuelve(const string& word, const string& nomDoc, InfTermDoc& InfDoc) const{return true;}  
+    InformacionTermino infoTerm = it->second;
+    
+    if(infoTerm.apareceEnDoc(idDoc)){
+        InfDoc = infoTerm.obtenerInfTermDoc(idDoc);
+        return true;
+    }
+    
+    InfDoc = InfTermDoc();
+    return false;
+}  
 
-//TO-DO
-bool IndexadorHash::Existe(const string& word) const{return true;}	 
+bool IndexadorHash::Existe(const string& word) const{
+    // Devuelve true si word (aplicándole el tratamiento de stemming y mayúsculas correspondiente) aparece como término indexado
+    list<string> tokens;
+    string wordTratada = word;
+    if(this->tok.PasarAminuscSinAcentos()){
+        this->tok.Tokenizar(word,tokens);
+        wordTratada = tokens.front();
+    }
+    if(this->tipoStemmer > 0){
+        stemmerPorter st;
+        st.stemmer(wordTratada,this->tipoStemmer);
+    }
+    auto it = this->indice.find(wordTratada);
+    if(it == this->indice.end()){
+    
+        return false;
+    }
 
-//TO-DO
-bool IndexadorHash::BorraDoc(const string& nomDoc){return true;} 
+    return true;
+}	 
+
+
+bool IndexadorHash::BorraDoc(const string& nomDoc){
+    // Devuelve true si nomDoc está indexado y se realiza el borrado de todos los términos del documento y del documento en los campos 
+    // privados "indiceDocs" e "informacionColeccionDocs"
+    auto it = this->indiceDocs.find(nomDoc);
+    if(it == this->indiceDocs.end()){
+        return false;   
+    }
+    int id = it->second.getId();
+
+    for(auto itTerm = this->indice.begin(); itTerm != this->indice.end();){ 
+        InformacionTermino& inf = itTerm->second; 
+        
+        if(inf.apareceEnDoc(id)){
+            inf.borrarDoc(id); 
+
+            if(inf.getFtc() <= 0){ 
+                itTerm = this->indice.erase(itTerm); //erase devuelve el iterador al siguiente
+                this->informacionColeccionDocs.decNumTotalPalDiferentes();
+            } else {
+                ++itTerm; 
+            }
+        } else {
+            ++itTerm;
+        }
+    }
+    //una vez borrado del indice de terminos los documentos hay que actualizar las estadisticas de la coleccion
+    int numPal = it->second.getNumPal();
+    int numPalSinStop = it->second.getNumPalSinParada();
+    int tamBytes = it->second.getTamBytes();
+
+    this->indiceDocs.erase(nomDoc);
+
+    this->informacionColeccionDocs.decNumDocs();
+    this->informacionColeccionDocs.decNumTotalPal(numPal);
+    this->informacionColeccionDocs.decNumTotalPalSinParada(numPalSinStop);
+    this->informacionColeccionDocs.decTamBytes(tamBytes);
+
+    return true;
+} 
 
 
 void IndexadorHash::VaciarIndiceDocs(){

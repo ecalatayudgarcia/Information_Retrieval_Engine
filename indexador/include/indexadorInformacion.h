@@ -1,3 +1,5 @@
+#pragma once
+
 #include <list>
 #include <ostream>
 #include <unordered_map>
@@ -18,6 +20,8 @@ public:
     void incFt();
     void insertPos(const int pos);
     int getFt() const;
+    list<int> getPosTerm() const;
+    void setFt(int ft);
     // Añadir cuantos métodos se consideren necesarios para manejar la parte privada de la clase
 private:
     int ft;	// Frecuencia del término en el documento
@@ -42,6 +46,10 @@ public:
     void incFtc();
     void indexarEnDoc(const int,InfTermDoc&);
     InfTermDoc& obtenerInfTermDoc(const int);
+    void borrarDoc(int);
+    int getFtc();
+    void guardarEnFichero(ofstream& f, bool almacenarPosTerm) const;
+    void recuperarDeFichero(ifstream& f,bool almacenarPosTerm);
     // Añadir cuantos métodos se consideren necesarios para manejar la parte privada de la clase
 private:
     int ftc;	// Frecuencia total del término en la colección
@@ -66,6 +74,12 @@ public:
     void incNumPalDiferentes();
     void setTamBytes(const int nbytes);
     void setModTime(const time_t time);
+    int getNumPal() const;
+    int getNumPalSinParada() const;
+    int getTamBytes() const;
+    int getNumPalDiferentes() const;
+    time_t getFechaModificacion() const;
+    void setEstadisticas(int pal, int palSin, int palDif) { this->numPal = pal; this->numPalSinParada = palSin; this->numPalDiferentes = palDif; }
     // Añadir cuantos métodos se consideren necesarios para manejar la parte privada de la clase
 private:
     int idDoc;	
@@ -93,7 +107,17 @@ public:
     void incNumTotalPalSinParada();
     void incNumTotalPalDiferentes();
     void incTamBytes(int t);
-
+    void decNumDocs();
+    void decNumTotalPal(int n);
+    void decNumTotalPalSinParada(int n);
+    void decNumTotalPalDiferentes();
+    void decTamBytes(int t);
+    int getNumDocs() const;
+    int getNumTotalPal() const;
+    int getNumTotalPalSinParada() const;
+    int getNumTotalPalDiferentes() const;
+    int getTamBytes() const;
+    void setValores(int d, int pt, int pts, int pd, int tBytes) { this->numDocs = d; this->numTotalPal = pt; this->numTotalPalSinParada = pts; this->numTotalPalDiferentes = pd; this->tamBytes = tBytes; }
     // Añadir cuantos métodos se consideren necesarios para manejar la parte privada de la clase
 private:
     int numDocs;	// Nº total de documentos en la colección
@@ -117,6 +141,8 @@ public:
     InformacionTerminoPregunta & operator= (const InformacionTerminoPregunta &);
     void incFt();
     void insertarPos(int);
+    void guardarEnFichero(ofstream& f, bool almacenarPosTerm) const;
+    void recuperarDeFichero(ifstream& f, bool almacenarPosTerm);
     // Añadir cuantos métodos se consideren necesarios para manejar la parte privada de la clase
 private:
     int ft;	// Frecuencia total del término en la pregunta
@@ -138,6 +164,10 @@ public:
     void incNumTotalPal();
     void incNumTotalPalSinParada();
     void incNumTotalPalDiferentes();
+    int getNumTotalPal() const;
+    int getNumTotalPalSinParada() const;
+    int getNumTotalPalDiferentes() const;
+    void setValores(int pTot, int pSin, int pDif) { this->numTotalPal = pTot; this->numTotalPalSinParada = pSin; this->numTotalPalDiferentes = pDif; }
     // Añadir cuantos métodos se consideren necesarios para manejar la parte privada de la clase
 private:
     int numTotalPal;	
@@ -147,5 +177,3 @@ private:
     int numTotalPalDiferentes;	
     // Nº total de palabras diferentes en la pregunta que no sean stop-words (sin acumular la frecuencia de cada una de ellas)
 };
-
-

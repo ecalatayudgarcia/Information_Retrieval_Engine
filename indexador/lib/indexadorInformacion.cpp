@@ -1,4 +1,5 @@
 #include "indexadorInformacion.h"
+#include <fstream>
 
 InfTermDoc::InfTermDoc(const InfTermDoc& otro){
     this->ft = otro.ft;
@@ -23,6 +24,14 @@ void InfTermDoc::insertPos(const int pos){
 int InfTermDoc::getFt() const{
     return this->ft;
 }
+void InfTermDoc::setFt(int ft){
+    this->ft = ft;
+}
+
+list<int> InfTermDoc::getPosTerm() const{
+    return this->posTerm;
+}
+
 
 InfTermDoc& InfTermDoc::operator=(const InfTermDoc & otro){
     if(this != &otro){
@@ -62,6 +71,52 @@ void InformacionTermino::incFtc(){
     this->ftc++;
 }
 
+void InformacionTermino::guardarEnFichero(ofstream& f, bool almacenarPosTerm) const{
+    //frecuencia global y en cuantos documentos aparece el termino
+    f << this->ftc << " " << this->l_docs.size() << " ";
+    
+    for (const auto& entrada : this->l_docs) {
+        int idDoc = entrada.first;
+        const InfTermDoc& infoEnDoc = entrada.second;
+        
+        f << idDoc << " " << infoEnDoc.getFt() << " ";
+        
+        if (almacenarPosTerm) {
+            const list<int>& posiciones = infoEnDoc.getPosTerm();
+            f << posiciones.size() << " "; 
+            for (int pos : posiciones) {
+                f << pos << " ";
+            }
+        }
+    }
+    f << '\n'; 
+
+}
+
+void InformacionTermino::recuperarDeFichero(ifstream& f,bool almacenarPosTerm){
+    int numDocs;
+    f >> this->ftc >> numDocs;
+    for (int i = 0; i < numDocs; i++) {
+        int idDoc, ftDoc;
+        f >> idDoc >> ftDoc;
+        
+        InfTermDoc infEnDoc;
+        infEnDoc.setFt(ftDoc); 
+        
+        if (almacenarPosTerm) {
+            int numPosiciones;
+            f >> numPosiciones;
+            for (int j = 0; j < numPosiciones; j++) {
+                int pos;
+                f >> pos;
+                infEnDoc.insertPos(pos);
+            }
+        }
+        this->l_docs[idDoc] = infEnDoc;
+    }
+
+}
+
 void InformacionTermino::indexarEnDoc(const int id, InfTermDoc& inf){
     this->l_docs[id] = inf;
 }
@@ -80,6 +135,16 @@ InformacionTermino& InformacionTermino::operator= (const InformacionTermino & ot
 
 bool InformacionTermino::apareceEnDoc(const int doc) const{
     return l_docs.count(doc);
+}
+
+int InformacionTermino::getFtc(){
+    return this->ftc;
+}
+
+void InformacionTermino::borrarDoc(int id){
+    int ftDoc = this->l_docs[id].getFt();
+    this->ftc = this->ftc - ftDoc;
+    this->l_docs.erase(id);
 }
 
 ostream& operator<<(ostream& s, const InformacionTermino& p) {
@@ -126,6 +191,13 @@ InfDoc& InfDoc::operator=(const InfDoc &otro){
     
     return *this;
 }
+
+int InfDoc::getNumPal() const {return this->numPal;}
+int InfDoc::getNumPalSinParada()const {return this->numPalSinParada;}
+int InfDoc::getTamBytes() const {return this->tamBytes;}
+int InfDoc::getNumPalDiferentes() const{return this->numPalDiferentes;}
+time_t InfDoc::getFechaModificacion() const{return this->fechaModificacion;}
+
 
 int InfDoc::getId()const{return this->idDoc;}
 void InfDoc::setId(const int id){
@@ -190,7 +262,18 @@ void InfColeccionDocs::incNumTotalPalSinParada(){this->numTotalPalSinParada++;}
 void InfColeccionDocs::incNumTotalPalDiferentes(){this->numTotalPalDiferentes++;}
 void InfColeccionDocs::incTamBytes(int t){this->tamBytes = this->tamBytes + t;}
 
+void InfColeccionDocs::decNumDocs(){this->numDocs--;}
+void InfColeccionDocs::decNumTotalPal(int n){this->numTotalPal = this->numTotalPal - n;}
+void InfColeccionDocs::decNumTotalPalSinParada(int n){this->numTotalPalSinParada = this->numTotalPalSinParada - n;}
+void InfColeccionDocs::decNumTotalPalDiferentes(){this->numTotalPalDiferentes--;}
+void InfColeccionDocs::decTamBytes(int t){this->tamBytes = this->tamBytes - t;}
 
+
+int InfColeccionDocs::getNumDocs() const {return this->numDocs;}
+int InfColeccionDocs::getNumTotalPal()const{return this->numTotalPal;}
+int InfColeccionDocs::getNumTotalPalSinParada()const{return this->numTotalPalSinParada;}
+int InfColeccionDocs::getNumTotalPalDiferentes()const{return this->numTotalPalDiferentes;}
+int InfColeccionDocs::getTamBytes()const{return this->tamBytes;}
 
 ostream& operator<<(ostream& s, const InfColeccionDocs& p){
     s << "numDocs: " << p.numDocs << "\tnumTotalPal: " << p.numTotalPal << "\tnumTotalPalSinParada: " << p.numTotalPalSinParada << "\tnumTotalPalDiferentes: " << p.numTotalPalDiferentes << "\ttamBytes: " << p.tamBytes;
@@ -221,6 +304,32 @@ void InformacionTerminoPregunta::incFt(){
 }
 void InformacionTerminoPregunta::insertarPos(int pos){
     this->posTerm.push_back(pos);
+}
+
+void InformacionTerminoPregunta::guardarEnFichero(ofstream& f, bool almacenarPosTerm) const {
+    f << this->ft << " ";
+    
+    if (almacenarPosTerm) {
+        f << this->posTerm.size() << " "; 
+        for (int pos : this->posTerm) {
+            f << pos << " ";
+        }
+    }
+    f << '\n'; 
+}
+
+void InformacionTerminoPregunta::recuperarDeFichero(ifstream& f, bool almacenarPosTerm) {
+    f >> this->ft;
+    
+    if (almacenarPosTerm) {
+        int numPos;
+        f >> numPos;
+        for (int i = 0; i < numPos; i++) {
+            int pos;
+            f >> pos;
+            this->posTerm.push_back(pos);
+        }
+    }
 }
 
 ostream& operator<<(ostream& s, const InformacionTerminoPregunta& p) {
@@ -274,6 +383,11 @@ void InformacionPregunta::incNumTotalPalSinParada(){
 void InformacionPregunta::incNumTotalPalDiferentes(){
     this->numTotalPalDiferentes++;
 }
+
+int InformacionPregunta::getNumTotalPal() const{return this->numTotalPal;}
+int InformacionPregunta::getNumTotalPalSinParada() const{return this->numTotalPalSinParada;}
+int InformacionPregunta::getNumTotalPalDiferentes() const{return this->numTotalPalDiferentes;}
+
 
 ostream& operator<<(ostream& s, const InformacionPregunta& p){
     s << "numTotalPal: " << p.numTotalPal << "\tnumTotalPalSinParada: "<< p.numTotalPalSinParada << "\tnumTotalPalDiferentes: " << p.numTotalPalDiferentes;

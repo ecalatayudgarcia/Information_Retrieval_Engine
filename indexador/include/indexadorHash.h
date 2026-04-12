@@ -1,3 +1,5 @@
+#pragma once
+
 #include "indexadorInformacion.h"
 #include "tokenizador.h"
 #include <unordered_set>
@@ -88,9 +90,16 @@ public:
         cout << "Terminos indexados: " << endl;
         // A continuación aparecerá un listado del contenido del campo privado "índice" donde para cada término indexado se imprimirá: 
         //cout << termino << '\t' << InformacionTermino << endl;
+        for(const auto& term : this->indice){
+            cout << term.first << '\t' << term.second << endl;
+        }
+
         cout << "Documentos indexados: " << endl;
         // A continuación aparecerá un listado del contenido del campo privado "indiceDocs" donde para cada documento indexado se imprimirá: 
         //cout << nomDoc << '\t' << InfDoc << endl;
+        for(const auto& term : this->indiceDocs){
+            cout << term.first << '\t' << term.second << endl;
+        }
     }
 
     bool IndexarPregunta(const string& preg);
@@ -226,6 +235,8 @@ private:
     //si se ha de eliminar el término, éste se comparará con la versión de palabras de parada en minúsculas). 
     //Esto se pide así para casos en los que en el documento/pregunta aparezca: "La casa de Él" y estén almacenadas como stopWords "la, el", 
     //si se activa el parámetro minuscSinAcentos, entonces debería filtrar "La, Él", si no hubiese estado activo ese parámetro, entonces no se hubiesen filtrado.
+    unordered_set<string> stopWordsFiltradas;
+
     string ficheroStopWords;
     // Nombre del fichero que contiene las palabras de parada
     Tokenizador tok;	
