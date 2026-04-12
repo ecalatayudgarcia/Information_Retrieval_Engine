@@ -12,6 +12,7 @@ IndexadorHash::IndexadorHash(const string& fichStopWords, const string& delimita
       almacenarPosTerm(almPosTerm)
     {
     cargarStopWords(ficheroStopWords);
+    this->indice.reserve(100000);
 }
 
 IndexadorHash::IndexadorHash(const string& directorioIndexacion){
@@ -148,7 +149,7 @@ bool IndexadorHash::IndexarDoc(const string& doc){
     string docTK = doc + ".tk";
     i.open(docTK.c_str());
 
-    char buf_in[65536], buf_out[65536];
+    char buf_in[65536];
     i.rdbuf()->pubsetbuf(buf_in, 65536);
 
     if(!i){ 
@@ -161,8 +162,37 @@ bool IndexadorHash::IndexarDoc(const string& doc){
         if(it == this->indiceDocs.end()){ //si este documento no estaba en la coleccion
             infDoc.setId(this->indiceDocs.size() + 1);
             this->informacionColeccionDocs.incNumDocs();
-            //cout << "El documento: " << doc << " tiene el id: " << infDoc.getId() << endl;
             this->indiceDocs[doc] = infDoc;
+        } else {//si el documento YA EXISTIA EN LA COLECCION (reindexando un documento)
+            //en estos casos hay que evitar que los terminos se vuelvan a contar
+            cerr << "ERROR: El documento " << doc << " ya estaba indexado." << endl;
+            InfDoc& docActual = this->indiceDocs[doc];
+            // BASANDONOS EN LA FECHA D EMODIFICACION
+            // SI EL ARCHIVO NO HA CAMBIADO NO SE PROCESA
+            if(fechaModDoc > docActual.getFechaModificacion()){ //Si el archivo ha sido modificado
+                int idViejo = docActual.getId();
+                for(auto itTerm = this->indice.begin(); itTerm != this->indice.end();){ //para cada termino
+                    InformacionTermino& info = itTerm->second;
+                    if(info.apareceEnDoc(idViejo)){//si aparece en el documento que ha cambiado se borra
+                        info.borrarDoc(idViejo);
+                        if(info.getFtc() <= 0){
+                            itTerm = this->indice.erase(itTerm);
+                            this->informacionColeccionDocs.decNumTotalPalDiferentes();
+                        } else {
+                            ++itTerm;
+                        }
+                    } else {
+                        ++itTerm;
+                    }
+                }
+                this->informacionColeccionDocs.decNumTotalPal(docActual.getNumPal());
+                this->informacionColeccionDocs.decNumTotalPalSinParada(docActual.getNumPalSinParada());
+                this->informacionColeccionDocs.decTamBytes(docActual.getTamBytes());
+                docActual.setEstadisticas(0,0,0);
+            } else {//caso en el que se quiere indexar un archivo que no ha cambiado
+                i.close();
+                return true; 
+            }
         }
 
         InfDoc& docActual = this->indiceDocs[doc];
@@ -190,11 +220,14 @@ bool IndexadorHash::IndexarDoc(const string& doc){
                 this->informacionColeccionDocs.incNumTotalPalSinParada();
                 docActual.incNumPalSinParada();
                 
-                if(this->indice.count(token) == 0){
+                auto itTerm = this->indice.find(token);
+                if(itTerm == this->indice.end()){
                     this->informacionColeccionDocs.incNumTotalPalDiferentes();
+                    itTerm = this->indice.insert(make_pair(token, InformacionTermino())).first; //first devuelve el puntero
+                    //al elemento recien creado para no tener que buscarlo en las siguientes lineas de nuevo
+                    //antes hacia en este if un count y debajo indice[token] lo que hacia que se calculase el hash 2 veces
                 }
-
-                InformacionTermino& infoTerm = this->indice[token];
+                InformacionTermino& infoTerm = itTerm->second;
                 infoTerm.incFtc();
 
                 InfTermDoc& infoEnDoc = infoTerm.obtenerInfTermDoc(idDoc);
