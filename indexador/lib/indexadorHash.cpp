@@ -164,16 +164,18 @@ bool IndexadorHash::IndexarDoc(const string& doc){
             //cout << "El documento: " << doc << " tiene el id: " << infDoc.getId() << endl;
             this->indiceDocs[doc] = infDoc;
         }
-        int idDoc = this->indiceDocs[doc].getId();
-        this->indiceDocs[doc].setTamBytes(tamBytesDoc);
-        this->indiceDocs[doc].setModTime(fechaModDoc);
+
+        InfDoc& docActual = this->indiceDocs[doc];
+        int idDoc = docActual.getId();
+        docActual.setTamBytes(tamBytesDoc);
+        docActual.setModTime(fechaModDoc);
         this->informacionColeccionDocs.incTamBytes(tamBytesDoc);
         
         while(getline(i, token)){ 
             if(token.length() != 0){ 
                 
                 this->informacionColeccionDocs.incNumTotalPal();
-                this->indiceDocs[doc].incNumPal();
+                docActual.incNumPal();
                 
                 if(this->tipoStemmer > 0){ 
                     st.stemmer(token, this->tipoStemmer);
@@ -185,7 +187,7 @@ bool IndexadorHash::IndexarDoc(const string& doc){
                 }
 
                 this->informacionColeccionDocs.incNumTotalPalSinParada();
-                this->indiceDocs[doc].incNumPalSinParada();
+                docActual.incNumPalSinParada();
                 
                 if(this->indice.count(token) == 0){
                     this->informacionColeccionDocs.incNumTotalPalDiferentes();
@@ -197,7 +199,7 @@ bool IndexadorHash::IndexarDoc(const string& doc){
                 InfTermDoc& infoEnDoc = infoTerm.obtenerInfTermDoc(idDoc);
 
                 if(infoEnDoc.getFt() == 0){
-                    this->indiceDocs[doc].incNumPalDiferentes();
+                    docActual.incNumPalDiferentes();
                 }
 
                 infoEnDoc.incFt();
@@ -817,3 +819,8 @@ bool IndexadorHash::ListarDocs(const string& nomDoc) const{
 } 
 
 
+/*
+sudo perf record -g -- ./tiempo
+
+sudo perf report --stdio -g > reporte_rendimiento.txt
+*/
