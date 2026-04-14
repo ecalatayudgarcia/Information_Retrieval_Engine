@@ -103,10 +103,8 @@ bool IndexadorHash::Indexar(const string& ficheroDocumentos){
                 continue;
             }
             
-            // SEGUNDO: hacer stat() y verificar el resultado
             err = stat(archivo.c_str(), &dir);
-            
-            // TERCERO: solo usar dir.st_mode si stat() tuvo �xito
+       
             if(err != 0){
                 cerr << "ERROR: No existe el archivo: " << archivo << endl;
                 todos = false;
@@ -190,7 +188,8 @@ bool IndexadorHash::IndexarDoc(const string& doc){
                 this->informacionColeccionDocs.decNumTotalPalSinParada(docActual.getNumPalSinParada());
                 this->informacionColeccionDocs.decTamBytes(docActual.getTamBytes());
                 docActual.setEstadisticas(0,0,0);
-            } else {//caso en el que se quiere indexar un archivo que no ha cambiado
+                
+            } else {//caso en el que se quiere indexar un archivo que NO HA CAMBIADO
                 i.close();
                 return true; 
             }
@@ -726,7 +725,7 @@ bool IndexadorHash::BorraDoc(const string& nomDoc){
     this->informacionColeccionDocs.decNumTotalPal(numPal);
     this->informacionColeccionDocs.decNumTotalPalSinParada(numPalSinStop);
     this->informacionColeccionDocs.decTamBytes(tamBytes);
-
+    
     return true;
 } 
 

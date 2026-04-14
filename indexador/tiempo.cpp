@@ -3,6 +3,7 @@
 #include <list>  
 #include <sys/resource.h> 
 #include "indexadorHash.h" 
+#include <fstream>
  
 using namespace std; 
  
@@ -22,4 +23,7 @@ main() {
     IndexadorHash  b("./StopWordsEspanyol.txt",  ".  ,:",  false,  true, "./indicePruebaEspanyol", 0, true); 
     b.Indexar("listaFicheros.txt"); 
     cout << "Ha tardado " << getcputime() - aa << " segundos" << endl; 
+    ofstream o("tiempos.txt",ios::app);
+    o << getcputime() - aa << "\n";
+    o.close();
 }

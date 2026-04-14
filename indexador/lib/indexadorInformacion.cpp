@@ -63,7 +63,7 @@ InformacionTermino::InformacionTermino(const InformacionTermino& otro){
 InformacionTermino::InformacionTermino (){
     this->ftc = 0;
     
-    this->l_docs.max_load_factor(0.25f);
+    //this->l_docs.max_load_factor(0.25f);
 }		// Inicializa ftc = 0
 
 InformacionTermino::~InformacionTermino (){
@@ -74,9 +74,9 @@ InformacionTermino::~InformacionTermino (){
 void InformacionTermino::incFtc(){
     this->ftc++;
     //reservar el termino (que va a aparecer en mas documentos) cuando empieza a ser frecuente
-    if (this->ftc == 5) {
-        this->l_docs.reserve(8);
-    }
+    //if (this->ftc == 5) {
+    //    this->l_docs.reserve(8);
+    //}
 }
 
 void InformacionTermino::guardarEnFichero(ofstream& f, bool almacenarPosTerm) const{
