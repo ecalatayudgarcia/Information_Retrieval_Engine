@@ -146,10 +146,9 @@ bool IndexadorHash::IndexarDoc(const string& doc){
     }
 
     string docTK = doc + ".tk";
-    i.open(docTK.c_str());
-
     char buf_in[65536];
     i.rdbuf()->pubsetbuf(buf_in, 65536);
+    i.open(docTK.c_str());
 
     if(!i){ 
         cerr << "ERROR: No existe el archivo: " << doc << endl; 
@@ -200,55 +199,57 @@ bool IndexadorHash::IndexarDoc(const string& doc){
         docActual.setTamBytes(tamBytesDoc);
         docActual.setModTime(fechaModDoc);
         this->informacionColeccionDocs.incTamBytes(tamBytesDoc);
-        
-        
-        while(getline(i, token)){ 
-            if(token.length() != 0){ 
-                
-                this->informacionColeccionDocs.incNumTotalPal();
-                docActual.incNumPal();
-                
-                if(this->tipoStemmer > 0){ 
-                    st.stemmer(token, this->tipoStemmer);
-                }
+        try{
+            while(getline(i, token)){ 
+                if(token.length() != 0){ 
+                    
+                    this->informacionColeccionDocs.incNumTotalPal();
+                    docActual.incNumPal();
+                    
+                    if(this->tipoStemmer > 0){ 
+                        st.stemmer(token, this->tipoStemmer);
+                    }
 
-                if(this->stopWordsFiltradas.count(token)){
-                    posicion++; 
-                    continue;
-                }
+                    if(this->stopWordsFiltradas.count(token)){
+                        posicion++; 
+                        continue;
+                    }
 
-                this->informacionColeccionDocs.incNumTotalPalSinParada();
-                docActual.incNumPalSinParada();
-                
-                auto itTerm = this->indice.find(token);
-                if(itTerm == this->indice.end()){
-                    this->informacionColeccionDocs.incNumTotalPalDiferentes();
-                    itTerm = this->indice.insert(make_pair(token, InformacionTermino())).first; //first devuelve el puntero
-                    //al elemento recien creado para no tener que buscarlo en las siguientes lineas de nuevo
-                    //antes hacia en este if un count y debajo indice[token] lo que hacia que se calculase el hash 2 veces
-                }
-                InformacionTermino& infoTerm = itTerm->second;
-                infoTerm.incFtc();
+                    this->informacionColeccionDocs.incNumTotalPalSinParada();
+                    docActual.incNumPalSinParada();
+                    
+                    auto itTerm = this->indice.find(token);
+                    if(itTerm == this->indice.end()){
+                        this->informacionColeccionDocs.incNumTotalPalDiferentes();
+                        itTerm = this->indice.insert(make_pair(token, InformacionTermino())).first; //first devuelve el puntero
+                        //al elemento recien creado para no tener que buscarlo en las siguientes lineas de nuevo
+                        //antes hacia en este if un count y debajo indice[token] lo que hacia que se calculase el hash 2 veces
+                    }
+                    InformacionTermino& infoTerm = itTerm->second;
+                    infoTerm.incFtc();
 
-                InfTermDoc& infoEnDoc = infoTerm.obtenerInfTermDoc(idDoc);
+                    InfTermDoc& infoEnDoc = infoTerm.obtenerInfTermDoc(idDoc);
 
-                if(infoEnDoc.getFt() == 0){
-                    docActual.incNumPalDiferentes();
-                }
+                    if(infoEnDoc.getFt() == 0){
+                        docActual.incNumPalDiferentes();
+                    }
 
-                infoEnDoc.incFt();
-                if(this->almacenarPosTerm){
-                    infoEnDoc.insertPos(posicion);
-                }
+                    infoEnDoc.incFt();
+                    if(this->almacenarPosTerm){
+                        infoEnDoc.insertPos(posicion);
+                    }
 
-                posicion++;
-            } 
+                    posicion++;
+                } 
+            }
+    
+            i.close();
+            return true; 
+        }catch(std::bad_alloc& e){
+            cerr << "ERROR: Falta de memoria. Documento: " << doc << ", Termino: " << token << endl;
+            return false;
         }
-    }
-      
-    i.close();
-
-    return true; 
+    }   
 }
 
 bool IndexadorHash::IndexarDirectorio(const string& dirAIndexar){

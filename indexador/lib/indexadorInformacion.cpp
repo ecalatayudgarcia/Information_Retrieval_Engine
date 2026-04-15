@@ -57,7 +57,8 @@ ostream& operator<<(ostream& s, const InfTermDoc& p) {
 InformacionTermino::InformacionTermino(const InformacionTermino& otro){
     this->ftc = otro.ftc;
     this->l_docs = otro.l_docs;
-
+    this->cache_idDoc = -1;
+    this->cache_infTermDoc = nullptr;
 }
 
 InformacionTermino::InformacionTermino (){
@@ -148,6 +149,8 @@ InformacionTermino& InformacionTermino::operator= (const InformacionTermino & ot
     if(this != &otro){
         this->ftc = otro.ftc;
         this->l_docs = otro.l_docs;
+        this->cache_idDoc = -1;
+        this->cache_infTermDoc = nullptr;
     }
     return *this;
 }
@@ -164,6 +167,10 @@ void InformacionTermino::borrarDoc(int id){
     int ftDoc = this->l_docs[id].getFt();
     this->ftc = this->ftc - ftDoc;
     this->l_docs.erase(id);
+    if (this->cache_idDoc == id) {
+        this->cache_idDoc = -1;
+        this->cache_infTermDoc = nullptr;
+    }
 }
 
 ostream& operator<<(ostream& s, const InformacionTermino& p) {
