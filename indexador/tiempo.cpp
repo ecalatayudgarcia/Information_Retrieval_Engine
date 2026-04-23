@@ -26,4 +26,5 @@ main() {
     ofstream o("tiempos.txt",ios::app);
     o << getcputime() - aa << "\n";
     o.close();
+    cout << b.NumPalIndexadas();
 }

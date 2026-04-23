@@ -601,7 +601,7 @@ bool IndexadorHash::DevuelvePregunta(const string& word, InformacionTerminoPregu
 bool IndexadorHash::DevuelvePregunta(InformacionPregunta& inf) const{
     // Devuelve true si hay una pregunta indexada, devolviendo su información almacenada (campo privado "infPregunta") en "inf". 
     //En caso que no esté, devolvería "inf" vacío
-    if(pregunta.empty()){
+    if(pregunta.empty() || this->indicePregunta.empty()){
         return false;
     }
     inf = this->infPregunta;
@@ -733,7 +733,12 @@ bool IndexadorHash::BorraDoc(const string& nomDoc){
 
 void IndexadorHash::VaciarIndiceDocs(){
     // Borra todos los términos del índice de documentos: toda la indexación de documentos.
-    this->indiceDocs.clear();
+    
+    while(!this->indiceDocs.empty()){
+        auto it = this->indiceDocs.begin();
+        this->BorraDoc(it->first);    
+    }
+
 } 
 
 void IndexadorHash::VaciarIndicePreg(){
