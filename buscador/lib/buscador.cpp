@@ -297,7 +297,7 @@ void Buscador::ImprimirResultadoBusqueda(const int& numDocumentos) const {
     int preguntaActual = -1; 
     int posicion = 0;
     int limite = (numDocumentos <= 0) ? 99999 : numDocumentos;
-
+    string salidaFinal = "";
     while (!colaLocal.empty()) {
         const ResultadoRI& res = colaLocal.top();
         
@@ -310,21 +310,15 @@ void Buscador::ImprimirResultadoBusqueda(const int& numDocumentos) const {
         if (posicion < limite) {
             string strPregunta = (res.numPregunta == 0) ? this->pregunta : "ConjuntoDePreguntas";
             string nombreDocLimpio = idAString[res.IdDoc()];
-
-            cout << res.numPregunta << " " 
-                  << literalFormula << " " 
-                  << nombreDocLimpio << " " 
-                  << posicion << " " 
-                  << res.VSimilitud() << " " 
-                  << strPregunta << "\n";
-
+            string salida = to_string(res.numPregunta) + " " + literalFormula + " " + nombreDocLimpio + " " + to_string(posicion) + " " + to_string(res.VSimilitud()) + " " + strPregunta + "\n";
+            salidaFinal += salida;
             posicion++;
         }
         
         
         colaLocal.pop(); // Avanzamos al siguiente
     }
-
+    cout << salidaFinal;
     //Restaurar el locale
     cout.imbue(localeOriginal);
 }
@@ -429,3 +423,11 @@ void Buscador::CambiarParametrosBM25(const double& kk1, const double& kb){
 
 void Buscador::DevolverParametrosBM25(double& kk1, double& kb) const{kk1 = this->k1; kb = this->b;return;}
 // Devuelve el valor de "k1" y "b"
+
+/*
+sudo perf record -g -- ./tiempo
+sudo perf report --stdio -g > reporte_rendimiento.txt
+
+valgrind --tool=massif ./tiempo
+ms_print massif.out.XXXX > reporte_memoria.txt
+*/

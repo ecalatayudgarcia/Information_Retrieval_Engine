@@ -31,8 +31,6 @@ main() {
     
     double bb=getcputime()-aa; 
     
-    
-    
     time_t inicioB, finB; 
     time(&inicioB); 
     double aaB=getcputime(); 
