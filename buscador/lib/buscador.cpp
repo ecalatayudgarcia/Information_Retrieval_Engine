@@ -217,7 +217,8 @@ bool Buscador::buscarDFR(string& preg,const int n,const int numpregunta){
   if(k==0) return false;
 
   const unordered_map<string,InformacionTerminoPregunta> indicePregunta = this->getIndicePregunta();
-  unordered_map<int,double> similitudes;
+  //unordered_map<int,double> similitudes;
+  vector<double> similitudes(N + 1, 0.0);
 
   for(auto& termino : indicePregunta){ //Para cada TErmino de la pregunta
  
@@ -232,7 +233,7 @@ bool Buscador::buscarDFR(string& preg,const int n,const int numpregunta){
       double lambda_t = f_t/N;
 
       for(auto& it : infoTermino->l_docs){
-        const InfTermDoc infTermDoc = it.second;
+        const InfTermDoc& infTermDoc = it.second;
         const InfDoc* infDoc = docsPorId[it.first];
         double l_d = infDoc->numPalSinParada;
         double f_t_d = infTermDoc.ft;
@@ -252,9 +253,12 @@ bool Buscador::buscarDFR(string& preg,const int n,const int numpregunta){
     }
   }
   
-  for(auto& it : similitudes){
-    ResultadoRI r(it.second, it.first, numpregunta);
-    this->docsOrdenados.push(r);
+  for(int i = 0; i < similitudes.size(); i++){
+    if(similitudes[i] > 0.0){
+      ResultadoRI r(similitudes[i], i, numpregunta);
+      this->docsOrdenados.push(r);
+
+    }
   }
 
   return true;
