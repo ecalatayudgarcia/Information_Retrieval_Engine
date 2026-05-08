@@ -21,13 +21,13 @@ int main() {
     //cout << a;
     a.ImprimirResultadoBusqueda(20); 
     
-    if(a.Buscar(20)) 
-        a.ImprimirResultadoBusqueda(10, "josete.txt"); 
+    if(a.Buscar()) 
+        a.ImprimirResultadoBusqueda(); 
     
     
     if(a.CambiarFormulaSimilitud(1)){ 
-        if(a.Buscar(20)) 
-            a.ImprimirResultadoBusqueda(10); 
+        if(a.Buscar()) 
+            a.ImprimirResultadoBusqueda(); 
     }
     
     IndexadorHash  c("./StopWordsIngles.txt",  ".  ,:",  false,  false, "./nada", 2, false); 
