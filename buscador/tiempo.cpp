@@ -2,7 +2,6 @@
 #include <string> 
 #include <list>  
 #include <sys/resource.h> 
-#include "tokenizador.h" 
 #include "indexadorHash.h" 
 #include "buscador.h"  
 using namespace std; 
@@ -31,15 +30,17 @@ main() {
     a.ImprimirResultadoBusqueda(423); 
     
     double bb=getcputime()-aa; 
-    cout << "\nHa tardado " << bb << " segundos\n\n"; 
+    
     
     
     time_t inicioB, finB; 
     time(&inicioB); 
     double aaB=getcputime(); 
-    a.Buscar("/home/tad/12-13/eiBuscador/CorpusTime/Preguntas/",  423,  1, 83); 
+    a.Buscar("CorpusTime/Preguntas/",  423,  1, 83); 
     a.ImprimirResultadoBusqueda(423); 
     
-    double bbB=getcputime()-aaB; 
-    cout << "\nHa tardado " << bbB << " segundos\n\n"; 
+    double bbB=getcputime()-aaB;
+
+    cout << "\nHa tardado " << bb << " segundos (1P)";  
+    cout << "\nHa tardado " << bbB << " segundos\n"; 
 }
