@@ -225,13 +225,13 @@ bool Buscador::buscarDFR(string& preg,const int n,const int numpregunta){
     double f_t_q = infoTermPreg.ft;
     double w_i_q = f_t_q/k;
 
-    InformacionTermino infoTermino;
-    if(this->Devuelve(termino.first,infoTermino)){//Si el termino esta indexado
-      double f_t = infoTermino.ftc;
-      double n_t = infoTermino.l_docs.size();
+    const InformacionTermino* infoTermino = this->Devuelve(termino.first);
+    if(infoTermino != nullptr){//Si el termino esta indexado
+      double f_t = infoTermino->ftc;
+      double n_t = infoTermino->l_docs.size();
       double lambda_t = f_t/N;
 
-      for(auto& it : infoTermino.l_docs){
+      for(auto& it : infoTermino->l_docs){
         const InfTermDoc infTermDoc = it.second;
         const InfDoc* infDoc = docsPorId[it.first];
         double l_d = infDoc->numPalSinParada;

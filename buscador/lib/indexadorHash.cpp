@@ -609,6 +609,22 @@ bool IndexadorHash::DevuelvePregunta(InformacionPregunta& inf) const{
     return true;
 }
 
+const InformacionTermino* IndexadorHash::Devuelve(const string& termino) const {
+    string wordTratada = termino;
+    if (this->tok.PasarAminuscSinAcentos()) {
+        list<string> tokens;
+        this->tok.Tokenizar(termino, tokens);
+        wordTratada = tokens.front();
+    }
+    if (this->tipoStemmer > 0) {
+        stemmerPorter st;
+        st.stemmer(wordTratada, this->tipoStemmer);
+    }
+    auto it = this->indice.find(wordTratada);
+    if (it == this->indice.end()) return nullptr;
+    return &it->second;  
+}
+
 bool IndexadorHash::Devuelve(const string& word, InformacionTermino& inf) const{
     // Devuelve true si word (aplicándole el tratamiento de stemming y mayúsculas correspondiente) está indexado, devolviendo su información almacenada "inf". 
     //En caso que no esté, devolvería "inf" vacío

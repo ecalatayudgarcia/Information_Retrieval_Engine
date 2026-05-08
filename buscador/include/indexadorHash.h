@@ -257,8 +257,11 @@ private:
 
     bool cargarStopWords(const string& fichero);
     bool IndexarDoc(const string& doc);
+    
 
 protected:
+    const InformacionTermino* Devuelve(const string& termino) const;
+
     const unordered_map<string, InformacionTerminoPregunta>& getIndicePregunta() const{
         return this->indicePregunta;
     }
