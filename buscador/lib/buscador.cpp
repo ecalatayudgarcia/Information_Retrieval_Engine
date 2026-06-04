@@ -3,6 +3,11 @@
 #include <sys/stat.h>
 #include <fstream>
 #include <iomanip>
+#include <string_view>
+#include <vector>
+#include <memory>
+#include <charconv>
+#include <cstring>  
 
 ResultadoRI::ResultadoRI(const  double&  kvSimilitud,  const  long  int&  kidDoc, const int& np) 
 { 
@@ -273,60 +278,90 @@ void Buscador::ImprimirResultadoBusqueda(const int& numDocumentos) const {
         return;
     }
   
-    unordered_map<long int, string> idAString;
     const unordered_map<string, InfDoc>& refIndiceDocs = this->getIndiceDocs();
-    //para sacar el nombre de los documentos
-
-    idAString.reserve(refIndiceDocs.size());
-    //Este bucle para cada documento de la coleccion le quita la ruta del nombre y lo asocia con su ID 
+    
+    long int maxId = 0;
     for (const auto& par : refIndiceDocs) {
-        string rutaCompleta = par.first;
+        if (par.second.getId() > maxId) maxId = par.second.getId();
+    }
+    
+    std::vector<std::string_view> idANombreLimpio(maxId + 1);
+    for (const auto& par : refIndiceDocs) {
+        std::string_view ruta(par.first);
+        size_t posBarra = ruta.find_last_of("/\\");
+        if (posBarra != std::string_view::npos) ruta.remove_prefix(posBarra + 1);
+        size_t posPunto = ruta.find_last_of(".");
+        if (posPunto != std::string_view::npos) ruta.remove_suffix(ruta.size() - posPunto);
         
-        // Aislar el nombre del archivo de la ruta
-        size_t posBarra = rutaCompleta.find_last_of("/\\");
-        string nombreArchivo = (posBarra == string::npos) ? rutaCompleta : rutaCompleta.substr(posBarra + 1);
-        
-        size_t posPunto = nombreArchivo.find_last_of(".");
-        if (posPunto != string::npos) {
-            nombreArchivo = nombreArchivo.substr(0, posPunto);
-        }
-        
-        idAString[par.second.getId()] = nombreArchivo;
+        idANombreLimpio[par.second.getId()] = ruta;
     }
 
-    //locale "C" pra decimales con .
-    std::locale localeOriginal = cout.getloc();
-    cout.imbue(std::locale("C"));
-    string literalFormula = (this->formSimilitud == 0) ? "DFR" : "BM25";
-    cout << setprecision(6);
+    int limite = (numDocumentos < 0) ? 99999 : numDocumentos;
+    
+    size_t capacidadMaxima = colaLocal.size() * 150; 
+    std::unique_ptr<char[]> bufferSalida(new char[capacidadMaxima]);
+    char* cursor = bufferSalida.get(); 
+    char* bufferEnd = bufferSalida.get() + capacidadMaxima;
+    
+    const char* literalFormula = (this->formSimilitud == 0) ? "DFR" : "BM25";
+    const size_t lenFormula = (this->formSimilitud == 0) ? 3 : 4;
+    
+    const char* preguntaStr = this->pregunta.c_str();
+    const size_t lenPregunta = this->pregunta.size();
+    
+    const char* conjuntoStr = "ConjuntoDePreguntas";
+    const size_t lenConjunto = 19;
    
     int preguntaActual = -1; 
     int posicion = 0;
-    int limite = (numDocumentos < 0) ? 99999 : numDocumentos;
-    string salidaFinal = "";
+
     while (!colaLocal.empty()) {
         const ResultadoRI& res = colaLocal.top();
         
-        //Si detectamos un cambio de pregunta en la cola reiniciamos el contador 
         if (res.numPregunta != preguntaActual) {
             preguntaActual = res.numPregunta;
             posicion = 0;
         }
         
         if (posicion < limite) {
-            string strPregunta = (res.numPregunta == 0) ? this->pregunta : "ConjuntoDePreguntas";
-            string nombreDocLimpio = idAString[res.IdDoc()];
-            string salida = to_string(res.numPregunta) + " " + literalFormula + " " + nombreDocLimpio + " " + to_string(posicion) + " " + to_string(res.VSimilitud()) + " " + strPregunta + "\n";
-            salidaFinal += salida;
+            auto [ptr1, ec1] = std::to_chars(cursor, bufferEnd, res.numPregunta);
+            cursor = ptr1;
+            *cursor++ = ' ';
+
+            std::memcpy(cursor, literalFormula, lenFormula);
+            cursor += lenFormula;
+            *cursor++ = ' ';
+
+            std::string_view nombre = idANombreLimpio[res.IdDoc()];
+            std::memcpy(cursor, nombre.data(), nombre.size());
+            cursor += nombre.size();
+            *cursor++ = ' ';
+
+            auto [ptr2, ec2] = std::to_chars(cursor, bufferEnd, posicion);
+            cursor = ptr2;
+            *cursor++ = ' ';
+
+            auto [ptr3, ec3] = std::to_chars(cursor, bufferEnd, res.VSimilitud(), std::chars_format::fixed, 6);
+            cursor = ptr3;
+            *cursor++ = ' ';
+
+            if (res.numPregunta == 0) {
+                std::memcpy(cursor, preguntaStr, lenPregunta);
+                cursor += lenPregunta;
+            } else {
+                std::memcpy(cursor, conjuntoStr, lenConjunto);
+                cursor += lenConjunto;
+            }
+            *cursor++ = '\n';
+            
             posicion++;
         }
         
-        
-        colaLocal.pop(); // Avanzamos al siguiente
+        colaLocal.pop(); 
     }
-    cout << salidaFinal;
-    //Restaurar el locale
-    cout.imbue(localeOriginal);
+    
+    std::cout.write(bufferSalida.get(), cursor - bufferSalida.get());
+    std::cout << std::flush;
 }
 
 
