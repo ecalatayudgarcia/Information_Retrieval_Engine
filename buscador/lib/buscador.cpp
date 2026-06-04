@@ -3,6 +3,8 @@
 #include <sys/stat.h>
 #include <fstream>
 #include <iomanip>
+#include <string_view>
+#include <cstdio>
 
 ResultadoRI::ResultadoRI(const  double&  kvSimilitud,  const  long  int&  kidDoc, const int& np) 
 { 
@@ -86,9 +88,15 @@ bool Buscador::Buscar(const int& numDocumentos){
 
   if(this->formSimilitud != 0 && this->formSimilitud != 1){return false;}
   string preg;
-  if(!this->DevuelvePregunta(preg)){
+  InformacionPregunta infPreg;
+  if(!this->DevuelvePregunta(preg) || !this->DevuelvePregunta(infPreg) || infPreg.getNumTotalPalSinParada() == 0){
     return false;
   }
+
+  long int maxId = 0;
+  for(auto& it : this->getIndiceDocs()) if(it.second.getId() > maxId) maxId = it.second.getId();
+  this->docsPorId.assign(maxId + 1, nullptr);
+  for(auto& it : this->getIndiceDocs()) docsPorId[it.second.getId()] = &it.second;
 
   this->docsOrdenados = priority_queue<ResultadoRI>();
   
@@ -104,6 +112,12 @@ bool Buscador::Buscar(const int& numDocumentos){
 bool Buscador::Buscar(const string& dirPreguntas, const int& numDocumentos, const int& numPregInicio, const int& numPregFin){
 
   if(this->formSimilitud != 0 && this->formSimilitud != 1){return false;}
+  
+  long int maxId = 0;
+  for(auto& it : this->getIndiceDocs()) if(it.second.getId() > maxId) maxId = it.second.getId();
+  this->docsPorId.assign(maxId + 1, nullptr);
+  for(auto& it : this->getIndiceDocs()) docsPorId[it.second.getId()] = &it.second;
+
   this->docsOrdenados = priority_queue<ResultadoRI>();
 
   ifstream archivo;
@@ -161,7 +175,7 @@ bool Buscador::buscarBM25(string& preg,const int nd,const int numpregunta){
     return false;
   }
 
-  const unordered_map<string,InformacionTerminoPregunta> indicePregunta = this->getIndicePregunta();
+  const unordered_map<string,InformacionTerminoPregunta>& indicePregunta = this->getIndicePregunta();
   unordered_map<int,double> similitudes;
 
   for(auto& termino : indicePregunta){ //Para cada TErmino de la pregunta
@@ -216,11 +230,10 @@ bool Buscador::buscarDFR(string& preg,const int n,const int numpregunta){
     return false;
   }
 
-  if(k==0) return false;
+  if(k==0) return true;
 
-  const unordered_map<string,InformacionTerminoPregunta> indicePregunta = this->getIndicePregunta();
-  //unordered_map<int,double> similitudes;
-  vector<double> similitudes(N + 1, 0.0);
+  const unordered_map<string,InformacionTerminoPregunta>& indicePregunta = this->getIndicePregunta();
+  vector<double> similitudes(this->docsPorId.size(), 0.0);
 
   for(auto& termino : indicePregunta){ //Para cada TErmino de la pregunta
  
@@ -273,60 +286,81 @@ void Buscador::ImprimirResultadoBusqueda(const int& numDocumentos) const {
         return;
     }
   
-    unordered_map<long int, string> idAString;
     const unordered_map<string, InfDoc>& refIndiceDocs = this->getIndiceDocs();
-    //para sacar el nombre de los documentos
-
-    idAString.reserve(refIndiceDocs.size());
-    //Este bucle para cada documento de la coleccion le quita la ruta del nombre y lo asocia con su ID 
+    
+    // 1. Mapa de punteros. 0 copias de cadenas de texto.
+    unordered_map<long int, const string*> idARuta;
+    idARuta.reserve(refIndiceDocs.size());
     for (const auto& par : refIndiceDocs) {
-        string rutaCompleta = par.first;
-        
-        // Aislar el nombre del archivo de la ruta
-        size_t posBarra = rutaCompleta.find_last_of("/\\");
-        string nombreArchivo = (posBarra == string::npos) ? rutaCompleta : rutaCompleta.substr(posBarra + 1);
-        
-        size_t posPunto = nombreArchivo.find_last_of(".");
-        if (posPunto != string::npos) {
-            nombreArchivo = nombreArchivo.substr(0, posPunto);
-        }
-        
-        idAString[par.second.getId()] = nombreArchivo;
+        idARuta[par.second.getId()] = &par.first;
     }
 
-    //locale "C" pra decimales con .
-    std::locale localeOriginal = cout.getloc();
-    cout.imbue(std::locale("C"));
-    string literalFormula = (this->formSimilitud == 0) ? "DFR" : "BM25";
-    cout << setprecision(6);
+    int limite = (numDocumentos < 0) ? 99999 : numDocumentos;
+    // Si la cola tiene menos de 800, imprimimos el tamaño de la cola
+    int iteracionesReales = min((int)colaLocal.size(), limite);
+    
+    // 2. Buffer masivo pre-reservado. 
+    // Asumimos ~150 bytes máximos por línea. 0 reasignaciones de memoria.
+    string salidaFinal;
+    salidaFinal.reserve(iteracionesReales * 150); 
+    
+    // Caching de valores estáticos fuera del bucle
+    const char* literalFormulaC = (this->formSimilitud == 0) ? "DFR" : "BM25";
+    const char* preguntaC = this->pregunta.c_str();
+    const char* conjuntoC = "ConjuntoDePreguntas";
    
     int preguntaActual = -1; 
     int posicion = 0;
-    int limite = (numDocumentos < 0) ? 99999 : numDocumentos;
-    string salidaFinal = "";
-    while (!colaLocal.empty()) {
+    
+    // Buffer temporal en el stack para formatear cada línea muy rápido
+    char bufferLinea[256]; 
+
+    while (!colaLocal.empty() && posicion < limite) {
         const ResultadoRI& res = colaLocal.top();
         
-        //Si detectamos un cambio de pregunta en la cola reiniciamos el contador 
         if (res.numPregunta != preguntaActual) {
             preguntaActual = res.numPregunta;
             posicion = 0;
         }
         
-        if (posicion < limite) {
-            string strPregunta = (res.numPregunta == 0) ? this->pregunta : "ConjuntoDePreguntas";
-            string nombreDocLimpio = idAString[res.IdDoc()];
-            string salida = to_string(res.numPregunta) + " " + literalFormula + " " + nombreDocLimpio + " " + to_string(posicion) + " " + to_string(res.VSimilitud()) + " " + strPregunta + "\n";
-            salidaFinal += salida;
-            posicion++;
+        // 3. String View: Punteros deslizantes, 0 asignaciones dinámicas
+        std::string_view ruta(*idARuta[res.IdDoc()]);
+        
+        size_t posBarra = ruta.find_last_of("/\\");
+        if (posBarra != std::string_view::npos) {
+            ruta.remove_prefix(posBarra + 1);
         }
         
+        size_t posPunto = ruta.find_last_of(".");
+        if (posPunto != std::string_view::npos) {
+            ruta.remove_suffix(ruta.size() - posPunto);
+        }
+
+        const char* strPreguntaC = (res.numPregunta == 0) ? preguntaC : conjuntoC;
+
+        // 4. Formateo C-style directamente al buffer del stack
+        // Nota: %.*s imprime un string_view correctamente usando su tamaño
+        int escritos = snprintf(bufferLinea, sizeof(bufferLinea), 
+                                "%d %s %.*s %d %.6f %s\n", 
+                                res.numPregunta, 
+                                literalFormulaC, 
+                                static_cast<int>(ruta.size()), ruta.data(), 
+                                posicion, 
+                                res.VSimilitud(), 
+                                strPreguntaC);
         
-        colaLocal.pop(); // Avanzamos al siguiente
+        // Copia de bloque directo desde el stack al heap pre-reservado
+        if (escritos > 0) {
+            salidaFinal.append(bufferLinea, escritos);
+        }
+        
+        posicion++;
+        colaLocal.pop();
     }
-    cout << salidaFinal;
-    //Restaurar el locale
-    cout.imbue(localeOriginal);
+    
+    // 5. Una sola llamada de sistema I/O bruta saltándose las abstracciones de streams
+    std::cout.write(salidaFinal.data(), salidaFinal.size());
+    std::cout << std::flush;
 }
 
 
