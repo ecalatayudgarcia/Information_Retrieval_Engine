@@ -58,6 +58,7 @@ Buscador::Buscador(const Buscador& busc) : IndexadorHash(busc){
   for(auto& it : this->getIndiceDocs()){
     docsPorId[it.second.getId()] = &it.second;
   }
+  this->docsOrdenados = busc.docsOrdenados;
 }
 
 Buscador& Buscador::operator= (const Buscador& busc) 
@@ -72,6 +73,7 @@ Buscador& Buscador::operator= (const Buscador& busc)
       for(auto& it : this->getIndiceDocs()){
         docsPorId[it.second.getId()] = &it.second;
       }
+      this->docsOrdenados = busc.docsOrdenados;
   }
   return *this; 
 }
@@ -300,7 +302,7 @@ void Buscador::ImprimirResultadoBusqueda(const int& numDocumentos) const {
    
     int preguntaActual = -1; 
     int posicion = 0;
-    int limite = (numDocumentos <= 0) ? 99999 : numDocumentos;
+    int limite = (numDocumentos < 0) ? 99999 : numDocumentos;
     string salidaFinal = "";
     while (!colaLocal.empty()) {
         const ResultadoRI& res = colaLocal.top();
@@ -336,7 +338,8 @@ bool Buscador::ImprimirResultadoBusqueda(const int& numDocumentos, const string&
 
     priority_queue<ResultadoRI> colaLocal = this->docsOrdenados;
     if (colaLocal.empty()) {
-        return false;
+      f.close();  
+      return true;
     }
   
     unordered_map<long int, string> idAString;
@@ -367,7 +370,7 @@ bool Buscador::ImprimirResultadoBusqueda(const int& numDocumentos, const string&
    
     int preguntaActual = -1; 
     int posicion = 0;
-    int limite = (numDocumentos <= 0) ? 99999 : numDocumentos;
+    int limite = (numDocumentos < 0) ? 99999 : numDocumentos;
 
     while (!colaLocal.empty()) {
         const ResultadoRI& res = colaLocal.top();
